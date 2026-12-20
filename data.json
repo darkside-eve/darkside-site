@@ -9,12 +9,39 @@
     "slogan_mark": "Тёмная сторона — это дисциплина.",
     "slogan_pre": "Мы работаем в тени. Тысячи кораблей уничтожены, миллиарды сожжены.",
     "links": [
-      {"n": "AllianceAuth", "u": "https://auth.dark-side.space", "hint": "auth.dark-side.space"},
-      {"n": "Wanderer · карта", "u": "#", "hint": "[заглушка: URL]", "placeholder": true},
-      {"n": "Discord", "u": "https://discord.gg/dPfMeCSm9V", "hint": "discord.gg/…"},
-      {"n": "TeamSpeak", "u": "#", "hint": "[заглушка: адрес]", "placeholder": true},
-      {"n": "Killboard", "u": "https://zkillboard.com/alliance/99004804/", "hint": "zkillboard.com/alliance/99004804"},
-      {"n": "DOTLAN · карта", "u": "#", "hint": "[заглушка: URL]", "placeholder": true}
+      {
+        "n": "AllianceAuth",
+        "u": "https://auth.dark-side.space",
+        "hint": "auth.dark-side.space"
+      },
+      {
+        "n": "Wanderer · карта",
+        "u": "#",
+        "hint": "[заглушка: URL]",
+        "placeholder": true
+      },
+      {
+        "n": "Discord",
+        "u": "https://discord.gg/dPfMeCSm9V",
+        "hint": "discord.gg/…"
+      },
+      {
+        "n": "TeamSpeak",
+        "u": "#",
+        "hint": "[заглушка: адрес]",
+        "placeholder": true
+      },
+      {
+        "n": "Killboard",
+        "u": "https://zkillboard.com/alliance/99004804/",
+        "hint": "zkillboard.com/alliance/99004804"
+      },
+      {
+        "n": "DOTLAN · карта",
+        "u": "#",
+        "hint": "[заглушка: URL]",
+        "placeholder": true
+      }
     ],
     "recruit": {
       "title": "DarkSide. открывает двери",
@@ -22,7 +49,11 @@
         "[Заглушка] Альянс с 2014 года ведёт активные боевые операции. PvP-флоты, капитальные осады, охота. Своя инфраструктура: AllianceAuth, карта, Teamspeak, Discord. Русскоязычное ядро, европейские таймзоны.",
         "[Заглушка: условия — налоги, SRP, обязательства по активности, Trial/Omega]"
       ],
-      "cta": {"label": "Подать заявку ↗", "url": "#", "note": "заглушка: ссылка заявки (discord / aa-форма)"},
+      "cta": {
+        "label": "Подать заявку ↗",
+        "url": "#",
+        "note": "заглушка: ссылка заявки (discord / aa-форма)"
+      },
       "reqs": [
         "[Заглушка] Мин. SP: 10M+",
         "[Заглушка] Omega-аккаунт обязателен",
@@ -32,41 +63,256 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-20T21:38:58Z",
+  "data_updated_at": "2026-12-20T22:21:38Z",
   "stats": {
-    "iskDestroyed": 91734421389770,
+    "iskDestroyed": 91734421389770.0,
     "shipsDestroyed": 361062,
-    "efficiency": 83.9,
+    "efficiency": 87.6,
     "members": 514,
     "founded_year": 2014
   },
   "kill_feed": [
-    {"hm": "20:51", "ship_type_id": 3756, "ship": "Gnosis", "system": "Tisot", "victim": "Aaron Nimzowitsch", "corp": "Siromanci", "isk": 114135697.06, "url": "https://zkillboard.com/kill/140664675/"},
-    {"hm": "20:47", "ship_type_id": 11198, "ship": "Stiletto", "system": "AW1-2I", "victim": "imminer1", "corp": "The Soul Society", "isk": 29037139.91, "url": "https://zkillboard.com/kill/140664608/"},
-    {"hm": "20:44", "ship_type_id": 11198, "ship": "Stiletto", "system": "AW1-2I", "victim": "Ahulamumu", "corp": "Special law enforcement department", "isk": 41874515.64, "url": "https://zkillboard.com/kill/140664541/"},
-    {"hm": "20:27", "ship_type_id": 24696, "ship": "Harbinger", "system": "AW1-2I", "victim": "1Robert1", "corp": "CENTURIONES IMPERIALES", "isk": 82400452.54, "url": "https://zkillboard.com/kill/140664023/"},
-    {"hm": "20:15", "ship_type_id": 24690, "ship": "Hyperion", "system": "AW1-2I", "victim": "ZI LIAN", "corp": "Navigators' Union", "isk": 261343251.9, "url": "https://zkillboard.com/kill/140663718/"},
-    {"hm": "20:12", "ship_type_id": 17709, "ship": "Omen Navy Issue", "system": "Naga", "victim": "Droidekas", "corp": "Shadow Legion X", "isk": 103095512.67, "url": "https://zkillboard.com/kill/140663639/"},
-    {"hm": "20:06", "ship_type_id": 72811, "ship": "Cyclone Fleet Issue", "system": "UMI-KK", "victim": "Kosh Niceman", "corp": "WipeOut Inc.", "isk": 193794607.18, "url": "https://zkillboard.com/kill/140663532/"},
-    {"hm": "20:01", "ship_type_id": 670, "ship": "Capsule", "system": "AW1-2I", "victim": "imre208", "corp": "Enterprise Estonia", "isk": 491418737.79, "url": "https://zkillboard.com/kill/140663430/"},
-    {"hm": "20:01", "ship_type_id": 11182, "ship": "Cheetah", "system": "AW1-2I", "victim": "imre208", "corp": "Enterprise Estonia", "isk": 301786987.19, "url": "https://zkillboard.com/kill/140663426/"},
-    {"hm": "19:46", "ship_type_id": 621, "ship": "Caracal", "system": "Omigiav", "victim": "Valerie Nuitcite", "corp": "Astral Acquisitions Inc.", "isk": 33367346.78, "url": "https://zkillboard.com/kill/140663151/"},
-    {"hm": "19:45", "ship_type_id": 33153, "ship": "Drake Navy Issue", "system": "Omigiav", "victim": "Irana Habalu", "corp": "Astral Acquisitions Inc.", "isk": 176372365.68, "url": "https://zkillboard.com/kill/140663140/"},
-    {"hm": "19:45", "ship_type_id": 33153, "ship": "Drake Navy Issue", "system": "Omigiav", "victim": "Jayenne en Cedoulain", "corp": "Astral Acquisitions Inc.", "isk": 182207549.02, "url": "https://zkillboard.com/kill/140663137/"}
+    {
+      "hm": "20:51",
+      "ship_type_id": 3756,
+      "ship": "Gnosis",
+      "system": "Tisot",
+      "victim": "Aaron Nimzowitsch",
+      "corp": "Siromanci",
+      "isk": 114135697.06,
+      "url": "https://zkillboard.com/kill/140664675/"
+    },
+    {
+      "hm": "20:47",
+      "ship_type_id": 11198,
+      "ship": "Stiletto",
+      "system": "AW1-2I",
+      "victim": "imminer1",
+      "corp": "The Soul Society",
+      "isk": 29037139.91,
+      "url": "https://zkillboard.com/kill/140664608/"
+    },
+    {
+      "hm": "20:44",
+      "ship_type_id": 11198,
+      "ship": "Stiletto",
+      "system": "AW1-2I",
+      "victim": "Ahulamumu",
+      "corp": "Special law enforcement department",
+      "isk": 41874515.64,
+      "url": "https://zkillboard.com/kill/140664541/"
+    },
+    {
+      "hm": "20:27",
+      "ship_type_id": 24696,
+      "ship": "Harbinger",
+      "system": "AW1-2I",
+      "victim": "1Robert1",
+      "corp": "CENTURIONES IMPERIALES",
+      "isk": 82400452.54,
+      "url": "https://zkillboard.com/kill/140664023/"
+    },
+    {
+      "hm": "20:15",
+      "ship_type_id": 24690,
+      "ship": "Hyperion",
+      "system": "AW1-2I",
+      "victim": "ZI LIAN",
+      "corp": "Navigators' Union",
+      "isk": 261343251.9,
+      "url": "https://zkillboard.com/kill/140663718/"
+    },
+    {
+      "hm": "20:12",
+      "ship_type_id": 17709,
+      "ship": "Omen Navy Issue",
+      "system": "Naga",
+      "victim": "Droidekas",
+      "corp": "Shadow Legion X",
+      "isk": 103095512.67,
+      "url": "https://zkillboard.com/kill/140663639/"
+    },
+    {
+      "hm": "20:06",
+      "ship_type_id": 72811,
+      "ship": "Cyclone Fleet Issue",
+      "system": "UMI-KK",
+      "victim": "Kosh Niceman",
+      "corp": "WipeOut Inc.",
+      "isk": 193794607.18,
+      "url": "https://zkillboard.com/kill/140663532/"
+    },
+    {
+      "hm": "20:01",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "AW1-2I",
+      "victim": "imre208",
+      "corp": "Enterprise Estonia",
+      "isk": 491418737.79,
+      "url": "https://zkillboard.com/kill/140663430/"
+    },
+    {
+      "hm": "20:01",
+      "ship_type_id": 11182,
+      "ship": "Cheetah",
+      "system": "AW1-2I",
+      "victim": "imre208",
+      "corp": "Enterprise Estonia",
+      "isk": 301786987.19,
+      "url": "https://zkillboard.com/kill/140663426/"
+    },
+    {
+      "hm": "19:46",
+      "ship_type_id": 621,
+      "ship": "Caracal",
+      "system": "Omigiav",
+      "victim": "Valerie Nuitcite",
+      "corp": "Astral Acquisitions Inc.",
+      "isk": 33367346.78,
+      "url": "https://zkillboard.com/kill/140663151/"
+    },
+    {
+      "hm": "19:45",
+      "ship_type_id": 33153,
+      "ship": "Drake Navy Issue",
+      "system": "Omigiav",
+      "victim": "Irana Habalu",
+      "corp": "Astral Acquisitions Inc.",
+      "isk": 176372365.68,
+      "url": "https://zkillboard.com/kill/140663140/"
+    },
+    {
+      "hm": "19:45",
+      "ship_type_id": 33153,
+      "ship": "Drake Navy Issue",
+      "system": "Omigiav",
+      "victim": "Jayenne en Cedoulain",
+      "corp": "Astral Acquisitions Inc.",
+      "isk": 182207549.02,
+      "url": "https://zkillboard.com/kill/140663137/"
+    }
   ],
   "top_groups": [
-    {"name": "Dreadnought", "kills": 1866, "iskD": 11575699339101},
-    {"name": "Battleship", "kills": 16633, "iskD": 10749245302068},
-    {"name": "Citadel", "kills": 353, "iskD": 7211198710282},
-    {"name": "Marauder", "kills": 2414, "iskD": 5800284550814},
-    {"name": "Titan", "kills": 40, "iskD": 5352828411870},
-    {"name": "Cruiser", "kills": 40872, "iskD": 4171624344872}
+    {
+      "name": "Dreadnought",
+      "kills": 1866,
+      "iskD": 11575699339101.0
+    },
+    {
+      "name": "Battleship",
+      "kills": 16633,
+      "iskD": 10749245302068.0
+    },
+    {
+      "name": "Citadel",
+      "kills": 353,
+      "iskD": 7211198710282.0
+    },
+    {
+      "name": "Marauder",
+      "kills": 2414,
+      "iskD": 5800284550814.0
+    },
+    {
+      "name": "Titan",
+      "kills": 40,
+      "iskD": 5352828411870.0
+    },
+    {
+      "name": "Cruiser",
+      "kills": 40872,
+      "iskD": 4171624344872.0
+    }
   ],
   "corporations": [
-    {"id": 98416511, "n": "The Reborn"}, {"id": 967501471, "n": "SoT"}, {"id": 98001428, "n": "F.A.M.I.L.Y"},
-    {"id": 98235358, "n": "Holy Killers"}, {"id": 98525525, "n": "Fallen Visor"}, {"id": 98644227, "n": "Stainganistan"},
-    {"id": 98748121, "n": "Community of raiders"}, {"id": 98773572, "n": "Deep Black Fantasy"}, {"id": 98788169, "n": "Gachi Corporation"},
-    {"id": 98789487, "n": "The Imperium Sunset"}, {"id": 982947821, "n": "War Tactical Groups"}, {"id": 1053573856, "n": "V.Q.F."},
-    {"id": 98841071, "n": "37 days to Void"}, {"id": 98834307, "n": "CopyPasters"}, {"id": 1466818423, "n": "RED MASHINE"}
+    {
+      "id": 98841071,
+      "n": "37 days to Void"
+    },
+    {
+      "id": 98748121,
+      "n": "Community of raiders"
+    },
+    {
+      "id": 98834307,
+      "n": "CopyPasters"
+    },
+    {
+      "id": 98773572,
+      "n": "Deep Black Fantasy"
+    },
+    {
+      "id": 98001428,
+      "n": "F.A.M.I.L.Y"
+    },
+    {
+      "id": 98525525,
+      "n": "Fallen Visor"
+    },
+    {
+      "id": 215297637,
+      "n": "Far East Inc"
+    },
+    {
+      "id": 98788169,
+      "n": "Gachi Corporation"
+    },
+    {
+      "id": 98235358,
+      "n": "Holy Killers"
+    },
+    {
+      "id": 98826755,
+      "n": "Little Brown Dwarf"
+    },
+    {
+      "id": 98570535,
+      "n": "NanoNerf Inc."
+    },
+    {
+      "id": 1466818423,
+      "n": "RED MASHINE"
+    },
+    {
+      "id": 98032504,
+      "n": "Sequent Industry"
+    },
+    {
+      "id": 967501471,
+      "n": "SoT"
+    },
+    {
+      "id": 98766678,
+      "n": "Somos la Muerte"
+    },
+    {
+      "id": 98644227,
+      "n": "Stainganistan"
+    },
+    {
+      "id": 98789487,
+      "n": "The Imperium Sunset"
+    },
+    {
+      "id": 98416511,
+      "n": "The Reborn"
+    },
+    {
+      "id": 1766340630,
+      "n": "Tomorrow Never Dies"
+    },
+    {
+      "id": 1053573856,
+      "n": "V.Q.F."
+    },
+    {
+      "id": 982947821,
+      "n": "War Tactical Groups"
+    },
+    {
+      "id": 98821214,
+      "n": "fructus graves"
+    }
   ]
 }

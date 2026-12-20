@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DarkSide. — EVE Online Alliance [.-D-.]</title>
+<meta name="description" content="DarkSide. — PvP-альянс EVE Online с 2014 года. 91.7T ISK destroyed, 361K kills. Рекрутинг открыт.">
+<!-- OG: заглушки, og:image заменить на реальный /og.png при деплое -->
+<meta property="og:title" content="DarkSide. — EVE Online Alliance">
+<meta property="og:description" content="PvP-альянс с 2014 года. 91.7T ISK destroyed · 361,062 kills · recrutement open.">
+<meta property="og:image" content="/og.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070809'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23e11d2e' stroke-width='3'/%3E%3Cpath d='M16 6 A10 10 0 0 1 16 26 L16 6Z' fill='%23070809'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#070809; --bg2:#0c0e11; --panel:#101318; --line:#1c2129;
+    --text:#e8e9ea; --muted:#8b919c; --dim:#5a6069;
+    --red:#e11d2e; --red-dim:#7a1219; --green:#3fb950;
+    --mono:ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace;
+    --sans:-apple-system,'Segoe UI',Roboto,Inter,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ---------- фоновая космическая пыль ---------- */
+  .dust{position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(1px 1px at 12% 28%, rgba(255,255,255,.35) 50%, transparent 51%),
+      radial-gradient(1px 1px at 78% 12%, rgba(255,255,255,.25) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 55% 62%, rgba(255,255,255,.18) 50%, transparent 51%),
+      radial-gradient(1px 1px at 32% 82%, rgba(255,255,255,.22) 50%, transparent 51%),
+      radial-gradient(1px 1px at 88% 48%, rgba(225,29,46,.35) 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 68% 90%, rgba(255,255,255,.15) 50%, transparent 51%),
+      radial-gradient(1px 1px at 5% 60%, rgba(255,255,255,.2) 50%, transparent 51%),
+      radial-gradient(1px 1px at 45% 40%, rgba(255,255,255,.12) 50%, transparent 51%);
+  }
+  .glow{position:fixed;z-index:0;pointer-events:none;width:60vw;height:60vw;left:50%;top:-30vw;transform:translateX(-50%);
+    background:radial-gradient(circle, rgba(225,29,46,.07), transparent 60%);}
+
+  header.top{position:relative;z-index:2;border-bottom:1px solid var(--line)}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  header.top .l b{color:var(--text);font-weight:600}
+  header.top a:hover{color:var(--text)}
+
+  /* ---------- HERO: постер ---------- */
+  .hero{position:relative;z-index:1;min-height:calc(100vh - 220px);display:flex;flex-direction:column;justify-content:center;text-align:center;padding:64px 0 48px}
+  .est{font-family:var(--mono);font-size:12px;letter-spacing:.5em;color:var(--dim);text-transform:uppercase}
+  .ticker{font-family:var(--mono);font-weight:700;font-size:clamp(72px,17vw,220px);line-height:1;letter-spacing:-.02em;margin:24px 0 8px;color:var(--text);text-shadow:0 0 40px rgba(225,29,46,.35), 0 0 120px rgba(225,29,46,.15)}
+  .ticker .d{color:var(--red)}
+  .name{font-size:clamp(22px,4vw,34px);font-weight:600;letter-spacing:.35em;text-transform:uppercase;margin-bottom:18px}
+  .name span{color:var(--red)}
+  .tagline{max-width:520px;margin:0 auto 40px;color:var(--muted);font-size:15px}
+  .tagline mark{background:none;color:var(--red);font-weight:600}
+  .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:14px 32px;border:1px solid var(--line);border-radius:2px;transition:.2s;color:var(--muted)}
+  .btn:hover{color:var(--text);border-color:var(--muted)}
+  .btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+  .btn.primary:hover{background:#c9172a;box-shadow:0 0 30px rgba(225,29,46,.4)}
+
+  /* ---------- статистика ---------- */
+  .stats{position:relative;z-index:1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(7,8,9,.6)}
+  .stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border-left:1px solid var(--line);border-right:1px solid var(--line)}
+  .stat{background:var(--bg);padding:28px 16px;text-align:center}
+  .stat .v{font-family:var(--mono);font-size:clamp(24px,3.4vw,40px);font-weight:700;letter-spacing:-.02em}
+  .stat .v small{font-size:.55em;color:var(--red);font-weight:600;vertical-align:baseline}
+  .stat .k{margin-top:6px;font-family:var(--mono);font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--dim)}
+
+  /* ---------- секции ---------- */
+  section{position:relative;z-index:1;padding:72px 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:28px;gap:16px;flex-wrap:wrap}
+  .sec-head h2{font-family:var(--mono);font-size:14px;letter-spacing:.4em;text-transform:uppercase;color:var(--text);font-weight:600}
+  .sec-head h2::before{content:'// ';color:var(--red)}
+  .sec-head .sub{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.1em}
+
+  /* ---------- kill feed ---------- */
+  .feed{background:var(--panel);border:1px solid var(--line);border-radius:4px;overflow:hidden;font-family:var(--mono);font-size:13px}
+  .feed-head{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--bg2);font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 8px var(--red);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .feed-head .src{margin-left:auto;letter-spacing:.05em;text-transform:none;color:var(--dim)}
+  .feed a.row{display:grid;grid-template-columns:52px 44px 1.1fr 1fr 1.6fr 110px;gap:10px;padding:9px 16px;border-bottom:1px solid rgba(28,33,41,.5);align-items:center;color:var(--muted);opacity:0;transform:translateY(6px);animation:in .4s forwards}
+  @keyframes in{to{opacity:1;transform:none}}
+  .feed a.row:hover{background:rgba(225,29,46,.06);color:var(--text)}
+  .feed a.row:last-child{border-bottom:none}
+  .feed a.row img{width:32px;height:32px;border-radius:2px;background:#0c0e11}
+  .t{color:var(--dim)}
+  .kmark{color:var(--red);font-weight:700}
+  .ship{color:var(--text);font-weight:600}
+  .sys{color:#6ea8fe}
+  .vic{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vic .c{color:var(--dim)}
+  .isk{color:var(--green);text-align:right}
+  @media(max-width:760px){
+    .feed a.row{grid-template-columns:40px 36px 1fr 80px;font-size:12px}
+    .feed a.row .sys,.feed a.row .vic{display:none}
+  }
+
+  /* ---------- ссылки ---------- */
+  .links{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+  .link{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:18px;transition:.2s;display:flex;flex-direction:column;gap:4px}
+  .link:hover{border-color:var(--red-dim);background:#12161c;transform:translateY(-2px)}
+  .link .n{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.08em}
+  .link .u{font-family:var(--mono);font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .link .ph{margin-top:8px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:var(--red);text-transform:uppercase}
+
+  /* ---------- рекрутинг ---------- */
+  .recruit{border:1px solid var(--line);border-radius:4px;background:linear-gradient(180deg,var(--panel),var(--bg2));padding:40px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+  .recruit h3{font-size:22px;margin-bottom:12px}
+  .recruit p{color:var(--muted);font-size:14px;margin-bottom:16px}
+  .reqs{list-style:none;font-family:var(--mono);font-size:13px;color:var(--muted)}
+  .reqs li{padding:9px 0;border-bottom:1px solid rgba(28,33,41,.6)}
+  .reqs li::before{content:'▸ ';color:var(--red)}
+  .recruit .ph-note{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--red);text-transform:uppercase;margin-top:14px}
+  @media(max-width:760px){.recruit{grid-template-columns:1fr;padding:24px}.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(5){grid-column:span 2}}
+
+  /* ---------- топ категорий ---------- */
+  .cats{display:grid;gap:10px}
+  .cat{display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:center;font-family:var(--mono);font-size:13px}
+  .cat .n{color:var(--muted)}
+  .cat .bar{height:8px;background:var(--bg2);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+  .cat .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red-dim),var(--red));width:0;transition:width 1s ease}
+  .cat .v{color:var(--dim);font-size:12px;min-width:170px;text-align:right}
+  .cat .v b{color:var(--text)}
+  @media(max-width:600px){.cat{grid-template-columns:110px 1fr}.cat .v{display:none}}
+
+  .corps{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .corp{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:10px 12px;font-family:var(--mono);font-size:12px;color:var(--muted);transition:.2s;overflow:hidden}
+  .corp:hover{border-color:var(--red-dim);color:var(--text)}
+  .corp img{width:32px;height:32px;flex:none;border-radius:2px}
+  .corp span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .corp.more{justify-content:center;color:var(--dim);cursor:default}
+
+  footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:32px 0;font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer a:hover{color:var(--text)}
+  .changeme{outline:1px dashed var(--red-dim);outline-offset:4px}
+</style>
+</head>
+<body>
+<div class="dust"></div><div class="glow"></div>
+
+<header class="top">
+  <div class="wrap">
+    <div class="l"><b>DARKSIDE.</b> // eve online</div>
+    <nav><a href="#links">Сервисы</a> · <a href="#recruit">Вступить</a> · <a href="#feed">Киллборд</a></nav>
+  </div>
+</header>
+
+<!-- ================= HERO (постер) ================= -->
+<div class="hero">
+  <div class="wrap">
+    <div class="est">EVE ONLINE · EST. 2014</div>
+    <div class="ticker">.-<span class="d">D</span>-.</div>
+    <div class="name">DarkSide<span>.</span></div>
+    <!-- FIXME(заглушка): слоган альянса -->
+    <p class="tagline changeme">[Слоган альянса — заглушка] Мы работаем в тени. Тысячи кораблей уничтожены, миллиарды сожжены. <mark>Тёмная сторона — это дисциплина.</mark></p>
+    <div class="ctas">
+      <!-- FIXME(заглушка): ссылка заявки на рекрутинг -->
+      <a class="btn primary changeme" href="#recruit">Вступить в альянс</a>
+      <a class="btn" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener">Discord</a>
+      <a class="btn" href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener">Killboard ↗</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= СТАТИСТИКА ================= -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><div class="v">91.73<small>T</small></div><div class="k">ISK destroyed</div></div>
+    <div class="stat"><div class="v">361,062</div><div class="k">ships destroyed</div></div>
+    <div class="stat"><div class="v">83.9<small>%</small></div><div class="k">efficiency</div></div>
+    <div class="stat"><div class="v">514</div><div class="k">pilots</div></div>
+    <div class="stat"><div class="v">12<small>+ yrs</small></div><div class="k">since 2014</div></div>
+  </div>
+</div>
+
+<!-- ================= KILL FEED ================= -->
+<section id="feed">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Kill feed</h2>
+      <div class="sub">zkillboard.com · снапшот 2026-12-20 20:51 UTC</div>
+    </div>
+    <div class="feed">
+      <div class="feed-head"><span class="dot"></span> LIVE · последние уничтожения <span class="src">источник: zkillboard api</span></div>
+      <div id="feedRows"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ССЫЛКИ ================= -->
+<section id="links" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Быстрые ссылки</h2><div class="sub">сервисы альянса</div></div>
+    <div class="links">
+      <!-- FIXME: auth.dark-side.space — реальный AllianceAuth домен, url ведёт туда -->
+      <a class="link changeme" href="https://auth.dark-side.space" target="_blank" rel="noopener"><span class="n">AllianceAuth</span><span class="u">auth.dark-side.space</span><span class="ph">ok · проверить</span></a>
+      <a class="link changeme" href="#"><span class="n">Wanderer · карта</span><span class="u">[заглушка: URL]</span><span class="ph">заглушка</span></a>
+      <a class="link" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener"><span class="n">Discord</span><span class="u">discord.gg/…</span><span class="ph">ok · с zkill</span></a>
+      <a class="link changeme" href="#"><span class="n">TeamSpeak</span><span class="u">[заглушка: адрес]</span><span class="ph">заглушка</span></a>
+      <a class="link" href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener"><span class="n">Killboard</span><span class="u">zkillboard.com/alliance/99004804</span><span class="ph">ok</span></a>
+      <a class="link changeme" href="#"><span class="n">DOTLAN · карта</span><span class="u">[заглушка: URL]</span><span class="ph">заглушка</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= КОРПОРАЦИИ ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Корпорации альянса</h2><div class="sub">22 member corporations</div></div>
+    <div class="corps" id="corpsGrid"></div>
+  </div>
+</section>
+
+<!-- ================= РЕКРУТИНГ ================= -->
+<section id="recruit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Рекрутинг</h2><div class="sub">мы набираем</div></div>
+    <div class="recruit changeme">
+      <div>
+        <h3>DarkSide. открывает двери</h3>
+        <!-- FIXME(заглушка): описание альянса для рекрутинга -->
+        <p>[Заглушка] Альянс с 2014 года ведёт активные боевые операции. PvP-флоты, капитальные осады, охота. Своя инфраструктура: AllianceAuth, карта, Teamspeak, Discord. Русскоязычное ядро, европейские таймзоны.</p>
+        <p>[Заглушка: условия — налоги, SRP, обязательства по активности,Trial/Omega]</p>
+        <!-- FIXME(заглушка): куда ведёт заявка -->
+        <a class="btn primary" href="#">Подать заявку ↗</a>
+        <div class="ph-note">заглушка: ссылка заявки (discord / aa-форма)</div>
+      </div>
+      <ul class="reqs">
+        <li>[Заглушка] Мин. SP: 10M+</li>
+        <li>[Заглушка] Omega-аккаунт обязателен</li>
+        <li>[Заглушка] Активность: 2–3 флота/нед</li>
+        <li>[Заглушка] Microphone: TS/Discord обязателен</li>
+        <li>[Заглушка] Таймзона: EU/RU prime</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ТОП КАТЕГОРИЙ ================= -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><h2>Специализация</h2><div class="sub">ISK destroyed by category · all-time</div></div>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>© 2014–2026 DarkSide. · [домен-заглушка: www.dark-side.space]</div>
+    <div>EVE Online and the EVE logo are trademarks of CCP hf. Not affiliated with CCP.</div>
+    <div>data: <a href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener">zkillboard</a> · esi</div>
+  </div>
+</footer>
+
+<script>
+/* ===== данные из data.json (генерируется scripts/update_data.py) ===== */
+let FEED = [], CORPS = [], CATS = [], STATS = {}, SITE = {};
+const fmtIsk=v=>v==null?'—':(v>=1e12?(v/1e12).toFixed(2)+'T':v>=1e9?(v/1e9).toFixed(2)+'B':v>=1e6?(v/1e6).toFixed(1)+'M':Math.round(v/1e3)+'K');
+
+fetch('data.json', {cache: 'no-cache'})
+  .then(r => r.json())
+  .then(d => {
+    SITE = d.site || {};
+    STATS = d.stats || {};
+    FEED = (d.kill_feed || []).map(k => ({
+      hm: k.hm, tid: k.ship_type_id, ship: k.ship, sys: k.system,
+      vic: k.victim, corp: k.corp, isk: k.isk, url: k.url
+    }));
+    CORPS = d.corporations || [];
+    CATS = (d.top_groups || []).map(g => ({n: g.name, k: g.kills, isk: g.iskD / 1e12}));
+    boot();
+  })
+  .catch(err => {
+    document.getElementById('feedRows').innerHTML =
+      '<div class="row" style="display:block;animation:none;opacity:1">⚠ data.json недоступен</div>';
+    console.error(err);
+  });
+
+function boot() {
+  renderStats();
+  renderFeed();
+  renderLinks();
+  renderRecruit();
+  renderCorps();
+  renderCats();
+}
+
+/* корпорации: логотипы из images.evetech.net */
+function renderCorps() {
+  document.getElementById('corpsGrid').innerHTML = CORPS.map(c=>
+   `<a class="corp" href="https://zkillboard.com/corporation/${c.id}/" target="_blank" rel="noopener" title="${c.n}">
+      <img src="https://images.evetech.net/corporations/${c.id}/logo?size=64" alt="" loading="lazy">
+      <span>${c.n}</span>
+    </a>`).join('');
+}
+
+function renderLinks() {
+  const box = document.querySelector('.links');
+  if (!box || !SITE.links) return;
+  box.innerHTML = SITE.links.map(l=>
+   `<a class="link${l.placeholder ? ' changeme' : ''}" href="${l.u}" ${l.u.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>
+      <span class="n">${l.n}</span><span class="u">${l.hint}</span>
+      <span class="ph">${l.placeholder ? 'заглушка' : (l.hint.includes('заглушка') ? 'заглушка' : 'ok')}</span>
+    </a>`).join('');
+}
+
+function renderRecruit() {
+  const r = SITE.recruit;
+  if (!r) return;
+  document.querySelector('.recruit h3').textContent = r.title;
+  const ps = document.querySelectorAll('.recruit p');
+  if (ps.length >= 2) { ps[0].textContent = r.body[0]; ps[1].textContent = r.body[1]; }
+  const cta = document.querySelector('.recruit a.btn.primary');
+  if (cta) { cta.href = r.cta.url; cta.textContent = r.cta.label; }
+  document.querySelector('.reqs').innerHTML = r.reqs.map(x=>`<li>${x}</li>`).join('');
+}
+
+function renderStats() {
+  const s = STATS;
+  const T = s.iskDestroyed / 1e12;
+  const stats = [
+    [T.toFixed(2), 'T', 'ISK destroyed'],
+    [s.shipsDestroyed.toLocaleString('en-US'), '', 'ships destroyed'],
+    [s.efficiency.toFixed(1), '%', 'efficiency'],
+    [s.members != null ? s.members.toLocaleString('en-US') : '—', '', 'pilots'],
+    [new Date().getUTCFullYear() - (s.founded_year || 2014), '+ yrs', 'since ' + (s.founded_year || 2014)]
+  ];
+  document.querySelector('.stats .wrap').innerHTML = stats.map(([v, suf, k])=>
+   `<div class="stat"><div class="v">${v}<small>${suf}</small></div><div class="k">${k}</div></div>`).join('');
+}
+
+function renderFeed() {
+  document.getElementById('feedRows').innerHTML = FEED.map((r,i)=>
+   `<a class="row" href="${r.url}" target="_blank" rel="noopener" style="animation-delay:${i*70}ms">
+      <span class="t">${r.hm}</span>
+      <img src="https://images.evetech.net/types/${r.tid}/render?size=32" alt="" loading="lazy" title="${r.ship}">
+      <span class="ship">${r.ship}</span>
+      <span class="sys">${r.sys}</span>
+      <span class="vic">${r.vic} <span class="c">[${r.corp}]</span></span>
+      <span class="isk">${fmtIsk(r.isk)}</span>
+    </a>`).join('');
+}
+
+function renderCats() {
+  if (!CATS.length) return;
+  const max = CATS[0].isk;
+  document.getElementById('cats').innerHTML = CATS.map(c=>
+   `<div class="cat">
+      <span class="n">${c.n}</span>
+      <span class="bar"><i data-w="${(c.isk/max*100).toFixed(1)}"></i></span>
+      <span class="v"><b>${c.isk.toFixed(2)}T</b> ISK · ${c.k.toLocaleString('en-US')} kills</span>
+    </div>`).join('');
+  requestAnimationFrame(()=>setTimeout(()=>
+    document.querySelectorAll('.cat .bar i').forEach(b=>b.style.width=b.dataset.w+'%'),150));
+}
+</script>
+</body>
+</html>

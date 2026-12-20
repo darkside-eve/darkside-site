@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# dry-run artifacts
+data.json.tmp
+*.bak
+
+# planning (kept out of the Pages site)
+.planning/

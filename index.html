@@ -182,7 +182,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>Kill feed</h2>
-      <div class="sub">zkillboard.com · снапшот 2026-12-20 20:51 UTC</div>
+      <div class="sub" id="feedSub">zkillboard.com</div>
     </div>
     <div class="feed">
       <div class="feed-head"><span class="dot"></span> LIVE · последние уничтожения <span class="src">источник: zkillboard api</span></div>
@@ -258,13 +258,14 @@
 
 <script>
 /* ===== данные из data.json (генерируется scripts/update_data.py) ===== */
-let FEED = [], CORPS = [], CATS = [], STATS = {}, SITE = {};
+let FEED = [], CORPS = [], CATS = [], STATS = {}, SITE = {}, DATA_TS = '';
 const fmtIsk=v=>v==null?'—':(v>=1e12?(v/1e12).toFixed(2)+'T':v>=1e9?(v/1e9).toFixed(2)+'B':v>=1e6?(v/1e6).toFixed(1)+'M':Math.round(v/1e3)+'K');
 
 fetch('data.json', {cache: 'no-cache'})
   .then(r => r.json())
   .then(d => {
     SITE = d.site || {};
+    DATA_TS = d.data_updated_at || '';
     STATS = d.stats || {};
     FEED = (d.kill_feed || []).map(k => ({
       hm: k.hm, tid: k.ship_type_id, ship: k.ship, sys: k.system,
@@ -281,6 +282,8 @@ fetch('data.json', {cache: 'no-cache'})
   });
 
 function boot() {
+  const sub = document.getElementById('feedSub');
+  if (sub && DATA_TS) sub.textContent = 'zkillboard.com · snapshot ' + DATA_TS;
   renderStats();
   renderFeed();
   renderLinks();

@@ -102,7 +102,9 @@
   .links{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
   .link{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:18px;transition:.2s;display:flex;flex-direction:column;gap:4px}
   .link:hover{border-color:var(--red-dim);background:#12161c;transform:translateY(-2px)}
-  .link .n{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.08em}
+  .link .n{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:8px}
+  .link .n .ext{margin-left:auto;font-size:12px;color:var(--dim);transition:.2s}
+  .link:hover .ext{color:var(--red)}
   .link .u{font-family:var(--mono);font-size:11px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .link .ph{margin-top:8px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:var(--red);text-transform:uppercase}
 
@@ -127,7 +129,6 @@
   footer{position:relative;z-index:1;border-top:1px solid var(--line);padding:32px 0;font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em}
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   footer a:hover{color:var(--text)}
-  .changeme{outline:1px dashed var(--red-dim);outline-offset:4px}
 
   /* ---------- форма заявки ---------- */
   .modal{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(4,5,6,.8);backdrop-filter:blur(4px)}
@@ -167,11 +168,8 @@
     <div class="est">EVE ONLINE · С 2014 ГОДА</div>
     <div class="ticker">.-<span class="d">D</span>-.</div>
     <div class="name">DarkSide<span>.</span></div>
-    <!-- FIXME(заглушка): слоган альянса -->
-    <p class="tagline changeme">[Слоган альянса — заглушка] Мы работаем в тени. Тысячи кораблей уничтожены, миллиарды сожжены. <mark>Тёмная сторона — это дисциплина.</mark></p>
     <div class="ctas">
-      <!-- FIXME(заглушка): ссылка заявки на рекрутинг -->
-      <a class="btn primary changeme" href="#recruit" data-apply>Вступить в альянс</a>
+    <a class="btn primary" href="#recruit" data-apply>Вступить в альянс</a>
       <a class="btn" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener">Discord</a>
       <a class="btn" href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener">Киллборд ↗</a>
     </div>
@@ -194,7 +192,6 @@
   <div class="wrap">
     <div class="sec-head">
       <h2>Килл-фид</h2>
-      <div class="sub" id="feedSub">zkillboard.com</div>
     </div>
     <div class="feed">
       <div class="feed-head"><span class="dot"></span> LIVE · последние уничтожения <span class="src">источник: zkillboard api</span></div>
@@ -206,13 +203,12 @@
 <!-- ================= ССЫЛКИ ================= -->
 <section id="links" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><h2>Быстрые ссылки</h2><div class="sub">сервисы альянса</div></div>
+    <div class="sec-head"><h2>Быстрые ссылки</h2></div>
     <div class="links">
-      <a class="link" href="https://auth.dark-side.space" target="_blank" rel="noopener"><span class="n">AllianceAuth</span><span class="u">auth.dark-side.space</span><span class="ph">ok</span></a>
-      <a class="link" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener"><span class="n">Discord</span><span class="u">discord.gg/…</span><span class="ph">ok</span></a>
-      <a class="link" href="ts3://ts.dark-side.space"><span class="n">TeamSpeak</span><span class="u">ts.dark-side.space</span><span class="ph">ok</span></a>
-      <a class="link" href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener"><span class="n">Killboard</span><span class="u">zkillboard.com/alliance/99004804</span><span class="ph">ok</span></a>
-      <a class="link" href="https://evemaps.dotlan.net/alliance/DarkSide." target="_blank" rel="noopener"><span class="n">DOTLAN · карта</span><span class="u">evemaps.dotlan.net/alliance/DarkSide.</span><span class="ph">ok</span></a>
+      <a class="link" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener"><span class="n">Discord<span class="ext">↗</span></span></a>
+      <a class="link" href="ts3://ts.dark-side.space"><span class="n">TeamSpeak<span class="ext">↗</span></span></a>
+      <a class="link" href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener"><span class="n">Killboard<span class="ext">↗</span></span></a>
+      <a class="link" href="https://evemaps.dotlan.net/alliance/DarkSide." target="_blank" rel="noopener"><span class="n">DOTLAN · карта<span class="ext">↗</span></span></a>
     </div>
   </div>
 </section>
@@ -220,7 +216,7 @@
 <!-- ================= КОРПОРАЦИИ ================= -->
 <section style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><h2>Корпорации альянса</h2><div class="sub">22 корпорации в альянсе</div></div>
+    <div class="sec-head"><h2>Корпорации альянса</h2></div>
     <div class="corps" id="corpsGrid"></div>
   </div>
 </section>
@@ -228,23 +224,16 @@
 <!-- ================= РЕКРУТИНГ ================= -->
 <section id="recruit" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><h2>Рекрутинг</h2><div class="sub">мы набираем</div></div>
-    <div class="recruit changeme">
+    <div class="sec-head"><h2>Рекрутинг</h2></div>
+    <div class="recruit">
       <div>
         <h3>DarkSide. открывает двери</h3>
-        <!-- FIXME(заглушка): описание альянса для рекрутинга -->
-        <p>[Заглушка] Альянс с 2014 года ведёт активные боевые операции. PvP-флоты, капитальные осады, охота. Своя инфраструктура: AllianceAuth, карта, Teamspeak, Discord. Русскоязычное ядро, европейские таймзоны.</p>
-        <p>[Заглушка: условия — налоги, SRP, обязательства по активности,Trial/Omega]</p>
-        <!-- FIXME(заглушка): куда ведёт заявка -->
+        <p>Русскоязычный PvP-альянс с 2014 года: охота в лоу и нулях, капитальные осады и разборы боёв, которые не жалко. Свои фиты «одобрено Минздравом», карта, Teamspeak и Discord. Ядро русскоязычное, таймзона — EU/RU prime.</p>
         <a class="btn primary" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener" data-apply>Подать заявку ↗</a>
         <div class="ph-note">заявка через форму — уходит офицерам рекрутинга</div>
       </div>
       <ul class="reqs">
         <li>Мин. SP: 20M+</li>
-        <li>[Заглушка] Omega-аккаунт обязателен</li>
-        <li>[Заглушка] Активность: 2–3 флота/нед</li>
-        <li>[Заглушка] Microphone: TS/Discord обязателен</li>
-        <li>[Заглушка] Таймзона: EU/RU prime</li>
       </ul>
     </div>
   </div>
@@ -336,9 +325,8 @@ function renderLinks() {
   const box = document.querySelector('.links');
   if (!box || !SITE.links) return;
   box.innerHTML = SITE.links.map(l=>
-   `<a class="link${l.placeholder ? ' changeme' : ''}" href="${l.u}" ${l.u.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>
-      <span class="n">${l.n}</span><span class="u">${l.hint}</span>
-      <span class="ph">${l.placeholder ? 'заглушка' : (l.hint.includes('заглушка') ? 'заглушка' : 'ok')}</span>
+   `<a class="link" href="${l.u}" ${l.u.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>
+      <span class="n">${l.n}<span class="ext">↗</span></span>
     </a>`).join('');
 }
 

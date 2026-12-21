@@ -117,15 +117,6 @@
   @media(max-width:760px){.recruit{grid-template-columns:1fr;padding:24px}.stats .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(5){grid-column:span 2}}
 
   /* ---------- топ категорий ---------- */
-  .cats{display:grid;gap:10px}
-  .cat{display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:center;font-family:var(--mono);font-size:13px}
-  .cat .n{color:var(--muted)}
-  .cat .bar{height:8px;background:var(--bg2);border:1px solid var(--line);border-radius:2px;overflow:hidden}
-  .cat .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--red-dim),var(--red));width:0;transition:width 1s ease}
-  .cat .v{color:var(--dim);font-size:12px;min-width:170px;text-align:right}
-  .cat .v b{color:var(--text)}
-  @media(max-width:600px){.cat{grid-template-columns:110px 1fr}.cat .v{display:none}}
-
   .corps{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
   .corp{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:10px 12px;font-family:var(--mono);font-size:12px;color:var(--muted);transition:.2s;overflow:hidden}
   .corp:hover{border-color:var(--red-dim);color:var(--text)}
@@ -238,14 +229,6 @@
   </div>
 </section>
 
-<!-- ================= ТОП КАТЕГОРИЙ ================= -->
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="sec-head"><h2>Специализация</h2><div class="sub">уничтожено ISK по категориям · за всё время</div></div>
-    <div class="cats" id="cats"></div>
-  </div>
-</section>
-
 <footer>
   <div class="wrap">
     <div>© 2014–2026 DarkSide. · dark-side.space</div>
@@ -256,7 +239,7 @@
 
 <script>
 /* ===== данные из data.json (генерируется scripts/update_data.py) ===== */
-let FEED = [], CORPS = [], CATS = [], STATS = {}, SITE = {}, DATA_TS = '';
+let FEED = [], CORPS = [], STATS = {}, SITE = {}, DATA_TS = '';
 const fmtIsk=v=>v==null?'—':(v>=1e12?(v/1e12).toFixed(2)+'T':v>=1e9?(v/1e9).toFixed(2)+'B':v>=1e6?(v/1e6).toFixed(1)+'M':Math.round(v/1e3)+'K');
 
 fetch('data.json', {cache: 'no-cache'})
@@ -270,7 +253,6 @@ fetch('data.json', {cache: 'no-cache'})
       vic: k.victim, corp: k.corp, isk: k.isk, url: k.url
     }));
     CORPS = d.corporations || [];
-    CATS = (d.top_groups || []).map(g => ({n: g.name, k: g.kills, isk: g.iskD / 1e12}));
     boot();
   })
   .catch(err => {
@@ -285,7 +267,6 @@ function boot() {
   renderLinks();
   renderRecruit();
   renderCorps();
-  renderCats();
 }
 
 /* корпорации: логотипы из images.evetech.net */
@@ -342,19 +323,6 @@ function renderFeed() {
       <span class="vic">${r.vic} <span class="c">[${r.corp}]</span></span>
       <span class="isk">${fmtIsk(r.isk)}</span>
     </a>`).join('');
-}
-
-function renderCats() {
-  if (!CATS.length) return;
-  const max = CATS[0].isk;
-  document.getElementById('cats').innerHTML = CATS.map(c=>
-   `<div class="cat">
-      <span class="n">${c.n}</span>
-      <span class="bar"><i data-w="${(c.isk/max*100).toFixed(1)}"></i></span>
-      <span class="v"><b>${c.isk.toFixed(2)}T</b> ISK · ${c.k.toLocaleString('en-US')} киллов</span>
-    </div>`).join('');
-  requestAnimationFrame(()=>setTimeout(()=>
-    document.querySelectorAll('.cat .bar i').forEach(b=>b.style.width=b.dataset.w+'%'),150));
 }
 </script>
 </body>

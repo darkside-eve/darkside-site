@@ -45,15 +45,55 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-21T12:33:32Z",
+  "data_updated_at": "2026-12-21T21:16:55Z",
   "stats": {
-    "iskDestroyed": 91735569167659.0,
-    "shipsDestroyed": 361064,
+    "iskDestroyed": 91735720655319.0,
+    "shipsDestroyed": 361068,
     "efficiency": 87.6,
     "members": 514,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "19:33",
+      "ship_type_id": 89648,
+      "ship": "Venture Consortium Issue",
+      "system": "Ignoitton",
+      "victim": "Skufty",
+      "corp": "State Security Resource Company",
+      "isk": 25783292.93,
+      "url": "https://zkillboard.com/kill/140681732/"
+    },
+    {
+      "hm": "18:50",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "Carrou",
+      "victim": "Jean-Buc Pickard",
+      "corp": "Ouroboros Wealth Management",
+      "isk": 31006734.07,
+      "url": "https://zkillboard.com/kill/140680917/"
+    },
+    {
+      "hm": "14:12",
+      "ship_type_id": 11172,
+      "ship": "Helios",
+      "system": "Naga",
+      "victim": "Mimisa Fabai Secheh",
+      "corp": "Royal Amarr Institute",
+      "isk": 41753020.31,
+      "url": "https://zkillboard.com/kill/140676496/"
+    },
+    {
+      "hm": "13:18",
+      "ship_type_id": 72907,
+      "ship": "Magnate Navy Issue",
+      "system": "Naga",
+      "victim": "6PAT BATAPEYKu",
+      "corp": "zoom1974",
+      "isk": 52944614.5,
+      "url": "https://zkillboard.com/kill/140675620/"
+    },
     {
       "hm": "09:42",
       "ship_type_id": 35832,
@@ -133,46 +173,6 @@
       "corp": "WipeOut Inc.",
       "isk": 193794607.18,
       "url": "https://zkillboard.com/kill/140663532/"
-    },
-    {
-      "hm": "20:01",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "AW1-2I",
-      "victim": "imre208",
-      "corp": "Enterprise Estonia",
-      "isk": 491418737.79,
-      "url": "https://zkillboard.com/kill/140663430/"
-    },
-    {
-      "hm": "20:01",
-      "ship_type_id": 11182,
-      "ship": "Cheetah",
-      "system": "AW1-2I",
-      "victim": "imre208",
-      "corp": "Enterprise Estonia",
-      "isk": 301786987.19,
-      "url": "https://zkillboard.com/kill/140663426/"
-    },
-    {
-      "hm": "19:46",
-      "ship_type_id": 621,
-      "ship": "Caracal",
-      "system": "Omigiav",
-      "victim": "Valerie Nuitcite",
-      "corp": "Astral Acquisitions Inc.",
-      "isk": 33367346.78,
-      "url": "https://zkillboard.com/kill/140663151/"
-    },
-    {
-      "hm": "19:45",
-      "ship_type_id": 33153,
-      "ship": "Drake Navy Issue",
-      "system": "Omigiav",
-      "victim": "Irana Habalu",
-      "corp": "Astral Acquisitions Inc.",
-      "isk": 176372365.68,
-      "url": "https://zkillboard.com/kill/140663140/"
     }
   ],
   "top_groups": [
@@ -211,10 +211,6 @@
     {
       "id": 98841071,
       "n": "37 days to Void"
-    },
-    {
-      "id": 98748121,
-      "n": "Community of raiders"
     },
     {
       "id": 98834307,

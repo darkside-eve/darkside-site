@@ -55,15 +55,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-21T05:00:20Z",
+  "data_updated_at": "2026-12-21T12:33:32Z",
   "stats": {
-    "iskDestroyed": 91734546769121.0,
-    "shipsDestroyed": 361063,
+    "iskDestroyed": 91735569167659.0,
+    "shipsDestroyed": 361064,
     "efficiency": 87.6,
     "members": 514,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "09:42",
+      "ship_type_id": 35832,
+      "ship": "Astrahus",
+      "system": "J162349",
+      "victim": "Unknown",
+      "corp": "fly safe corporation",
+      "isk": 1022398538.45,
+      "url": "https://zkillboard.com/kill/140673392/"
+    },
     {
       "hm": "20:51",
       "ship_type_id": 3756,
@@ -173,16 +183,6 @@
       "corp": "Astral Acquisitions Inc.",
       "isk": 176372365.68,
       "url": "https://zkillboard.com/kill/140663140/"
-    },
-    {
-      "hm": "19:45",
-      "ship_type_id": 33153,
-      "ship": "Drake Navy Issue",
-      "system": "Omigiav",
-      "victim": "Jayenne en Cedoulain",
-      "corp": "Astral Acquisitions Inc.",
-      "isk": 182207549.02,
-      "url": "https://zkillboard.com/kill/140663137/"
     }
   ],
   "top_groups": [
@@ -198,8 +198,8 @@
     },
     {
       "name": "Citadel",
-      "kills": 353,
-      "iskD": 7211198710282.0
+      "kills": 354,
+      "iskD": 7212221108820.0
     },
     {
       "name": "Marauder",

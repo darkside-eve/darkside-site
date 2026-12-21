@@ -15,21 +15,14 @@
         "hint": "auth.dark-side.space"
       },
       {
-        "n": "Wanderer · карта",
-        "u": "#",
-        "hint": "[заглушка: URL]",
-        "placeholder": true
-      },
-      {
         "n": "Discord",
         "u": "https://discord.gg/dPfMeCSm9V",
         "hint": "discord.gg/…"
       },
       {
         "n": "TeamSpeak",
-        "u": "#",
-        "hint": "[заглушка: адрес]",
-        "placeholder": true
+        "u": "ts3://ts.dark-side.space",
+        "hint": "ts.dark-side.space"
       },
       {
         "n": "Killboard",
@@ -38,9 +31,8 @@
       },
       {
         "n": "DOTLAN · карта",
-        "u": "#",
-        "hint": "[заглушка: URL]",
-        "placeholder": true
+        "u": "https://evemaps.dotlan.net/alliance/DarkSide.",
+        "hint": "evemaps.dotlan.net/alliance/DarkSide."
       }
     ],
     "recruit": {
@@ -50,12 +42,12 @@
         "[Заглушка: условия — налоги, SRP, обязательства по активности, Trial/Omega]"
       ],
       "cta": {
-        "label": "Подать заявку ↗",
-        "url": "#",
-        "note": "заглушка: ссылка заявки (discord / aa-форма)"
+        "label": "Подать заявку в Discord ↗",
+        "url": "https://discord.gg/dPfMeCSm9V",
+        "note": ""
       },
       "reqs": [
-        "[Заглушка] Мин. SP: 10M+",
+        "Мин. SP: 20M+",
         "[Заглушка] Omega-аккаунт обязателен",
         "[Заглушка] Активность: 2–3 флота/нед",
         "[Заглушка] Microphone: TS/Discord обязателен",

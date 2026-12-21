@@ -128,6 +128,27 @@
   footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   footer a:hover{color:var(--text)}
   .changeme{outline:1px dashed var(--red-dim);outline-offset:4px}
+
+  /* ---------- форма заявки ---------- */
+  .modal{position:fixed;inset:0;z-index:10;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(4,5,6,.8);backdrop-filter:blur(4px)}
+  .modal.open{display:flex}
+  .modal .box{width:100%;max-width:440px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:28px;max-height:90vh;overflow:auto}
+  .modal h3{font-family:var(--mono);font-size:14px;letter-spacing:.3em;text-transform:uppercase;margin-bottom:6px}
+  .modal .sub{font-family:var(--mono);font-size:11px;color:var(--dim);margin-bottom:20px}
+  .modal .close{float:right;background:none;border:none;color:var(--dim);font-family:var(--mono);font-size:16px;cursor:pointer}
+  .modal .close:hover{color:var(--text)}
+  .f-row{margin-bottom:12px}
+  .f-row label{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+  .f-row input,.f-row select,.f-row textarea{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:2px;color:var(--text);font-family:var(--sans);font-size:14px;padding:10px 12px;outline:none}
+  .f-row input:focus,.f-row select:focus,.f-row textarea:focus{border-color:var(--red-dim)}
+  .f-row textarea{resize:vertical;min-height:64px}
+  .f-row.hp{position:absolute;left:-9999px} /* honeypot: невидимо для человека */
+  .f-note{font-family:var(--mono);font-size:11px;color:var(--dim);margin-top:12px;text-align:center}
+  .f-status{font-family:var(--mono);font-size:12px;margin-top:12px;min-height:16px;text-align:center}
+  .f-status.err{color:var(--red)}
+  .f-status.ok{color:var(--green)}
+  .modal .btn.primary{width:100%;margin-top:6px;cursor:pointer}
+  .modal .btn.primary:disabled{opacity:.5;cursor:wait}
 </style>
 </head>
 <body>
@@ -150,7 +171,7 @@
     <p class="tagline changeme">[Слоган альянса — заглушка] Мы работаем в тени. Тысячи кораблей уничтожены, миллиарды сожжены. <mark>Тёмная сторона — это дисциплина.</mark></p>
     <div class="ctas">
       <!-- FIXME(заглушка): ссылка заявки на рекрутинг -->
-      <a class="btn primary changeme" href="#recruit">Вступить в альянс</a>
+      <a class="btn primary changeme" href="#recruit" data-apply>Вступить в альянс</a>
       <a class="btn" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener">Discord</a>
       <a class="btn" href="https://zkillboard.com/alliance/99004804/" target="_blank" rel="noopener">Киллборд ↗</a>
     </div>
@@ -215,8 +236,8 @@
         <p>[Заглушка] Альянс с 2014 года ведёт активные боевые операции. PvP-флоты, капитальные осады, охота. Своя инфраструктура: AllianceAuth, карта, Teamspeak, Discord. Русскоязычное ядро, европейские таймзоны.</p>
         <p>[Заглушка: условия — налоги, SRP, обязательства по активности,Trial/Omega]</p>
         <!-- FIXME(заглушка): куда ведёт заявка -->
-        <a class="btn primary" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener">Подать заявку в Discord ↗</a>
-        <div class="ph-note">заглушка: ссылка заявки (discord / aa-форма)</div>
+        <a class="btn primary" href="https://discord.gg/dPfMeCSm9V" target="_blank" rel="noopener" data-apply>Подать заявку ↗</a>
+        <div class="ph-note">заявка через форму — уходит офицерам рекрутинга</div>
       </div>
       <ul class="reqs">
         <li>Мин. SP: 20M+</li>
@@ -228,6 +249,39 @@
     </div>
   </div>
 </section>
+
+<!-- ================= МОДАЛКА ЗАЯВКИ ================= -->
+<div class="modal" id="applyModal" aria-hidden="true">
+  <div class="box" role="dialog" aria-labelledby="applyTitle">
+    <button class="close" id="applyClose" aria-label="Закрыть">✕</button>
+    <h3 id="applyTitle">Заявка на вступление</h3>
+    <div class="sub">// darkside recruitment</div>
+    <form id="applyForm" novalidate>
+      <div class="f-row"><label for="f-pilot">Имя пилота *</label><input id="f-pilot" name="pilot" required maxlength="100" placeholder="Char Name"></div>
+      <div class="f-row"><label for="f-corp">Текущая корпорация</label><input id="f-corp" name="corp" maxlength="100" placeholder="CORP / безкорпорный"></div>
+      <div class="f-row"><label for="f-sp">Skillpoints</label><select id="f-sp" name="sp">
+        <option value="">не указано</option>
+        <option value="< 5M">&lt; 5M</option>
+        <option value="5–20M">5–20M</option>
+        <option value="20–50M">20–50M</option>
+        <option value="50–100M">50–100M</option>
+        <option value="> 100M">&gt; 100M</option>
+      </select></div>
+      <div class="f-row"><label for="f-activity">Активность</label><select id="f-activity" name="activity">
+        <option value="">не указано</option>
+        <option value="1–2 флота/нед">1–2 флота/нед</option>
+        <option value="2–3 флота/нед">2–3 флота/нед</option>
+        <option value="ежедневно">ежедневно</option>
+      </select></div>
+      <div class="f-row"><label for="f-contact">Discord / Telegram для связи *</label><input id="f-contact" name="contact" required maxlength="100" placeholder="@nickname"></div>
+      <div class="f-row"><label for="f-comment">Комментарий</label><textarea id="f-comment" name="comment" maxlength="500" placeholder="чем занимаетесь, чего хотите от альянса"></textarea></div>
+      <div class="f-row hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button type="submit" class="btn primary" id="applySubmit">Отправить заявку</button>
+      <div class="f-status" id="applyStatus"></div>
+      <div class="f-note">заявка уходит офицерам рекрутинга в discord</div>
+    </form>
+  </div>
+</div>
 
 <footer>
   <div class="wrap">
@@ -295,7 +349,7 @@ function renderRecruit() {
   const ps = document.querySelectorAll('.recruit p');
   if (ps.length >= 2) { ps[0].textContent = r.body[0]; ps[1].textContent = r.body[1]; }
   const cta = document.querySelector('.recruit a.btn.primary');
-  if (cta) { cta.href = r.cta.url; cta.textContent = r.cta.label; }
+  if (cta) cta.textContent = r.cta.label;
   document.querySelector('.reqs').innerHTML = r.reqs.map(x=>`<li>${x}</li>`).join('');
 }
 
@@ -324,6 +378,62 @@ function renderFeed() {
       <span class="isk">${fmtIsk(r.isk)}</span>
     </a>`).join('');
 }
+/* ===== заявка на вступление: модалка + отправка на worker → discord ===== */
+const RECRUIT_ENDPOINT = 'https://recruit.hynrey.workers.dev/apply';
+
+const modal = document.getElementById('applyModal');
+const form = document.getElementById('applyForm');
+const status = document.getElementById('applyStatus');
+const submitBtn = document.getElementById('applySubmit');
+
+function openModal() {
+  status.textContent = ''; status.className = 'f-status';
+  modal.classList.add('open');
+  document.getElementById('f-pilot').focus();
+}
+function closeModal() { modal.classList.remove('open'); }
+
+document.querySelectorAll('[data-apply]').forEach(el => {
+  el.addEventListener('click', e => { e.preventDefault(); openModal(); });
+});
+document.getElementById('applyClose').addEventListener('click', closeModal);
+modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const pilot = document.getElementById('f-pilot').value.trim();
+  const contact = document.getElementById('f-contact').value.trim();
+  if (!pilot || !contact) {
+    status.textContent = 'заполните имя пилота и контакт';
+    status.className = 'f-status err';
+    return;
+  }
+  submitBtn.disabled = true;
+  status.textContent = 'отправляем…';
+  status.className = 'f-status';
+  try {
+    const resp = await fetch(RECRUIT_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.fromEntries(new FormData(form))),
+    });
+    const data = await resp.json().catch(() => ({}));
+    if (resp.ok && data.ok) {
+      form.reset();
+      status.textContent = '✓ заявка отправлена. Офицер рекрутинга свяжется с вами.';
+      status.className = 'f-status ok';
+      setTimeout(closeModal, 2500);
+    } else {
+      throw new Error(data.error || 'ошибка ' + resp.status);
+    }
+  } catch (err) {
+    status.textContent = '⚠ не удалось отправить: ' + err.message + '. Попробуйте позже или напишите нам в Discord.';
+    status.className = 'f-status err';
+  } finally {
+    submitBtn.disabled = false;
+  }
+});
 </script>
 </body>
 </html>

@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-22T09:48:43Z",
+  "data_updated_at": "2026-12-22T17:22:40Z",
   "stats": {
-    "iskDestroyed": 91737159836023.0,
-    "shipsDestroyed": 361073,
+    "iskDestroyed": 91742248501932.0,
+    "shipsDestroyed": 361097,
     "efficiency": 87.6,
     "members": 514,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "08:56",
-      "ship_type_id": 29984,
-      "ship": "Tengu",
-      "system": "Amafi",
-      "victim": "Tom Sisko",
-      "corp": "Full Metal Frog Logistics",
-      "isk": 940550686.0,
-      "url": "https://zkillboard.com/kill/140690956/"
+      "hm": "17:06",
+      "ship_type_id": 33155,
+      "ship": "Harbinger Navy Issue",
+      "system": "Gare",
+      "victim": "Obr Obruk",
+      "corp": "ARTEK CAMP",
+      "isk": 189045522.17,
+      "url": "https://zkillboard.com/kill/140697941/"
     },
     {
-      "hm": "08:30",
-      "ship_type_id": 33475,
-      "ship": "Mobile Tractor Unit",
-      "system": "Shafrak",
-      "victim": "Annolieles",
-      "corp": "Euphoria.",
-      "isk": 12224663.34,
-      "url": "https://zkillboard.com/kill/140690686/"
+      "hm": "17:03",
+      "ship_type_id": 37480,
+      "ship": "Bifrost",
+      "system": "Gare",
+      "victim": "CoJloBeu",
+      "corp": "I Shadow of War I",
+      "isk": 58129315.98,
+      "url": "https://zkillboard.com/kill/140697903/"
     },
     {
-      "hm": "07:49",
-      "ship_type_id": 33475,
-      "ship": "Mobile Tractor Unit",
-      "system": "98Q-8O",
-      "victim": "Eleonore Wisdomholder",
-      "corp": "Boondocks Industrial",
-      "isk": 8216226.06,
-      "url": "https://zkillboard.com/kill/140690247/"
+      "hm": "16:27",
+      "ship_type_id": 605,
+      "ship": "Heron",
+      "system": "Kurniainen",
+      "victim": "Hjold Bererund",
+      "corp": "Caldari Consortium Fleet",
+      "isk": 4494640.24,
+      "url": "https://zkillboard.com/kill/140697426/"
     },
     {
-      "hm": "06:31",
-      "ship_type_id": 35683,
-      "ship": "Hecate",
-      "system": "Tisot",
-      "victim": "Alex Graysmith",
-      "corp": "Twenty Minutes Adventure",
-      "isk": 221320604.31,
-      "url": "https://zkillboard.com/kill/140689627/"
+      "hm": "15:41",
+      "ship_type_id": 639,
+      "ship": "Tempest",
+      "system": "Sosan",
+      "victim": "MMingMing5",
+      "corp": "Chaos arbiter",
+      "isk": 228544539.24,
+      "url": "https://zkillboard.com/kill/140696810/"
     },
     {
-      "hm": "19:33",
-      "ship_type_id": 89648,
-      "ship": "Venture Consortium Issue",
-      "system": "Ignoitton",
-      "victim": "Skufty",
-      "corp": "State Security Resource Company",
-      "isk": 25783292.93,
-      "url": "https://zkillboard.com/kill/140681732/"
+      "hm": "15:41",
+      "ship_type_id": 11969,
+      "ship": "Arazu",
+      "system": "Sosan",
+      "victim": "MMingMing3",
+      "corp": "Chaos arbiter",
+      "isk": 169901903.84,
+      "url": "https://zkillboard.com/kill/140696808/"
     },
     {
-      "hm": "18:50",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "Carrou",
-      "victim": "Jean-Buc Pickard",
-      "corp": "Ouroboros Wealth Management",
-      "isk": 31006734.07,
-      "url": "https://zkillboard.com/kill/140680917/"
+      "hm": "15:41",
+      "ship_type_id": 11194,
+      "ship": "Kitsune",
+      "system": "Sosan",
+      "victim": "Neko-Mini-2",
+      "corp": "Chaos arbiter",
+      "isk": 50781909.96,
+      "url": "https://zkillboard.com/kill/140696807/"
     },
     {
-      "hm": "14:12",
-      "ship_type_id": 11172,
-      "ship": "Helios",
-      "system": "Naga",
-      "victim": "Mimisa Fabai Secheh",
-      "corp": "Royal Amarr Institute",
-      "isk": 41753020.31,
-      "url": "https://zkillboard.com/kill/140676496/"
+      "hm": "15:40",
+      "ship_type_id": 17634,
+      "ship": "Caracal Navy Issue",
+      "system": "Sosan",
+      "victim": "Event Horizon Zero",
+      "corp": "Chaos arbiter",
+      "isk": 64840832.43,
+      "url": "https://zkillboard.com/kill/140696801/"
     },
     {
-      "hm": "13:18",
+      "hm": "15:37",
       "ship_type_id": 72907,
       "ship": "Magnate Navy Issue",
-      "system": "Naga",
-      "victim": "6PAT BATAPEYKu",
-      "corp": "zoom1974",
-      "isk": 52944614.5,
-      "url": "https://zkillboard.com/kill/140675620/"
+      "system": "Sosan",
+      "victim": "Innovation87",
+      "corp": "Chaos arbiter",
+      "isk": 29195716.97,
+      "url": "https://zkillboard.com/kill/140696754/"
     },
     {
-      "hm": "09:42",
-      "ship_type_id": 35832,
-      "ship": "Astrahus",
-      "system": "J162349",
-      "victim": "Unknown",
-      "corp": "fly safe corporation",
-      "isk": 1022398538.45,
-      "url": "https://zkillboard.com/kill/140673392/"
+      "hm": "15:36",
+      "ship_type_id": 72872,
+      "ship": "Prophecy Navy Issue",
+      "system": "Sosan",
+      "victim": "Enterprise CVN-65",
+      "corp": "Chaos arbiter",
+      "isk": 166655366.65,
+      "url": "https://zkillboard.com/kill/140696742/"
     },
     {
-      "hm": "20:51",
-      "ship_type_id": 3756,
-      "ship": "Gnosis",
-      "system": "Tisot",
-      "victim": "Aaron Nimzowitsch",
-      "corp": "Siromanci",
-      "isk": 114135697.06,
-      "url": "https://zkillboard.com/kill/140664675/"
+      "hm": "15:36",
+      "ship_type_id": 28661,
+      "ship": "Kronos",
+      "system": "Sosan",
+      "victim": "Innovation87",
+      "corp": "Chaos arbiter",
+      "isk": 1439501381.87,
+      "url": "https://zkillboard.com/kill/140696737/"
     },
     {
-      "hm": "20:47",
-      "ship_type_id": 11198,
-      "ship": "Stiletto",
-      "system": "AW1-2I",
-      "victim": "imminer1",
-      "corp": "The Soul Society",
-      "isk": 29037139.91,
-      "url": "https://zkillboard.com/kill/140664608/"
+      "hm": "15:36",
+      "ship_type_id": 72872,
+      "ship": "Prophecy Navy Issue",
+      "system": "Sosan",
+      "victim": "Wasp CV-7",
+      "corp": "Chaos arbiter",
+      "isk": 165336738.74,
+      "url": "https://zkillboard.com/kill/140696736/"
     },
     {
-      "hm": "20:44",
-      "ship_type_id": 11198,
-      "ship": "Stiletto",
-      "system": "AW1-2I",
-      "victim": "Ahulamumu",
-      "corp": "Special law enforcement department",
-      "isk": 41874515.64,
-      "url": "https://zkillboard.com/kill/140664541/"
+      "hm": "15:36",
+      "ship_type_id": 639,
+      "ship": "Tempest",
+      "system": "Sosan",
+      "victim": "MMingMing2",
+      "corp": "Chaos arbiter",
+      "isk": 226023004.4,
+      "url": "https://zkillboard.com/kill/140696726/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16634,
-      "iskD": 10749502170593.0
+      "kills": 16639,
+      "iskD": 10750658033431.0
     },
     {
       "name": "Citadel",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Marauder",
-      "kills": 2414,
-      "iskD": 5800284550814.0
+      "kills": 2416,
+      "iskD": 5802873226087.0
     },
     {
       "name": "Titan",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40872,
-      "iskD": 4171624344872.0
+      "kills": 40876,
+      "iskD": 4171830366922.0
     }
   ],
   "corporations": [

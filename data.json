@@ -45,15 +45,55 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-22T02:44:42Z",
+  "data_updated_at": "2026-12-22T09:48:43Z",
   "stats": {
-    "iskDestroyed": 91735977523844.0,
-    "shipsDestroyed": 361069,
+    "iskDestroyed": 91737159836023.0,
+    "shipsDestroyed": 361073,
     "efficiency": 87.6,
     "members": 514,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "08:56",
+      "ship_type_id": 29984,
+      "ship": "Tengu",
+      "system": "Amafi",
+      "victim": "Tom Sisko",
+      "corp": "Full Metal Frog Logistics",
+      "isk": 940550686.0,
+      "url": "https://zkillboard.com/kill/140690956/"
+    },
+    {
+      "hm": "08:30",
+      "ship_type_id": 33475,
+      "ship": "Mobile Tractor Unit",
+      "system": "Shafrak",
+      "victim": "Annolieles",
+      "corp": "Euphoria.",
+      "isk": 12224663.34,
+      "url": "https://zkillboard.com/kill/140690686/"
+    },
+    {
+      "hm": "07:49",
+      "ship_type_id": 33475,
+      "ship": "Mobile Tractor Unit",
+      "system": "98Q-8O",
+      "victim": "Eleonore Wisdomholder",
+      "corp": "Boondocks Industrial",
+      "isk": 8216226.06,
+      "url": "https://zkillboard.com/kill/140690247/"
+    },
+    {
+      "hm": "06:31",
+      "ship_type_id": 35683,
+      "ship": "Hecate",
+      "system": "Tisot",
+      "victim": "Alex Graysmith",
+      "corp": "Twenty Minutes Adventure",
+      "isk": 221320604.31,
+      "url": "https://zkillboard.com/kill/140689627/"
+    },
     {
       "hm": "19:33",
       "ship_type_id": 89648,
@@ -133,46 +173,6 @@
       "corp": "Special law enforcement department",
       "isk": 41874515.64,
       "url": "https://zkillboard.com/kill/140664541/"
-    },
-    {
-      "hm": "20:27",
-      "ship_type_id": 24696,
-      "ship": "Harbinger",
-      "system": "AW1-2I",
-      "victim": "1Robert1",
-      "corp": "CENTURIONES IMPERIALES",
-      "isk": 82400452.54,
-      "url": "https://zkillboard.com/kill/140664023/"
-    },
-    {
-      "hm": "20:15",
-      "ship_type_id": 24690,
-      "ship": "Hyperion",
-      "system": "AW1-2I",
-      "victim": "ZI LIAN",
-      "corp": "Navigators' Union",
-      "isk": 261343251.9,
-      "url": "https://zkillboard.com/kill/140663718/"
-    },
-    {
-      "hm": "20:12",
-      "ship_type_id": 17709,
-      "ship": "Omen Navy Issue",
-      "system": "Naga",
-      "victim": "Droidekas",
-      "corp": "Shadow Legion X",
-      "isk": 103095512.67,
-      "url": "https://zkillboard.com/kill/140663639/"
-    },
-    {
-      "hm": "20:06",
-      "ship_type_id": 72811,
-      "ship": "Cyclone Fleet Issue",
-      "system": "UMI-KK",
-      "victim": "Kosh Niceman",
-      "corp": "WipeOut Inc.",
-      "isk": 193794607.18,
-      "url": "https://zkillboard.com/kill/140663532/"
     }
   ],
   "top_groups": [

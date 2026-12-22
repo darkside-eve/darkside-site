@@ -45,10 +45,10 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-21T21:16:55Z",
+  "data_updated_at": "2026-12-22T02:44:42Z",
   "stats": {
-    "iskDestroyed": 91735720655319.0,
-    "shipsDestroyed": 361068,
+    "iskDestroyed": 91735977523844.0,
+    "shipsDestroyed": 361069,
     "efficiency": 87.6,
     "members": 514,
     "founded_year": 2014
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16633,
-      "iskD": 10749245302068.0
+      "kills": 16634,
+      "iskD": 10749502170593.0
     },
     {
       "name": "Citadel",

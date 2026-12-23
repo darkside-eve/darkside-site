@@ -45,15 +45,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-23T02:53:15Z",
+  "data_updated_at": "2026-12-23T09:30:44Z",
   "stats": {
-    "iskDestroyed": 91742248501932.0,
-    "shipsDestroyed": 361097,
+    "iskDestroyed": 91742429966651.0,
+    "shipsDestroyed": 361098,
     "efficiency": 87.6,
-    "members": 514,
+    "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "08:20",
+      "ship_type_id": 72913,
+      "ship": "Imicus Navy Issue",
+      "system": "Omigiav",
+      "victim": "LZXYs",
+      "corp": "Cosmic-Wanderers",
+      "isk": 181464719.19,
+      "url": "https://zkillboard.com/kill/140708627/"
+    },
     {
       "hm": "17:06",
       "ship_type_id": 33155,
@@ -163,16 +173,6 @@
       "corp": "Chaos arbiter",
       "isk": 165336738.74,
       "url": "https://zkillboard.com/kill/140696736/"
-    },
-    {
-      "hm": "15:36",
-      "ship_type_id": 639,
-      "ship": "Tempest",
-      "system": "Sosan",
-      "victim": "MMingMing2",
-      "corp": "Chaos arbiter",
-      "isk": 226023004.4,
-      "url": "https://zkillboard.com/kill/140696726/"
     }
   ],
   "top_groups": [

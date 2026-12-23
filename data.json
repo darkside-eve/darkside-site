@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-23T16:51:36Z",
+  "data_updated_at": "2026-12-23T21:48:11Z",
   "stats": {
-    "iskDestroyed": 91754083710010.0,
-    "shipsDestroyed": 361275,
+    "iskDestroyed": 91761345219804.0,
+    "shipsDestroyed": 361288,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "16:29",
-      "ship_type_id": 24692,
-      "ship": "Abaddon",
-      "system": "Efu",
-      "victim": "Rinilan",
-      "corp": "Goat to Go",
-      "isk": 254097895.01,
-      "url": "https://zkillboard.com/kill/140713857/"
-    },
-    {
-      "hm": "16:04",
-      "ship_type_id": 605,
-      "ship": "Heron",
-      "system": "Omigiav",
-      "victim": "caprica Thenew",
+      "hm": "20:39",
+      "ship_type_id": 12023,
+      "ship": "Deimos",
+      "system": "Rafeme",
+      "victim": "KolyaTort",
       "corp": "Scan Stakan",
-      "isk": 178962489.25,
-      "url": "https://zkillboard.com/kill/140713603/"
+      "isk": 332220499.7,
+      "url": "https://zkillboard.com/kill/140717720/"
     },
     {
-      "hm": "15:51",
+      "hm": "17:48",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Erik Hakaari",
-      "corp": "Order of the Spider Queen",
-      "isk": 7809118.26,
-      "url": "https://zkillboard.com/kill/140713438/"
+      "system": "Maila",
+      "victim": "DanchikBruh",
+      "corp": "University of Caille",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140714871/"
     },
     {
-      "hm": "15:51",
-      "ship_type_id": 649,
-      "ship": "Tayra",
-      "system": "Oijanen",
-      "victim": "Erik Hakaari",
-      "corp": "Order of the Spider Queen",
-      "isk": 5201730.18,
-      "url": "https://zkillboard.com/kill/140713435/"
+      "hm": "17:47",
+      "ship_type_id": 621,
+      "ship": "Caracal",
+      "system": "Maila",
+      "victim": "DanchikBruh",
+      "corp": "University of Caille",
+      "isk": 26154967.89,
+      "url": "https://zkillboard.com/kill/140714856/"
     },
     {
-      "hm": "15:27",
-      "ship_type_id": 638,
-      "ship": "Raven",
-      "system": "Oyonata",
-      "victim": "MrPD",
-      "corp": "Chaos arbiter",
-      "isk": 241613437.88,
-      "url": "https://zkillboard.com/kill/140713178/"
+      "hm": "17:46",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Yishinoon",
+      "victim": "sala boo too",
+      "corp": "Dominion Guild",
+      "isk": 97516123.06,
+      "url": "https://zkillboard.com/kill/140714848/"
     },
     {
-      "hm": "15:26",
-      "ship_type_id": 638,
-      "ship": "Raven",
-      "system": "Oyonata",
-      "victim": "lingdu9",
-      "corp": "Chaos arbiter",
-      "isk": 241698899.18,
-      "url": "https://zkillboard.com/kill/140713175/"
+      "hm": "17:46",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Yishinoon",
+      "victim": "Haverdashed",
+      "corp": "Dominion Guild",
+      "isk": 97516123.06,
+      "url": "https://zkillboard.com/kill/140714847/"
     },
     {
-      "hm": "15:26",
-      "ship_type_id": 643,
-      "ship": "Armageddon",
-      "system": "Oyonata",
-      "victim": "MrWPRG",
-      "corp": "Chaos arbiter",
-      "isk": 224092180.15,
-      "url": "https://zkillboard.com/kill/140713164/"
+      "hm": "17:46",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "Yishinoon",
+      "victim": "Nadie Dreamer",
+      "corp": "Dominion Guild",
+      "isk": 970372124.04,
+      "url": "https://zkillboard.com/kill/140714843/"
     },
     {
-      "hm": "15:25",
+      "hm": "17:46",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Yishinoon",
+      "victim": "Drogori Humanri",
+      "corp": "Dominion Guild",
+      "isk": 97516123.06,
+      "url": "https://zkillboard.com/kill/140714842/"
+    },
+    {
+      "hm": "17:46",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "Yishinoon",
+      "victim": "sala boo too",
+      "corp": "Dominion Guild",
+      "isk": 977501729.65,
+      "url": "https://zkillboard.com/kill/140714838/"
+    },
+    {
+      "hm": "17:46",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "Yishinoon",
+      "victim": "Haverdashed",
+      "corp": "Dominion Guild",
+      "isk": 997100079.19,
+      "url": "https://zkillboard.com/kill/140714836/"
+    },
+    {
+      "hm": "17:45",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "Yishinoon",
+      "victim": "Drogori Humanri",
+      "corp": "Dominion Guild",
+      "isk": 681454992.74,
+      "url": "https://zkillboard.com/kill/140714830/"
+    },
+    {
+      "hm": "17:45",
+      "ship_type_id": 28661,
+      "ship": "Kronos",
+      "system": "Yishinoon",
+      "victim": "Nikolas Dreamer",
+      "corp": "Dominion Guild",
+      "isk": 1428384416.87,
+      "url": "https://zkillboard.com/kill/140714826/"
+    },
+    {
+      "hm": "17:45",
       "ship_type_id": 28665,
       "ship": "Vargur",
-      "system": "Oyonata",
-      "victim": "MrPW",
-      "corp": "Chaos arbiter",
-      "isk": 1796709330.11,
-      "url": "https://zkillboard.com/kill/140713151/"
-    },
-    {
-      "hm": "15:09",
-      "ship_type_id": 47466,
-      "ship": "Praxis",
-      "system": "Sakht",
-      "victim": "Rizzen DeVir",
-      "corp": "RDV Industries",
-      "isk": 305682731.71,
-      "url": "https://zkillboard.com/kill/140712935/"
-    },
-    {
-      "hm": "14:56",
-      "ship_type_id": 24696,
-      "ship": "Harbinger",
-      "system": "Tisot",
-      "victim": "pilot1501",
-      "corp": "ChuangShi",
-      "isk": 80016042.41,
-      "url": "https://zkillboard.com/kill/140712712/"
-    },
-    {
-      "hm": "14:56",
-      "ship_type_id": 24696,
-      "ship": "Harbinger",
-      "system": "Tisot",
-      "victim": "y114514",
-      "corp": "ChuangShi",
-      "isk": 81692605.08,
-      "url": "https://zkillboard.com/kill/140712708/"
-    },
-    {
-      "hm": "08:20",
-      "ship_type_id": 72913,
-      "ship": "Imicus Navy Issue",
-      "system": "Omigiav",
-      "victim": "LZXYs",
-      "corp": "Cosmic-Wanderers",
-      "isk": 181464719.19,
-      "url": "https://zkillboard.com/kill/140708627/"
+      "system": "Yishinoon",
+      "victim": "ALL BLACK",
+      "corp": "Dominion Guild",
+      "isk": 1522765459.06,
+      "url": "https://zkillboard.com/kill/140714824/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16646,
-      "iskD": 10752631696532.0
+      "kills": 16650,
+      "iskD": 10756258125457.0
     },
     {
       "name": "Citadel",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Marauder",
-      "kills": 2417,
-      "iskD": 5804669935417.0
+      "kills": 2419,
+      "iskD": 5807621085292.0
     },
     {
       "name": "Titan",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40881,
-      "iskD": 4172489510051.0
+      "kills": 40882,
+      "iskD": 4172515665018.0
     }
   ],
   "corporations": [

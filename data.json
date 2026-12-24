@@ -45,15 +45,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-24T08:57:17Z",
+  "data_updated_at": "2026-12-24T16:11:36Z",
   "stats": {
-    "iskDestroyed": 91761452878894.0,
-    "shipsDestroyed": 361290,
+    "iskDestroyed": 91761537678910.0,
+    "shipsDestroyed": 361291,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "10:58",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "Sakht",
+      "victim": "Dirat",
+      "corp": "Axedo Union",
+      "isk": 84800016.76,
+      "url": "https://zkillboard.com/kill/140726810/"
+    },
     {
       "hm": "08:38",
       "ship_type_id": 32880,
@@ -163,16 +173,6 @@
       "corp": "Dominion Guild",
       "isk": 997100079.19,
       "url": "https://zkillboard.com/kill/140714836/"
-    },
-    {
-      "hm": "17:45",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "Yishinoon",
-      "victim": "Drogori Humanri",
-      "corp": "Dominion Guild",
-      "isk": 681454992.74,
-      "url": "https://zkillboard.com/kill/140714830/"
     }
   ],
   "top_groups": [

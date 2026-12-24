@@ -8,14 +8,15 @@
 <!-- OG: заглушки, og:image заменить на реальный /og.png при деплое -->
 <meta property="og:title" content="DarkSide. — EVE Online Alliance">
 <meta property="og:description" content="PvP-альянс с 2014 года. 91.7T ISK destroyed · 361,062 kills · recrutement open.">
-<meta property="og:image" content="/og.png">
+<meta property="og:image" content="/avatar.png">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070809'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23e11d2e' stroke-width='3'/%3E%3Cpath d='M16 6 A10 10 0 0 1 16 26 L16 6Z' fill='%23070809'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="avatar.png">
+<link rel="apple-touch-icon" href="avatar.png">
 <style>
   :root{
-    --bg:#070809; --bg2:#0c0e11; --panel:#101318; --line:#1c2129;
-    --text:#e8e9ea; --muted:#8b919c; --dim:#5a6069;
-    --red:#e11d2e; --red-dim:#7a1219; --green:#3fb950;
+    --bg:#0d0b09; --bg2:#12100c; --panel:#181410; --line:#2b241c;
+    --text:#efece6; --muted:#9a938a; --dim:#615a4f;
+    --red:#b4552c; --red-dim:#6e3219; --green:#8a9a5b;
     --mono:ui-monospace,'JetBrains Mono','Cascadia Code',Menlo,Consolas,monospace;
     --sans:-apple-system,'Segoe UI',Roboto,Inter,sans-serif;
   }
@@ -32,13 +33,13 @@
       radial-gradient(1px 1px at 78% 12%, rgba(255,255,255,.25) 50%, transparent 51%),
       radial-gradient(1.5px 1.5px at 55% 62%, rgba(255,255,255,.18) 50%, transparent 51%),
       radial-gradient(1px 1px at 32% 82%, rgba(255,255,255,.22) 50%, transparent 51%),
-      radial-gradient(1px 1px at 88% 48%, rgba(225,29,46,.35) 50%, transparent 51%),
+      radial-gradient(1px 1px at 88% 48%, rgba(180,85,44,.35) 50%, transparent 51%),
       radial-gradient(1.5px 1.5px at 68% 90%, rgba(255,255,255,.15) 50%, transparent 51%),
       radial-gradient(1px 1px at 5% 60%, rgba(255,255,255,.2) 50%, transparent 51%),
       radial-gradient(1px 1px at 45% 40%, rgba(255,255,255,.12) 50%, transparent 51%);
   }
   .glow{position:fixed;z-index:0;pointer-events:none;width:60vw;height:60vw;left:50%;top:-30vw;transform:translateX(-50%);
-    background:radial-gradient(circle, rgba(225,29,46,.07), transparent 60%);}
+    background:radial-gradient(circle, rgba(180,85,44,.07), transparent 60%);}
 
   header.top{position:relative;z-index:2;border-bottom:1px solid var(--line)}
   header.top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
@@ -48,9 +49,10 @@
   /* ---------- HERO: постер ---------- */
   .hero{position:relative;z-index:1;min-height:calc(100vh - 220px);display:flex;flex-direction:column;justify-content:center;text-align:center;padding:64px 0 48px}
   .est{font-family:var(--mono);font-size:12px;letter-spacing:.5em;color:var(--dim);text-transform:uppercase}
-  .ticker{font-family:var(--mono);font-weight:700;font-size:clamp(72px,17vw,220px);line-height:1;letter-spacing:-.02em;margin:24px 0 8px;color:var(--text);text-shadow:0 0 40px rgba(225,29,46,.35), 0 0 120px rgba(225,29,46,.15)}
+  .ticker{font-family:var(--mono);font-weight:700;font-size:clamp(72px,17vw,220px);line-height:1;letter-spacing:-.02em;margin:24px 0 8px;color:var(--text);text-shadow:0 0 40px rgba(180,85,44,.35), 0 0 120px rgba(180,85,44,.15)}
   .ticker .d{color:var(--red)}
   .name{font-size:clamp(22px,4vw,34px);font-weight:600;letter-spacing:.35em;text-transform:uppercase;margin-bottom:18px}
+  .avatar{display:block;width:96px;height:96px;border-radius:12px;margin:8px auto 16px;border:1px solid var(--line);box-shadow:0 0 40px rgba(180,85,44,.25)}
   .name span{color:var(--red)}
   .tagline{max-width:520px;margin:0 auto 40px;color:var(--muted);font-size:15px}
   .tagline mark{background:none;color:var(--red);font-weight:600}
@@ -58,7 +60,7 @@
   .btn{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;padding:14px 32px;border:1px solid var(--line);border-radius:2px;transition:.2s;color:var(--muted)}
   .btn:hover{color:var(--text);border-color:var(--muted)}
   .btn.primary{background:var(--red);border-color:var(--red);color:#fff}
-  .btn.primary:hover{background:#c9172a;box-shadow:0 0 30px rgba(225,29,46,.4)}
+  .btn.primary:hover{background:#c9683c;box-shadow:0 0 30px rgba(180,85,44,.4)}
 
   /* ---------- статистика ---------- */
   .stats{position:relative;z-index:1;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(7,8,9,.6)}
@@ -83,7 +85,7 @@
   .feed-head .src{margin-left:auto;letter-spacing:.05em;text-transform:none;color:var(--dim)}
   .feed a.row{display:grid;grid-template-columns:52px 44px 1.1fr 1fr 1.6fr 110px;gap:10px;padding:9px 16px;border-bottom:1px solid rgba(28,33,41,.5);align-items:center;color:var(--muted);opacity:0;transform:translateY(6px);animation:in .4s forwards}
   @keyframes in{to{opacity:1;transform:none}}
-  .feed a.row:hover{background:rgba(225,29,46,.06);color:var(--text)}
+  .feed a.row:hover{background:rgba(180,85,44,.06);color:var(--text)}
   .feed a.row:last-child{border-bottom:none}
   .feed a.row img{width:32px;height:32px;border-radius:2px;background:#0c0e11}
   .t{color:var(--dim)}
@@ -101,7 +103,7 @@
   /* ---------- ссылки ---------- */
   .links{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
   .link{border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:18px;transition:.2s;display:flex;flex-direction:column;gap:4px}
-  .link:hover{border-color:var(--red-dim);background:#12161c;transform:translateY(-2px)}
+  .link:hover{border-color:var(--red-dim);background:#1a1511;transform:translateY(-2px)}
   .link .n{font-family:var(--mono);font-size:13px;font-weight:600;letter-spacing:.08em;display:flex;align-items:center;gap:8px}
   .link .n .ext{margin-left:auto;font-size:12px;color:var(--dim);transition:.2s}
   .link:hover .ext{color:var(--red)}
@@ -167,6 +169,7 @@
   <div class="wrap">
     <div class="est">EVE ONLINE · С 2014 ГОДА</div>
     <div class="ticker">.-<span class="d">D</span>-.</div>
+    <img class="avatar" src="avatar.png" alt="DarkSide. alliance logo">
     <div class="name">DarkSide<span>.</span></div>
     <div class="ctas">
     <a class="btn primary" href="#recruit" data-apply>Вступить в альянс</a>

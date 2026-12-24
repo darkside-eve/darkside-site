@@ -45,15 +45,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-24T02:12:11Z",
+  "data_updated_at": "2026-12-24T08:57:17Z",
   "stats": {
-    "iskDestroyed": 91761447021940.0,
-    "shipsDestroyed": 361289,
+    "iskDestroyed": 91761452878894.0,
+    "shipsDestroyed": 361290,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "08:38",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "98Q-8O",
+      "victim": "Kwai Fong",
+      "corp": "Corporate Acquisitions",
+      "isk": 5856954.64,
+      "url": "https://zkillboard.com/kill/140725530/"
+    },
     {
       "hm": "22:17",
       "ship_type_id": 11192,
@@ -163,16 +173,6 @@
       "corp": "Dominion Guild",
       "isk": 681454992.74,
       "url": "https://zkillboard.com/kill/140714830/"
-    },
-    {
-      "hm": "17:45",
-      "ship_type_id": 28661,
-      "ship": "Kronos",
-      "system": "Yishinoon",
-      "victim": "Nikolas Dreamer",
-      "corp": "Dominion Guild",
-      "isk": 1428384416.87,
-      "url": "https://zkillboard.com/kill/140714826/"
     }
   ],
   "top_groups": [

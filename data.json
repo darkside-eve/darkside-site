@@ -45,15 +45,75 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-24T16:11:36Z",
+  "data_updated_at": "2026-12-24T21:20:20Z",
   "stats": {
-    "iskDestroyed": 91761537678910.0,
-    "shipsDestroyed": 361291,
+    "iskDestroyed": 91763862339385.0,
+    "shipsDestroyed": 361298,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "20:33",
+      "ship_type_id": 655,
+      "ship": "Epithal",
+      "system": "Wiskeber",
+      "victim": "Wazza Thera",
+      "corp": "Blue Drift",
+      "isk": 15233666.42,
+      "url": "https://zkillboard.com/kill/140734068/"
+    },
+    {
+      "hm": "17:34",
+      "ship_type_id": 642,
+      "ship": "Apocalypse",
+      "system": "J105722",
+      "victim": "TOM ALLCAPS",
+      "corp": "TLoT Holding",
+      "isk": 271489836.25,
+      "url": "https://zkillboard.com/kill/140732009/"
+    },
+    {
+      "hm": "17:33",
+      "ship_type_id": 642,
+      "ship": "Apocalypse",
+      "system": "J105722",
+      "victim": "Tom Azwel",
+      "corp": "The League of Tomination",
+      "isk": 269134766.26,
+      "url": "https://zkillboard.com/kill/140732003/"
+    },
+    {
+      "hm": "17:32",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "J105722",
+      "victim": "Tom Gallentius",
+      "corp": "The League of Tomination",
+      "isk": 82507977.48,
+      "url": "https://zkillboard.com/kill/140731993/"
+    },
+    {
+      "hm": "17:32",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "J105722",
+      "victim": "Tom Gallentius",
+      "corp": "The League of Tomination",
+      "isk": 754800491.53,
+      "url": "https://zkillboard.com/kill/140731988/"
+    },
+    {
+      "hm": "17:31",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "J105722",
+      "victim": "Tom Harriet",
+      "corp": "Diamond Dogs.",
+      "isk": 754582366.21,
+      "url": "https://zkillboard.com/kill/140731980/"
+    },
     {
       "hm": "10:58",
       "ship_type_id": 16229,
@@ -113,66 +173,6 @@
       "corp": "University of Caille",
       "isk": 26154967.89,
       "url": "https://zkillboard.com/kill/140714856/"
-    },
-    {
-      "hm": "17:46",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Yishinoon",
-      "victim": "sala boo too",
-      "corp": "Dominion Guild",
-      "isk": 97516123.06,
-      "url": "https://zkillboard.com/kill/140714848/"
-    },
-    {
-      "hm": "17:46",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Yishinoon",
-      "victim": "Haverdashed",
-      "corp": "Dominion Guild",
-      "isk": 97516123.06,
-      "url": "https://zkillboard.com/kill/140714847/"
-    },
-    {
-      "hm": "17:46",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "Yishinoon",
-      "victim": "Nadie Dreamer",
-      "corp": "Dominion Guild",
-      "isk": 970372124.04,
-      "url": "https://zkillboard.com/kill/140714843/"
-    },
-    {
-      "hm": "17:46",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Yishinoon",
-      "victim": "Drogori Humanri",
-      "corp": "Dominion Guild",
-      "isk": 97516123.06,
-      "url": "https://zkillboard.com/kill/140714842/"
-    },
-    {
-      "hm": "17:46",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "Yishinoon",
-      "victim": "sala boo too",
-      "corp": "Dominion Guild",
-      "isk": 977501729.65,
-      "url": "https://zkillboard.com/kill/140714838/"
-    },
-    {
-      "hm": "17:46",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "Yishinoon",
-      "victim": "Haverdashed",
-      "corp": "Dominion Guild",
-      "isk": 997100079.19,
-      "url": "https://zkillboard.com/kill/140714836/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16650,
-      "iskD": 10756258125457.0
+      "kills": 16654,
+      "iskD": 10758308132916.0
     },
     {
       "name": "Citadel",

@@ -45,15 +45,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-23T21:48:11Z",
+  "data_updated_at": "2026-12-24T02:12:11Z",
   "stats": {
-    "iskDestroyed": 91761345219804.0,
-    "shipsDestroyed": 361288,
+    "iskDestroyed": 91761447021940.0,
+    "shipsDestroyed": 361289,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "22:17",
+      "ship_type_id": 11192,
+      "ship": "Buzzard",
+      "system": "Efu",
+      "victim": "narrator--K",
+      "corp": "Chuangshi College",
+      "isk": 101802136.02,
+      "url": "https://zkillboard.com/kill/140719338/"
+    },
     {
       "hm": "20:39",
       "ship_type_id": 12023,
@@ -163,16 +173,6 @@
       "corp": "Dominion Guild",
       "isk": 1428384416.87,
       "url": "https://zkillboard.com/kill/140714826/"
-    },
-    {
-      "hm": "17:45",
-      "ship_type_id": 28665,
-      "ship": "Vargur",
-      "system": "Yishinoon",
-      "victim": "ALL BLACK",
-      "corp": "Dominion Guild",
-      "isk": 1522765459.06,
-      "url": "https://zkillboard.com/kill/140714824/"
     }
   ],
   "top_groups": [

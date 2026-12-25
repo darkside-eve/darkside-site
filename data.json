@@ -45,15 +45,55 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-24T21:20:20Z",
+  "data_updated_at": "2026-12-25T01:45:02Z",
   "stats": {
-    "iskDestroyed": 91763862339385.0,
-    "shipsDestroyed": 361298,
+    "iskDestroyed": 91763885657987.0,
+    "shipsDestroyed": 361302,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "00:50",
+      "ship_type_id": 32872,
+      "ship": "Algos",
+      "system": "Nisuwa",
+      "victim": "piffs",
+      "corp": "Ain't Misbehaving",
+      "isk": 5429009.14,
+      "url": "https://zkillboard.com/kill/140737174/"
+    },
+    {
+      "hm": "00:50",
+      "ship_type_id": 32872,
+      "ship": "Algos",
+      "system": "Nisuwa",
+      "victim": "Milk in first",
+      "corp": "Flegde's inn",
+      "isk": 5429009.14,
+      "url": "https://zkillboard.com/kill/140737173/"
+    },
+    {
+      "hm": "00:50",
+      "ship_type_id": 32872,
+      "ship": "Algos",
+      "system": "Nisuwa",
+      "victim": "flegde",
+      "corp": "Ain't Misbehaving",
+      "isk": 7031575.79,
+      "url": "https://zkillboard.com/kill/140737172/"
+    },
+    {
+      "hm": "00:49",
+      "ship_type_id": 32872,
+      "ship": "Algos",
+      "system": "Nisuwa",
+      "victim": "pifff",
+      "corp": "Ain't Misbehaving",
+      "isk": 5429009.14,
+      "url": "https://zkillboard.com/kill/140737166/"
+    },
     {
       "hm": "20:33",
       "ship_type_id": 655,
@@ -133,46 +173,6 @@
       "corp": "Corporate Acquisitions",
       "isk": 5856954.64,
       "url": "https://zkillboard.com/kill/140725530/"
-    },
-    {
-      "hm": "22:17",
-      "ship_type_id": 11192,
-      "ship": "Buzzard",
-      "system": "Efu",
-      "victim": "narrator--K",
-      "corp": "Chuangshi College",
-      "isk": 101802136.02,
-      "url": "https://zkillboard.com/kill/140719338/"
-    },
-    {
-      "hm": "20:39",
-      "ship_type_id": 12023,
-      "ship": "Deimos",
-      "system": "Rafeme",
-      "victim": "KolyaTort",
-      "corp": "Scan Stakan",
-      "isk": 332220499.7,
-      "url": "https://zkillboard.com/kill/140717720/"
-    },
-    {
-      "hm": "17:48",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Maila",
-      "victim": "DanchikBruh",
-      "corp": "University of Caille",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140714871/"
-    },
-    {
-      "hm": "17:47",
-      "ship_type_id": 621,
-      "ship": "Caracal",
-      "system": "Maila",
-      "victim": "DanchikBruh",
-      "corp": "University of Caille",
-      "isk": 26154967.89,
-      "url": "https://zkillboard.com/kill/140714856/"
     }
   ],
   "top_groups": [

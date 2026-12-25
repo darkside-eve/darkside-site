@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-25T08:31:49Z",
+  "data_updated_at": "2026-12-25T15:57:35Z",
   "stats": {
-    "iskDestroyed": 91763885657987.0,
-    "shipsDestroyed": 361302,
+    "iskDestroyed": 91768735990010.0,
+    "shipsDestroyed": 361326,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "00:50",
-      "ship_type_id": 32872,
-      "ship": "Algos",
-      "system": "Nisuwa",
-      "victim": "piffs",
-      "corp": "Ain't Misbehaving",
-      "isk": 5429009.14,
-      "url": "https://zkillboard.com/kill/140737174/"
-    },
-    {
-      "hm": "00:50",
-      "ship_type_id": 32872,
-      "ship": "Algos",
-      "system": "Nisuwa",
-      "victim": "Milk in first",
-      "corp": "Flegde's inn",
-      "isk": 5429009.14,
-      "url": "https://zkillboard.com/kill/140737173/"
-    },
-    {
-      "hm": "00:50",
-      "ship_type_id": 32872,
-      "ship": "Algos",
-      "system": "Nisuwa",
-      "victim": "flegde",
-      "corp": "Ain't Misbehaving",
-      "isk": 7031575.79,
-      "url": "https://zkillboard.com/kill/140737172/"
-    },
-    {
-      "hm": "00:49",
-      "ship_type_id": 32872,
-      "ship": "Algos",
-      "system": "Nisuwa",
-      "victim": "pifff",
-      "corp": "Ain't Misbehaving",
-      "isk": 5429009.14,
-      "url": "https://zkillboard.com/kill/140737166/"
-    },
-    {
-      "hm": "20:33",
-      "ship_type_id": 655,
-      "ship": "Epithal",
-      "system": "Wiskeber",
-      "victim": "Wazza Thera",
-      "corp": "Blue Drift",
-      "isk": 15233666.42,
-      "url": "https://zkillboard.com/kill/140734068/"
-    },
-    {
-      "hm": "17:34",
-      "ship_type_id": 642,
-      "ship": "Apocalypse",
-      "system": "J105722",
-      "victim": "TOM ALLCAPS",
-      "corp": "TLoT Holding",
-      "isk": 271489836.25,
-      "url": "https://zkillboard.com/kill/140732009/"
-    },
-    {
-      "hm": "17:33",
-      "ship_type_id": 642,
-      "ship": "Apocalypse",
-      "system": "J105722",
-      "victim": "Tom Azwel",
-      "corp": "The League of Tomination",
-      "isk": 269134766.26,
-      "url": "https://zkillboard.com/kill/140732003/"
-    },
-    {
-      "hm": "17:32",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "J105722",
-      "victim": "Tom Gallentius",
-      "corp": "The League of Tomination",
-      "isk": 82507977.48,
-      "url": "https://zkillboard.com/kill/140731993/"
-    },
-    {
-      "hm": "17:32",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "J105722",
-      "victim": "Tom Gallentius",
-      "corp": "The League of Tomination",
-      "isk": 754800491.53,
-      "url": "https://zkillboard.com/kill/140731988/"
-    },
-    {
-      "hm": "17:31",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "J105722",
-      "victim": "Tom Harriet",
-      "corp": "Diamond Dogs.",
-      "isk": 754582366.21,
-      "url": "https://zkillboard.com/kill/140731980/"
-    },
-    {
-      "hm": "10:58",
+      "hm": "15:52",
       "ship_type_id": 16229,
       "ship": "Brutix",
       "system": "Sakht",
-      "victim": "Dirat",
-      "corp": "Axedo Union",
-      "isk": 84800016.76,
-      "url": "https://zkillboard.com/kill/140726810/"
+      "victim": "Andrei Deat",
+      "corp": "2HOT2COLD Academy",
+      "isk": 73015642.58,
+      "url": "https://zkillboard.com/kill/140745088/"
     },
     {
-      "hm": "08:38",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "98Q-8O",
-      "victim": "Kwai Fong",
-      "corp": "Corporate Acquisitions",
-      "isk": 5856954.64,
-      "url": "https://zkillboard.com/kill/140725530/"
+      "hm": "15:31",
+      "ship_type_id": 11961,
+      "ship": "Huginn",
+      "system": "Anath",
+      "victim": "Katharian Mini",
+      "corp": "GOD LOVE 499",
+      "isk": 415731651.63,
+      "url": "https://zkillboard.com/kill/140744863/"
+    },
+    {
+      "hm": "13:20",
+      "ship_type_id": 47270,
+      "ship": "Vedmak",
+      "system": "Naga",
+      "victim": "SERGO KPblMCKUY",
+      "corp": "Community of raiders",
+      "isk": 468078168.03,
+      "url": "https://zkillboard.com/kill/140743372/"
+    },
+    {
+      "hm": "13:14",
+      "ship_type_id": 52254,
+      "ship": "Draugur",
+      "system": "Naga",
+      "victim": "SERGO KPblMCKUY",
+      "corp": "Community of raiders",
+      "isk": 1313367953.32,
+      "url": "https://zkillboard.com/kill/140743305/"
+    },
+    {
+      "hm": "12:53",
+      "ship_type_id": 29344,
+      "ship": "Exequror Navy Issue",
+      "system": "Tisot",
+      "victim": "MikazukiAugus15",
+      "corp": "Euphoria.",
+      "isk": 82829570.27,
+      "url": "https://zkillboard.com/kill/140743039/"
+    },
+    {
+      "hm": "12:40",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Jimothy Le Fleur",
+      "corp": "EVE University",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140742877/"
+    },
+    {
+      "hm": "12:39",
+      "ship_type_id": 33697,
+      "ship": "Prospect",
+      "system": "Oijanen",
+      "victim": "Jimothy Le Fleur",
+      "corp": "EVE University",
+      "isk": 24509605.21,
+      "url": "https://zkillboard.com/kill/140742864/"
+    },
+    {
+      "hm": "12:38",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "XJun",
+      "corp": "Science and Trade Institute",
+      "isk": 37208674.65,
+      "url": "https://zkillboard.com/kill/140742854/"
+    },
+    {
+      "hm": "12:37",
+      "ship_type_id": 17843,
+      "ship": "Vexor Navy Issue",
+      "system": "Oijanen",
+      "victim": "XJun",
+      "corp": "Science and Trade Institute",
+      "isk": 82567649.38,
+      "url": "https://zkillboard.com/kill/140742851/"
+    },
+    {
+      "hm": "12:31",
+      "ship_type_id": 11393,
+      "ship": "Retribution",
+      "system": "Sakht",
+      "victim": "Archimonde DK",
+      "corp": "Euphoria.",
+      "isk": 41632951.8,
+      "url": "https://zkillboard.com/kill/140742800/"
+    },
+    {
+      "hm": "12:28",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Chartevemman Auler Ahrire",
+      "corp": "Triad Exploration",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140742758/"
+    },
+    {
+      "hm": "12:26",
+      "ship_type_id": 89240,
+      "ship": "Pioneer",
+      "system": "Oijanen",
+      "victim": "Chartevemman Auler Ahrire",
+      "corp": "Triad Exploration",
+      "isk": 9747519.03,
+      "url": "https://zkillboard.com/kill/140742735/"
     }
   ],
   "top_groups": [
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40882,
-      "iskD": 4172515665018.0
+      "kills": 40889,
+      "iskD": 4173474440125.0
     }
   ],
   "corporations": [

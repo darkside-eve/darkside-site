@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-25T15:57:35Z",
+  "data_updated_at": "2026-12-25T21:10:23Z",
   "stats": {
-    "iskDestroyed": 91768735990010.0,
-    "shipsDestroyed": 361326,
+    "iskDestroyed": 91779420134995.0,
+    "shipsDestroyed": 361385,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "15:52",
-      "ship_type_id": 16229,
-      "ship": "Brutix",
-      "system": "Sakht",
-      "victim": "Andrei Deat",
-      "corp": "2HOT2COLD Academy",
-      "isk": 73015642.58,
-      "url": "https://zkillboard.com/kill/140745088/"
+      "hm": "20:51",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "T-K10W",
+      "victim": "Aria NIhila",
+      "corp": "Fleet Horizon Explorers",
+      "isk": 68605520.65,
+      "url": "https://zkillboard.com/kill/140750031/"
     },
     {
-      "hm": "15:31",
-      "ship_type_id": 11961,
-      "ship": "Huginn",
-      "system": "Anath",
-      "victim": "Katharian Mini",
-      "corp": "GOD LOVE 499",
-      "isk": 415731651.63,
-      "url": "https://zkillboard.com/kill/140744863/"
-    },
-    {
-      "hm": "13:20",
+      "hm": "20:51",
       "ship_type_id": 47270,
       "ship": "Vedmak",
-      "system": "Naga",
-      "victim": "SERGO KPblMCKUY",
-      "corp": "Community of raiders",
-      "isk": 468078168.03,
-      "url": "https://zkillboard.com/kill/140743372/"
+      "system": "T-K10W",
+      "victim": "Aria NIhila",
+      "corp": "Fleet Horizon Explorers",
+      "isk": 213411160.26,
+      "url": "https://zkillboard.com/kill/140750025/"
     },
     {
-      "hm": "13:14",
-      "ship_type_id": 52254,
-      "ship": "Draugur",
-      "system": "Naga",
-      "victim": "SERGO KPblMCKUY",
-      "corp": "Community of raiders",
-      "isk": 1313367953.32,
-      "url": "https://zkillboard.com/kill/140743305/"
+      "hm": "20:50",
+      "ship_type_id": 602,
+      "ship": "Kestrel",
+      "system": "T-K10W",
+      "victim": "Sefarem Nihila",
+      "corp": "Fleet Horizon Explorers",
+      "isk": 4057842.92,
+      "url": "https://zkillboard.com/kill/140750001/"
     },
     {
-      "hm": "12:53",
-      "ship_type_id": 29344,
-      "ship": "Exequror Navy Issue",
-      "system": "Tisot",
-      "victim": "MikazukiAugus15",
-      "corp": "Euphoria.",
-      "isk": 82829570.27,
-      "url": "https://zkillboard.com/kill/140743039/"
-    },
-    {
-      "hm": "12:40",
+      "hm": "20:44",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Jimothy Le Fleur",
-      "corp": "EVE University",
+      "system": "Akila",
+      "victim": "excoolsiteggplant",
+      "corp": "Holier Than Thou.",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140742877/"
+      "url": "https://zkillboard.com/kill/140749849/"
     },
     {
-      "hm": "12:39",
-      "ship_type_id": 33697,
-      "ship": "Prospect",
-      "system": "Oijanen",
-      "victim": "Jimothy Le Fleur",
-      "corp": "EVE University",
-      "isk": 24509605.21,
-      "url": "https://zkillboard.com/kill/140742864/"
+      "hm": "20:43",
+      "ship_type_id": 20125,
+      "ship": "Curse",
+      "system": "Akila",
+      "victim": "excoolsiteggplant",
+      "corp": "Holier Than Thou.",
+      "isk": 245760146.93,
+      "url": "https://zkillboard.com/kill/140749835/"
     },
     {
-      "hm": "12:38",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "XJun",
-      "corp": "Science and Trade Institute",
-      "isk": 37208674.65,
-      "url": "https://zkillboard.com/kill/140742854/"
+      "hm": "20:01",
+      "ship_type_id": 29990,
+      "ship": "Loki",
+      "system": "J-RQMF",
+      "victim": "Avendeil",
+      "corp": "Solar Meta",
+      "isk": 1511800941.92,
+      "url": "https://zkillboard.com/kill/140748769/"
     },
     {
-      "hm": "12:37",
-      "ship_type_id": 17843,
-      "ship": "Vexor Navy Issue",
-      "system": "Oijanen",
-      "victim": "XJun",
-      "corp": "Science and Trade Institute",
-      "isk": 82567649.38,
-      "url": "https://zkillboard.com/kill/140742851/"
+      "hm": "19:49",
+      "ship_type_id": 29984,
+      "ship": "Tengu",
+      "system": "TEG-SD",
+      "victim": "Manus manum lavat",
+      "corp": "ANGELGARD.",
+      "isk": 909581168.78,
+      "url": "https://zkillboard.com/kill/140748430/"
     },
     {
-      "hm": "12:31",
-      "ship_type_id": 11393,
-      "ship": "Retribution",
-      "system": "Sakht",
-      "victim": "Archimonde DK",
-      "corp": "Euphoria.",
-      "isk": 41632951.8,
-      "url": "https://zkillboard.com/kill/140742800/"
+      "hm": "19:15",
+      "ship_type_id": 628,
+      "ship": "Arbitrator",
+      "system": "Basan",
+      "victim": "GloR ia",
+      "corp": "Felidae Fleet",
+      "isk": 66667714.38,
+      "url": "https://zkillboard.com/kill/140747848/"
     },
     {
-      "hm": "12:28",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Chartevemman Auler Ahrire",
-      "corp": "Triad Exploration",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140742758/"
+      "hm": "19:13",
+      "ship_type_id": 33157,
+      "ship": "Hurricane Fleet Issue",
+      "system": "Akila",
+      "victim": "marakut Deninard",
+      "corp": "the world baguette",
+      "isk": 147687177.5,
+      "url": "https://zkillboard.com/kill/140747806/"
     },
     {
-      "hm": "12:26",
-      "ship_type_id": 89240,
-      "ship": "Pioneer",
-      "system": "Oijanen",
-      "victim": "Chartevemman Auler Ahrire",
-      "corp": "Triad Exploration",
-      "isk": 9747519.03,
-      "url": "https://zkillboard.com/kill/140742735/"
+      "hm": "18:21",
+      "ship_type_id": 17709,
+      "ship": "Omen Navy Issue",
+      "system": "Oinasiken",
+      "victim": "big miker",
+      "corp": "Even Odds Theory",
+      "isk": 122971372.12,
+      "url": "https://zkillboard.com/kill/140747031/"
+    },
+    {
+      "hm": "17:52",
+      "ship_type_id": 33475,
+      "ship": "Mobile Tractor Unit",
+      "system": "Nennamaila",
+      "victim": "KISSMYASSTHX",
+      "corp": "Peoples Liberation Army",
+      "isk": 11075004.95,
+      "url": "https://zkillboard.com/kill/140746635/"
+    },
+    {
+      "hm": "17:42",
+      "ship_type_id": 11198,
+      "ship": "Stiletto",
+      "system": "Nennamaila",
+      "victim": "Stardust Dragon",
+      "corp": "Peoples Liberation Army",
+      "isk": 27749813.73,
+      "url": "https://zkillboard.com/kill/140746534/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16654,
-      "iskD": 10758308132916.0
+      "kills": 16671,
+      "iskD": 10762446946137.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40889,
-      "iskD": 4173474440125.0
+      "kills": 40903,
+      "iskD": 4174321115930.0
     }
   ],
   "corporations": [

@@ -45,15 +45,35 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-26T01:16:10Z",
+  "data_updated_at": "2026-12-26T07:22:09Z",
   "stats": {
-    "iskDestroyed": 91779712963450.0,
-    "shipsDestroyed": 361386,
+    "iskDestroyed": 91780172056378.0,
+    "shipsDestroyed": 361388,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "04:58",
+      "ship_type_id": 42244,
+      "ship": "Porpoise",
+      "system": "Zazamye",
+      "victim": "FuoOK",
+      "corp": "Euphoria. Academy",
+      "isk": 199860253.99,
+      "url": "https://zkillboard.com/kill/140755756/"
+    },
+    {
+      "hm": "04:57",
+      "ship_type_id": 22544,
+      "ship": "Hulk",
+      "system": "Zazamye",
+      "victim": "Fuo oK",
+      "corp": "Euphoria. Academy",
+      "isk": 259232674.74,
+      "url": "https://zkillboard.com/kill/140755743/"
+    },
     {
       "hm": "22:24",
       "ship_type_id": 11971,
@@ -153,26 +173,6 @@
       "corp": "the world baguette",
       "isk": 147687177.5,
       "url": "https://zkillboard.com/kill/140747806/"
-    },
-    {
-      "hm": "18:21",
-      "ship_type_id": 17709,
-      "ship": "Omen Navy Issue",
-      "system": "Oinasiken",
-      "victim": "big miker",
-      "corp": "Even Odds Theory",
-      "isk": 122971372.12,
-      "url": "https://zkillboard.com/kill/140747031/"
-    },
-    {
-      "hm": "17:52",
-      "ship_type_id": 33475,
-      "ship": "Mobile Tractor Unit",
-      "system": "Nennamaila",
-      "victim": "KISSMYASSTHX",
-      "corp": "Peoples Liberation Army",
-      "isk": 11075004.95,
-      "url": "https://zkillboard.com/kill/140746635/"
     }
   ],
   "top_groups": [

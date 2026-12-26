@@ -45,15 +45,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-25T21:10:23Z",
+  "data_updated_at": "2026-12-26T01:16:10Z",
   "stats": {
-    "iskDestroyed": 91779420134995.0,
-    "shipsDestroyed": 361385,
+    "iskDestroyed": 91779712963450.0,
+    "shipsDestroyed": 361386,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "22:24",
+      "ship_type_id": 11971,
+      "ship": "Lachesis",
+      "system": "Akila",
+      "victim": "Typhol",
+      "corp": "Federal Navy Academy",
+      "isk": 292828455.11,
+      "url": "https://zkillboard.com/kill/140751388/"
+    },
     {
       "hm": "20:51",
       "ship_type_id": 670,
@@ -163,16 +173,6 @@
       "corp": "Peoples Liberation Army",
       "isk": 11075004.95,
       "url": "https://zkillboard.com/kill/140746635/"
-    },
-    {
-      "hm": "17:42",
-      "ship_type_id": 11198,
-      "ship": "Stiletto",
-      "system": "Nennamaila",
-      "victim": "Stardust Dragon",
-      "corp": "Peoples Liberation Army",
-      "isk": 27749813.73,
-      "url": "https://zkillboard.com/kill/140746534/"
     }
   ],
   "top_groups": [

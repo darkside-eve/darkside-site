@@ -45,146 +45,146 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-26T07:22:09Z",
+  "data_updated_at": "2026-12-26T14:26:09Z",
   "stats": {
-    "iskDestroyed": 91780172056378.0,
-    "shipsDestroyed": 361388,
+    "iskDestroyed": 91817753210436.0,
+    "shipsDestroyed": 361489,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "04:58",
-      "ship_type_id": 42244,
-      "ship": "Porpoise",
-      "system": "Zazamye",
-      "victim": "FuoOK",
-      "corp": "Euphoria. Academy",
-      "isk": 199860253.99,
-      "url": "https://zkillboard.com/kill/140755756/"
+      "hm": "13:48",
+      "ship_type_id": 11400,
+      "ship": "Jaguar",
+      "system": "Naga",
+      "victim": "xiaoyaowan",
+      "corp": "ChuangShi",
+      "isk": 43199376.46,
+      "url": "https://zkillboard.com/kill/140762057/"
     },
     {
-      "hm": "04:57",
-      "ship_type_id": 22544,
-      "ship": "Hulk",
-      "system": "Zazamye",
-      "victim": "Fuo oK",
-      "corp": "Euphoria. Academy",
-      "isk": 259232674.74,
-      "url": "https://zkillboard.com/kill/140755743/"
+      "hm": "13:48",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "Naga",
+      "victim": "xiaoyaowan3",
+      "corp": "nxxyv",
+      "isk": 76471602.03,
+      "url": "https://zkillboard.com/kill/140762051/"
     },
     {
-      "hm": "22:24",
-      "ship_type_id": 11971,
-      "ship": "Lachesis",
-      "system": "Akila",
-      "victim": "Typhol",
-      "corp": "Federal Navy Academy",
-      "isk": 292828455.11,
-      "url": "https://zkillboard.com/kill/140751388/"
+      "hm": "13:21",
+      "ship_type_id": 24696,
+      "ship": "Harbinger",
+      "system": "Rafeme",
+      "victim": "pilot1501",
+      "corp": "ChuangShi",
+      "isk": 80821550.71,
+      "url": "https://zkillboard.com/kill/140761524/"
     },
     {
-      "hm": "20:51",
+      "hm": "13:21",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "T-K10W",
-      "victim": "Aria NIhila",
-      "corp": "Fleet Horizon Explorers",
-      "isk": 68605520.65,
-      "url": "https://zkillboard.com/kill/140750031/"
-    },
-    {
-      "hm": "20:51",
-      "ship_type_id": 47270,
-      "ship": "Vedmak",
-      "system": "T-K10W",
-      "victim": "Aria NIhila",
-      "corp": "Fleet Horizon Explorers",
-      "isk": 213411160.26,
-      "url": "https://zkillboard.com/kill/140750025/"
-    },
-    {
-      "hm": "20:50",
-      "ship_type_id": 602,
-      "ship": "Kestrel",
-      "system": "T-K10W",
-      "victim": "Sefarem Nihila",
-      "corp": "Fleet Horizon Explorers",
-      "isk": 4057842.92,
-      "url": "https://zkillboard.com/kill/140750001/"
-    },
-    {
-      "hm": "20:44",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Akila",
-      "victim": "excoolsiteggplant",
-      "corp": "Holier Than Thou.",
+      "system": "2PG-KN",
+      "victim": "Lanniko Ninow",
+      "corp": "PulaLeeroy Br",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140749849/"
+      "url": "https://zkillboard.com/kill/140761519/"
     },
     {
-      "hm": "20:43",
-      "ship_type_id": 20125,
-      "ship": "Curse",
-      "system": "Akila",
-      "victim": "excoolsiteggplant",
-      "corp": "Holier Than Thou.",
-      "isk": 245760146.93,
-      "url": "https://zkillboard.com/kill/140749835/"
+      "hm": "13:21",
+      "ship_type_id": 24696,
+      "ship": "Harbinger",
+      "system": "Rafeme",
+      "victim": "freeguys",
+      "corp": "ChuangShi",
+      "isk": 79998090.36,
+      "url": "https://zkillboard.com/kill/140761518/"
     },
     {
-      "hm": "20:01",
-      "ship_type_id": 29990,
-      "ship": "Loki",
-      "system": "J-RQMF",
-      "victim": "Avendeil",
-      "corp": "Solar Meta",
-      "isk": 1511800941.92,
-      "url": "https://zkillboard.com/kill/140748769/"
+      "hm": "13:21",
+      "ship_type_id": 24696,
+      "ship": "Harbinger",
+      "system": "Rafeme",
+      "victim": "y114514",
+      "corp": "ChuangShi",
+      "isk": 80731464.19,
+      "url": "https://zkillboard.com/kill/140761514/"
     },
     {
-      "hm": "19:49",
-      "ship_type_id": 29984,
-      "ship": "Tengu",
-      "system": "TEG-SD",
-      "victim": "Manus manum lavat",
-      "corp": "ANGELGARD.",
-      "isk": 909581168.78,
-      "url": "https://zkillboard.com/kill/140748430/"
+      "hm": "13:19",
+      "ship_type_id": 12005,
+      "ship": "Ishtar",
+      "system": "2PG-KN",
+      "victim": "Lanniko Ninow",
+      "corp": "PulaLeeroy Br",
+      "isk": 196011870.48,
+      "url": "https://zkillboard.com/kill/140761489/"
     },
     {
-      "hm": "19:15",
-      "ship_type_id": 628,
-      "ship": "Arbitrator",
-      "system": "Basan",
-      "victim": "GloR ia",
-      "corp": "Felidae Fleet",
-      "isk": 66667714.38,
-      "url": "https://zkillboard.com/kill/140747848/"
+      "hm": "12:40",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "Anath",
+      "victim": "xiaoyaowan4",
+      "corp": "nxxyv",
+      "isk": 76472507.79,
+      "url": "https://zkillboard.com/kill/140760839/"
     },
     {
-      "hm": "19:13",
-      "ship_type_id": 33157,
-      "ship": "Hurricane Fleet Issue",
-      "system": "Akila",
-      "victim": "marakut Deninard",
-      "corp": "the world baguette",
-      "isk": 147687177.5,
-      "url": "https://zkillboard.com/kill/140747806/"
+      "hm": "10:53",
+      "ship_type_id": 584,
+      "ship": "Griffin",
+      "system": "OSY-UD",
+      "victim": "yummyyummyyummy",
+      "corp": "Temple of Tuvan Orth",
+      "isk": 860679.3,
+      "url": "https://zkillboard.com/kill/140759688/"
+    },
+    {
+      "hm": "10:52",
+      "ship_type_id": 33472,
+      "ship": "Nestor",
+      "system": "OSY-UD",
+      "victim": "Scorch Selest",
+      "corp": "Court of the Crimson King",
+      "isk": 2051294381.2,
+      "url": "https://zkillboard.com/kill/140759674/"
+    },
+    {
+      "hm": "10:52",
+      "ship_type_id": 597,
+      "ship": "Punisher",
+      "system": "OSY-UD",
+      "victim": "LouTnce",
+      "corp": "Temple of Tuvan Orth",
+      "isk": 3052868.11,
+      "url": "https://zkillboard.com/kill/140759668/"
+    },
+    {
+      "hm": "10:51",
+      "ship_type_id": 11194,
+      "ship": "Kitsune",
+      "system": "OSY-UD",
+      "victim": "KNIGDDH",
+      "corp": "Temple of Tuvan Orth",
+      "isk": 48139923.8,
+      "url": "https://zkillboard.com/kill/140759660/"
     }
   ],
   "top_groups": [
     {
       "name": "Dreadnought",
-      "kills": 1866,
-      "iskD": 11575699339101.0
+      "kills": 1870,
+      "iskD": 11597503587866.0
     },
     {
       "name": "Battleship",
-      "kills": 16671,
-      "iskD": 10762446946137.0
+      "kills": 16685,
+      "iskD": 10770681227150.0
     },
     {
       "name": "Citadel",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Marauder",
-      "kills": 2419,
-      "iskD": 5807621085292.0
+      "kills": 2421,
+      "iskD": 5809988081597.0
     },
     {
       "name": "Titan",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40903,
-      "iskD": 4174321115930.0
+      "kills": 40908,
+      "iskD": 4174521866916.0
     }
   ],
   "corporations": [

@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-26T19:05:13Z",
+  "data_updated_at": "2026-12-26T22:50:22Z",
   "stats": {
-    "iskDestroyed": 91819583554930.0,
-    "shipsDestroyed": 361503,
+    "iskDestroyed": 91823327916953.0,
+    "shipsDestroyed": 361540,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "18:31",
-      "ship_type_id": 11198,
-      "ship": "Stiletto",
-      "system": "HIK-MC",
-      "victim": "Al Borean",
-      "corp": "Russian Power Group 7",
-      "isk": 41159824.3,
-      "url": "https://zkillboard.com/kill/140766773/"
+      "hm": "22:35",
+      "ship_type_id": 597,
+      "ship": "Punisher",
+      "system": "Tamo",
+      "victim": "Mrysolina",
+      "corp": "Old Carlson",
+      "isk": 3965363.14,
+      "url": "https://zkillboard.com/kill/140771754/"
     },
     {
-      "hm": "18:22",
+      "hm": "22:33",
+      "ship_type_id": 49710,
+      "ship": "Kikimora",
+      "system": "Akora",
+      "victim": "persephore",
+      "corp": "Next Frontier Peacekeeper",
+      "isk": 69952420.0,
+      "url": "https://zkillboard.com/kill/140771723/"
+    },
+    {
+      "hm": "22:27",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "Karjataimon",
+      "victim": "Foska Sofiko",
+      "corp": "Old Carlson",
+      "isk": 74475153.79,
+      "url": "https://zkillboard.com/kill/140771640/"
+    },
+    {
+      "hm": "22:27",
+      "ship_type_id": 641,
+      "ship": "Megathron",
+      "system": "Karjataimon",
+      "victim": "Neris Minmataris",
+      "corp": "10 Potatoes",
+      "isk": 257519309.25,
+      "url": "https://zkillboard.com/kill/140771635/"
+    },
+    {
+      "hm": "22:25",
+      "ship_type_id": 28665,
+      "ship": "Vargur",
+      "system": "Karjataimon",
+      "victim": "uhho",
+      "corp": "lead farmers inc",
+      "isk": 1364692577.34,
+      "url": "https://zkillboard.com/kill/140771617/"
+    },
+    {
+      "hm": "22:25",
+      "ship_type_id": 22444,
+      "ship": "Sleipnir",
+      "system": "Karjataimon",
+      "victim": "vzubnogoy",
+      "corp": "lead farmers inc",
+      "isk": 640289357.58,
+      "url": "https://zkillboard.com/kill/140771611/"
+    },
+    {
+      "hm": "20:16",
+      "ship_type_id": 33328,
+      "ship": "Capsule - Genolution 'Auroral' 197-variant",
+      "system": "E3UY-6",
+      "victim": "Neon Semah",
+      "corp": "False Gods",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140768875/"
+    },
+    {
+      "hm": "20:16",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "HIK-MC",
-      "victim": "Narspi",
-      "corp": "Everyb00dy Lies",
+      "system": "E3UY-6",
+      "victim": "Kai Daindottir",
+      "corp": "Gregarious Games Mechanized Federation",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140766642/"
+      "url": "https://zkillboard.com/kill/140768874/"
     },
     {
-      "hm": "18:21",
-      "ship_type_id": 29344,
-      "ship": "Exequror Navy Issue",
-      "system": "HIK-MC",
-      "victim": "Xeo1",
-      "corp": "TIePerPeB",
-      "isk": 94232256.1,
-      "url": "https://zkillboard.com/kill/140766628/"
-    },
-    {
-      "hm": "18:21",
+      "hm": "20:16",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "HIK-MC",
-      "victim": "Dmitry Mekhov",
-      "corp": "Everyb00dy Lies",
+      "system": "E3UY-6",
+      "victim": "LUPEETO",
+      "corp": "Gregarious Games Mechanized Federation",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140766627/"
+      "url": "https://zkillboard.com/kill/140768873/"
     },
     {
-      "hm": "18:21",
-      "ship_type_id": 11978,
-      "ship": "Scimitar",
-      "system": "HIK-MC",
-      "victim": "Narspi",
-      "corp": "Everyb00dy Lies",
-      "isk": 246656070.72,
-      "url": "https://zkillboard.com/kill/140766625/"
+      "hm": "20:16",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "E3UY-6",
+      "victim": "Major cast",
+      "corp": "Awkward People Society",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140768872/"
     },
     {
-      "hm": "18:20",
-      "ship_type_id": 11971,
-      "ship": "Lachesis",
-      "system": "HIK-MC",
-      "victim": "Dmitry Mekhov",
-      "corp": "Everyb00dy Lies",
-      "isk": 366687291.07,
-      "url": "https://zkillboard.com/kill/140766616/"
+      "hm": "20:16",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "E3UY-6",
+      "victim": "Jessica The-Fox",
+      "corp": "Pyke Syndicate",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140768871/"
     },
     {
-      "hm": "18:20",
-      "ship_type_id": 29990,
-      "ship": "Loki",
-      "system": "HIK-MC",
-      "victim": "Red Carry",
-      "corp": "Heavenly Strategies",
-      "isk": 469424402.99,
-      "url": "https://zkillboard.com/kill/140766614/"
-    },
-    {
-      "hm": "16:57",
-      "ship_type_id": 19744,
-      "ship": "Sigil",
-      "system": "Tabbetzur",
-      "victim": "valii-p4",
-      "corp": "Romanian Assault Unit",
-      "isk": 4017255.17,
-      "url": "https://zkillboard.com/kill/140765272/"
-    },
-    {
-      "hm": "16:57",
-      "ship_type_id": 19744,
-      "ship": "Sigil",
-      "system": "Tabbetzur",
-      "victim": "dalil lichtman",
-      "corp": "Romanian Assault Unit",
-      "isk": 4017255.17,
-      "url": "https://zkillboard.com/kill/140765267/"
-    },
-    {
-      "hm": "15:21",
-      "ship_type_id": 11993,
-      "ship": "Cerberus",
-      "system": "Anath",
-      "victim": "Vitya Broyler",
-      "corp": "WrongHole",
-      "isk": 277534473.42,
-      "url": "https://zkillboard.com/kill/140763729/"
-    },
-    {
-      "hm": "15:16",
-      "ship_type_id": 24696,
-      "ship": "Harbinger",
-      "system": "Sakht",
-      "victim": "Xbuer",
-      "corp": "Infinite Stars Consortium",
-      "isk": 79763573.76,
-      "url": "https://zkillboard.com/kill/140763633/"
-    },
-    {
-      "hm": "14:59",
-      "ship_type_id": 37459,
-      "ship": "Thalia",
-      "system": "Sakht",
-      "victim": "SuperHunter MM",
-      "corp": "Emperor Scythes",
-      "isk": 22530274.12,
-      "url": "https://zkillboard.com/kill/140763293/"
+      "hm": "20:16",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "E3UY-6",
+      "victim": "CollegeKid",
+      "corp": "The Abyssal Requiem",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140768870/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16685,
-      "iskD": 10770681227150.0
+      "kills": 16687,
+      "iskD": 10771370751061.0
     },
     {
       "name": "Citadel",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Marauder",
-      "kills": 2421,
-      "iskD": 5809988081597.0
+      "kills": 2422,
+      "iskD": 5811352774174.0
     },
     {
       "name": "Titan",

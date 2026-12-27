@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-27T15:54:46Z",
+  "data_updated_at": "2026-12-27T20:19:58Z",
   "stats": {
-    "iskDestroyed": 91835826330375.0,
-    "shipsDestroyed": 361576,
+    "iskDestroyed": 91845062812527.0,
+    "shipsDestroyed": 361736,
     "efficiency": 87.6,
-    "members": 503,
+    "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "15:43",
-      "ship_type_id": 622,
-      "ship": "Stabber",
-      "system": "1-SMEB",
-      "victim": "Lula By",
-      "corp": "BLOBinA",
-      "isk": 28494394.88,
-      "url": "https://zkillboard.com/kill/140786832/"
+      "hm": "19:51",
+      "ship_type_id": 12015,
+      "ship": "Muninn",
+      "system": "KPI-OW",
+      "victim": "VasapeI",
+      "corp": "SpaceFire Holding",
+      "isk": 187223462.58,
+      "url": "https://zkillboard.com/kill/140791689/"
     },
     {
-      "hm": "15:43",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "1-SMEB",
-      "victim": "kfv16",
-      "corp": "ChuangShi",
-      "isk": 240017135.09,
-      "url": "https://zkillboard.com/kill/140786827/"
+      "hm": "19:49",
+      "ship_type_id": 11198,
+      "ship": "Stiletto",
+      "system": "KPI-OW",
+      "victim": "Bodean",
+      "corp": "Pocket Tiger",
+      "isk": 42664208.83,
+      "url": "https://zkillboard.com/kill/140791629/"
     },
     {
-      "hm": "15:42",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "1-SMEB",
-      "victim": "KINGMANBO1",
-      "corp": "ChuangShi",
-      "isk": 214339811.33,
-      "url": "https://zkillboard.com/kill/140786807/"
+      "hm": "19:38",
+      "ship_type_id": 12038,
+      "ship": "Purifier",
+      "system": "KPI-OW",
+      "victim": "SHok By",
+      "corp": "Scan Stakan",
+      "isk": 48994225.71,
+      "url": "https://zkillboard.com/kill/140791358/"
     },
     {
-      "hm": "15:41",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "1-SMEB",
-      "victim": "EarVedio",
-      "corp": "Infinite Stars Consortium",
-      "isk": 232926652.47,
-      "url": "https://zkillboard.com/kill/140786799/"
+      "hm": "19:35",
+      "ship_type_id": 40556,
+      "ship": "Templar II",
+      "system": "KPI-OW",
+      "victim": "Prorok Yaken",
+      "corp": "I.N.K.V.I.Z.I.C.I.A",
+      "isk": 12139971.08,
+      "url": "https://zkillboard.com/kill/140791319/"
     },
     {
-      "hm": "15:41",
-      "ship_type_id": 16229,
-      "ship": "Brutix",
-      "system": "1-SMEB",
-      "victim": "Andrei Deat",
-      "corp": "2HOT2COLD Academy",
-      "isk": 77734365.07,
-      "url": "https://zkillboard.com/kill/140786778/"
+      "hm": "19:33",
+      "ship_type_id": 22456,
+      "ship": "Sabre",
+      "system": "KPI-OW",
+      "victim": "Zanda Moussou",
+      "corp": "Heronically Busted",
+      "isk": 59840529.75,
+      "url": "https://zkillboard.com/kill/140791258/"
     },
     {
-      "hm": "15:40",
-      "ship_type_id": 585,
-      "ship": "Slasher",
-      "system": "1-SMEB",
-      "victim": "Seihki",
-      "corp": "ChuangShi",
-      "isk": 7995113.3,
-      "url": "https://zkillboard.com/kill/140786750/"
+      "hm": "19:31",
+      "ship_type_id": 29340,
+      "ship": "Osprey Navy Issue",
+      "system": "KPI-OW",
+      "victim": "Mike Aloner",
+      "corp": "Scan Stakan",
+      "isk": 62179556.77,
+      "url": "https://zkillboard.com/kill/140791213/"
     },
     {
-      "hm": "15:38",
-      "ship_type_id": 11969,
-      "ship": "Arazu",
-      "system": "1-SMEB",
-      "victim": "YYsMingYue",
-      "corp": "Emperor Scythes",
-      "isk": 175352704.65,
-      "url": "https://zkillboard.com/kill/140786728/"
+      "hm": "19:31",
+      "ship_type_id": 22464,
+      "ship": "Flycatcher",
+      "system": "KPI-OW",
+      "victim": "Kin Robbak",
+      "corp": "Scan Stakan",
+      "isk": 61978396.15,
+      "url": "https://zkillboard.com/kill/140791202/"
     },
     {
-      "hm": "15:38",
-      "ship_type_id": 11969,
-      "ship": "Arazu",
-      "system": "1-SMEB",
-      "victim": "GENSHIN IMPART",
-      "corp": "Emperor Scythes",
-      "isk": 210736165.54,
-      "url": "https://zkillboard.com/kill/140786723/"
+      "hm": "19:27",
+      "ship_type_id": 37480,
+      "ship": "Bifrost",
+      "system": "KPI-OW",
+      "victim": "Carolina Asques",
+      "corp": "SpaceFire Holding",
+      "isk": 87422097.98,
+      "url": "https://zkillboard.com/kill/140791127/"
     },
     {
-      "hm": "15:33",
-      "ship_type_id": 620,
-      "ship": "Osprey",
-      "system": "1-SMEB",
-      "victim": "zhenzhen ma",
-      "corp": "Emperor Scythes",
-      "isk": 22836662.23,
-      "url": "https://zkillboard.com/kill/140786626/"
+      "hm": "19:24",
+      "ship_type_id": 11194,
+      "ship": "Kitsune",
+      "system": "KPI-OW",
+      "victim": "Bloody Triglav",
+      "corp": "Overheat Unlimited",
+      "isk": 37492889.43,
+      "url": "https://zkillboard.com/kill/140791062/"
     },
     {
-      "hm": "15:32",
-      "ship_type_id": 620,
-      "ship": "Osprey",
-      "system": "1-SMEB",
-      "victim": "haoge song",
-      "corp": "Emperor Scythes",
-      "isk": 15665307.89,
-      "url": "https://zkillboard.com/kill/140786622/"
+      "hm": "19:21",
+      "ship_type_id": 22464,
+      "ship": "Flycatcher",
+      "system": "KPI-OW",
+      "victim": "21 Ambramotte",
+      "corp": "OBJECTS IN MIRROR",
+      "isk": 67583548.77,
+      "url": "https://zkillboard.com/kill/140790965/"
     },
     {
-      "hm": "15:28",
-      "ship_type_id": 29344,
-      "ship": "Exequror Navy Issue",
-      "system": "1-SMEB",
-      "victim": "Fur Boom",
-      "corp": "S.A. NERV",
-      "isk": 68746775.68,
-      "url": "https://zkillboard.com/kill/140786547/"
+      "hm": "19:21",
+      "ship_type_id": 11194,
+      "ship": "Kitsune",
+      "system": "KPI-OW",
+      "victim": "Kosler",
+      "corp": "Overheat Unlimited",
+      "isk": 37492889.43,
+      "url": "https://zkillboard.com/kill/140790948/"
     },
     {
-      "hm": "15:02",
-      "ship_type_id": 28661,
-      "ship": "Kronos",
-      "system": "Sakht",
-      "victim": "Xcher",
-      "corp": "achtung partizanen",
-      "isk": 1087972278.26,
-      "url": "https://zkillboard.com/kill/140786082/"
+      "hm": "19:19",
+      "ship_type_id": 11971,
+      "ship": "Lachesis",
+      "system": "KPI-OW",
+      "victim": "GANDY Mahatma",
+      "corp": "Scan Stakan",
+      "isk": 309855883.5,
+      "url": "https://zkillboard.com/kill/140790900/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16697,
-      "iskD": 10774062718701.0
+      "kills": 16698,
+      "iskD": 10774347919272.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40916,
-      "iskD": 4174985568089.0
+      "kills": 40920,
+      "iskD": 4175099660630.0
     }
   ],
   "corporations": [

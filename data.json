@@ -45,15 +45,125 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-26T22:50:22Z",
+  "data_updated_at": "2026-12-27T02:13:20Z",
   "stats": {
-    "iskDestroyed": 91823327916953.0,
-    "shipsDestroyed": 361540,
+    "iskDestroyed": 91832062339125.0,
+    "shipsDestroyed": 361554,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "01:18",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "MVUO-F",
+      "victim": "Amberlin M",
+      "corp": "KuangYe Pirate",
+      "isk": 220863549.85,
+      "url": "https://zkillboard.com/kill/140773992/"
+    },
+    {
+      "hm": "01:17",
+      "ship_type_id": 631,
+      "ship": "Scythe",
+      "system": "MVUO-F",
+      "victim": "FOXHOLE FIREKILL",
+      "corp": "KuangYe Pirate",
+      "isk": 10892493.75,
+      "url": "https://zkillboard.com/kill/140773978/"
+    },
+    {
+      "hm": "01:16",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "MVUO-F",
+      "victim": "Edwin Jang",
+      "corp": "KuangYe Pirate",
+      "isk": 218845007.2,
+      "url": "https://zkillboard.com/kill/140773968/"
+    },
+    {
+      "hm": "01:15",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "MVUO-F",
+      "victim": "Cthulhu Eyes",
+      "corp": "KuangYe Pirate",
+      "isk": 217605549.98,
+      "url": "https://zkillboard.com/kill/140773954/"
+    },
+    {
+      "hm": "01:13",
+      "ship_type_id": 643,
+      "ship": "Armageddon",
+      "system": "MVUO-F",
+      "victim": "Wings of Tornado",
+      "corp": "KuangYe Pirate",
+      "isk": 194153763.75,
+      "url": "https://zkillboard.com/kill/140773935/"
+    },
+    {
+      "hm": "01:12",
+      "ship_type_id": 631,
+      "ship": "Scythe",
+      "system": "MVUO-F",
+      "victim": "FOXHOLE FIREKILL",
+      "corp": "KuangYe Pirate",
+      "isk": 10912639.75,
+      "url": "https://zkillboard.com/kill/140773919/"
+    },
+    {
+      "hm": "00:09",
+      "ship_type_id": 47270,
+      "ship": "Vedmak",
+      "system": "Akora",
+      "victim": "Eras Armada",
+      "corp": "Polaris Requiem",
+      "isk": 211920647.93,
+      "url": "https://zkillboard.com/kill/140773174/"
+    },
+    {
+      "hm": "00:08",
+      "ship_type_id": 16231,
+      "ship": "Cyclone",
+      "system": "Akora",
+      "victim": "Joachim Karsten",
+      "corp": "Polaris Requiem",
+      "isk": 86593132.66,
+      "url": "https://zkillboard.com/kill/140773150/"
+    },
+    {
+      "hm": "23:25",
+      "ship_type_id": 11182,
+      "ship": "Cheetah",
+      "system": "Akora",
+      "victim": "DololoLT",
+      "corp": "Tribal Liberation Force",
+      "isk": 298081521.77,
+      "url": "https://zkillboard.com/kill/140772470/"
+    },
+    {
+      "hm": "23:04",
+      "ship_type_id": 73795,
+      "ship": "Cormorant Navy Issue",
+      "system": "Akora",
+      "victim": "zloybyryndyk",
+      "corp": "Sol Ringen",
+      "isk": 34095440.41,
+      "url": "https://zkillboard.com/kill/140772149/"
+    },
+    {
+      "hm": "22:48",
+      "ship_type_id": 648,
+      "ship": "Badger",
+      "system": "Akora",
+      "victim": "RetroMiner",
+      "corp": "EVE University",
+      "isk": 8770595.75,
+      "url": "https://zkillboard.com/kill/140771932/"
+    },
     {
       "hm": "22:35",
       "ship_type_id": 597,
@@ -63,128 +173,18 @@
       "corp": "Old Carlson",
       "isk": 3965363.14,
       "url": "https://zkillboard.com/kill/140771754/"
-    },
-    {
-      "hm": "22:33",
-      "ship_type_id": 49710,
-      "ship": "Kikimora",
-      "system": "Akora",
-      "victim": "persephore",
-      "corp": "Next Frontier Peacekeeper",
-      "isk": 69952420.0,
-      "url": "https://zkillboard.com/kill/140771723/"
-    },
-    {
-      "hm": "22:27",
-      "ship_type_id": 16229,
-      "ship": "Brutix",
-      "system": "Karjataimon",
-      "victim": "Foska Sofiko",
-      "corp": "Old Carlson",
-      "isk": 74475153.79,
-      "url": "https://zkillboard.com/kill/140771640/"
-    },
-    {
-      "hm": "22:27",
-      "ship_type_id": 641,
-      "ship": "Megathron",
-      "system": "Karjataimon",
-      "victim": "Neris Minmataris",
-      "corp": "10 Potatoes",
-      "isk": 257519309.25,
-      "url": "https://zkillboard.com/kill/140771635/"
-    },
-    {
-      "hm": "22:25",
-      "ship_type_id": 28665,
-      "ship": "Vargur",
-      "system": "Karjataimon",
-      "victim": "uhho",
-      "corp": "lead farmers inc",
-      "isk": 1364692577.34,
-      "url": "https://zkillboard.com/kill/140771617/"
-    },
-    {
-      "hm": "22:25",
-      "ship_type_id": 22444,
-      "ship": "Sleipnir",
-      "system": "Karjataimon",
-      "victim": "vzubnogoy",
-      "corp": "lead farmers inc",
-      "isk": 640289357.58,
-      "url": "https://zkillboard.com/kill/140771611/"
-    },
-    {
-      "hm": "20:16",
-      "ship_type_id": 33328,
-      "ship": "Capsule - Genolution 'Auroral' 197-variant",
-      "system": "E3UY-6",
-      "victim": "Neon Semah",
-      "corp": "False Gods",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140768875/"
-    },
-    {
-      "hm": "20:16",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "E3UY-6",
-      "victim": "Kai Daindottir",
-      "corp": "Gregarious Games Mechanized Federation",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140768874/"
-    },
-    {
-      "hm": "20:16",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "E3UY-6",
-      "victim": "LUPEETO",
-      "corp": "Gregarious Games Mechanized Federation",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140768873/"
-    },
-    {
-      "hm": "20:16",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "E3UY-6",
-      "victim": "Major cast",
-      "corp": "Awkward People Society",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140768872/"
-    },
-    {
-      "hm": "20:16",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "E3UY-6",
-      "victim": "Jessica The-Fox",
-      "corp": "Pyke Syndicate",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140768871/"
-    },
-    {
-      "hm": "20:16",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "E3UY-6",
-      "victim": "CollegeKid",
-      "corp": "The Abyssal Requiem",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140768870/"
     }
   ],
   "top_groups": [
     {
       "name": "Dreadnought",
-      "kills": 1870,
-      "iskD": 11597503587866.0
+      "kills": 1871,
+      "iskD": 11604702371859.0
     },
     {
       "name": "Battleship",
-      "kills": 16687,
-      "iskD": 10771370751061.0
+      "kills": 16691,
+      "iskD": 10772222218930.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40909,
-      "iskD": 4174616099172.0
+      "kills": 40912,
+      "iskD": 4174849824951.0
     }
   ],
   "corporations": [

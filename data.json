@@ -45,15 +45,25 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-27T02:13:20Z",
+  "data_updated_at": "2026-12-27T08:57:03Z",
   "stats": {
-    "iskDestroyed": 91832062339125.0,
-    "shipsDestroyed": 361554,
+    "iskDestroyed": 91832566781720.0,
+    "shipsDestroyed": 361556,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "08:51",
+      "ship_type_id": 601,
+      "ship": "Ibis",
+      "system": "Oyonata",
+      "victim": "LH8763",
+      "corp": "Silver Fog Dragon Ride",
+      "isk": 3229.86,
+      "url": "https://zkillboard.com/kill/140779782/"
+    },
     {
       "hm": "01:18",
       "ship_type_id": 644,
@@ -163,16 +173,6 @@
       "corp": "EVE University",
       "isk": 8770595.75,
       "url": "https://zkillboard.com/kill/140771932/"
-    },
-    {
-      "hm": "22:35",
-      "ship_type_id": 597,
-      "ship": "Punisher",
-      "system": "Tamo",
-      "victim": "Mrysolina",
-      "corp": "Old Carlson",
-      "isk": 3965363.14,
-      "url": "https://zkillboard.com/kill/140771754/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16691,
-      "iskD": 10772222218930.0
+      "kills": 16692,
+      "iskD": 10772726658296.0
     },
     {
       "name": "Citadel",

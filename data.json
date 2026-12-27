@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-27T08:57:03Z",
+  "data_updated_at": "2026-12-27T15:54:46Z",
   "stats": {
-    "iskDestroyed": 91832566781720.0,
-    "shipsDestroyed": 361556,
+    "iskDestroyed": 91835826330375.0,
+    "shipsDestroyed": 361576,
     "efficiency": 87.6,
     "members": 503,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "08:51",
-      "ship_type_id": 601,
-      "ship": "Ibis",
-      "system": "Oyonata",
-      "victim": "LH8763",
-      "corp": "Silver Fog Dragon Ride",
-      "isk": 3229.86,
-      "url": "https://zkillboard.com/kill/140779782/"
+      "hm": "15:43",
+      "ship_type_id": 622,
+      "ship": "Stabber",
+      "system": "1-SMEB",
+      "victim": "Lula By",
+      "corp": "BLOBinA",
+      "isk": 28494394.88,
+      "url": "https://zkillboard.com/kill/140786832/"
     },
     {
-      "hm": "01:18",
+      "hm": "15:43",
       "ship_type_id": 644,
       "ship": "Typhoon",
-      "system": "MVUO-F",
-      "victim": "Amberlin M",
-      "corp": "KuangYe Pirate",
-      "isk": 220863549.85,
-      "url": "https://zkillboard.com/kill/140773992/"
+      "system": "1-SMEB",
+      "victim": "kfv16",
+      "corp": "ChuangShi",
+      "isk": 240017135.09,
+      "url": "https://zkillboard.com/kill/140786827/"
     },
     {
-      "hm": "01:17",
-      "ship_type_id": 631,
-      "ship": "Scythe",
-      "system": "MVUO-F",
-      "victim": "FOXHOLE FIREKILL",
-      "corp": "KuangYe Pirate",
-      "isk": 10892493.75,
-      "url": "https://zkillboard.com/kill/140773978/"
-    },
-    {
-      "hm": "01:16",
+      "hm": "15:42",
       "ship_type_id": 644,
       "ship": "Typhoon",
-      "system": "MVUO-F",
-      "victim": "Edwin Jang",
-      "corp": "KuangYe Pirate",
-      "isk": 218845007.2,
-      "url": "https://zkillboard.com/kill/140773968/"
+      "system": "1-SMEB",
+      "victim": "KINGMANBO1",
+      "corp": "ChuangShi",
+      "isk": 214339811.33,
+      "url": "https://zkillboard.com/kill/140786807/"
     },
     {
-      "hm": "01:15",
+      "hm": "15:41",
       "ship_type_id": 644,
       "ship": "Typhoon",
-      "system": "MVUO-F",
-      "victim": "Cthulhu Eyes",
-      "corp": "KuangYe Pirate",
-      "isk": 217605549.98,
-      "url": "https://zkillboard.com/kill/140773954/"
+      "system": "1-SMEB",
+      "victim": "EarVedio",
+      "corp": "Infinite Stars Consortium",
+      "isk": 232926652.47,
+      "url": "https://zkillboard.com/kill/140786799/"
     },
     {
-      "hm": "01:13",
-      "ship_type_id": 643,
-      "ship": "Armageddon",
-      "system": "MVUO-F",
-      "victim": "Wings of Tornado",
-      "corp": "KuangYe Pirate",
-      "isk": 194153763.75,
-      "url": "https://zkillboard.com/kill/140773935/"
+      "hm": "15:41",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "1-SMEB",
+      "victim": "Andrei Deat",
+      "corp": "2HOT2COLD Academy",
+      "isk": 77734365.07,
+      "url": "https://zkillboard.com/kill/140786778/"
     },
     {
-      "hm": "01:12",
-      "ship_type_id": 631,
-      "ship": "Scythe",
-      "system": "MVUO-F",
-      "victim": "FOXHOLE FIREKILL",
-      "corp": "KuangYe Pirate",
-      "isk": 10912639.75,
-      "url": "https://zkillboard.com/kill/140773919/"
+      "hm": "15:40",
+      "ship_type_id": 585,
+      "ship": "Slasher",
+      "system": "1-SMEB",
+      "victim": "Seihki",
+      "corp": "ChuangShi",
+      "isk": 7995113.3,
+      "url": "https://zkillboard.com/kill/140786750/"
     },
     {
-      "hm": "00:09",
-      "ship_type_id": 47270,
-      "ship": "Vedmak",
-      "system": "Akora",
-      "victim": "Eras Armada",
-      "corp": "Polaris Requiem",
-      "isk": 211920647.93,
-      "url": "https://zkillboard.com/kill/140773174/"
+      "hm": "15:38",
+      "ship_type_id": 11969,
+      "ship": "Arazu",
+      "system": "1-SMEB",
+      "victim": "YYsMingYue",
+      "corp": "Emperor Scythes",
+      "isk": 175352704.65,
+      "url": "https://zkillboard.com/kill/140786728/"
     },
     {
-      "hm": "00:08",
-      "ship_type_id": 16231,
-      "ship": "Cyclone",
-      "system": "Akora",
-      "victim": "Joachim Karsten",
-      "corp": "Polaris Requiem",
-      "isk": 86593132.66,
-      "url": "https://zkillboard.com/kill/140773150/"
+      "hm": "15:38",
+      "ship_type_id": 11969,
+      "ship": "Arazu",
+      "system": "1-SMEB",
+      "victim": "GENSHIN IMPART",
+      "corp": "Emperor Scythes",
+      "isk": 210736165.54,
+      "url": "https://zkillboard.com/kill/140786723/"
     },
     {
-      "hm": "23:25",
-      "ship_type_id": 11182,
-      "ship": "Cheetah",
-      "system": "Akora",
-      "victim": "DololoLT",
-      "corp": "Tribal Liberation Force",
-      "isk": 298081521.77,
-      "url": "https://zkillboard.com/kill/140772470/"
+      "hm": "15:33",
+      "ship_type_id": 620,
+      "ship": "Osprey",
+      "system": "1-SMEB",
+      "victim": "zhenzhen ma",
+      "corp": "Emperor Scythes",
+      "isk": 22836662.23,
+      "url": "https://zkillboard.com/kill/140786626/"
     },
     {
-      "hm": "23:04",
-      "ship_type_id": 73795,
-      "ship": "Cormorant Navy Issue",
-      "system": "Akora",
-      "victim": "zloybyryndyk",
-      "corp": "Sol Ringen",
-      "isk": 34095440.41,
-      "url": "https://zkillboard.com/kill/140772149/"
+      "hm": "15:32",
+      "ship_type_id": 620,
+      "ship": "Osprey",
+      "system": "1-SMEB",
+      "victim": "haoge song",
+      "corp": "Emperor Scythes",
+      "isk": 15665307.89,
+      "url": "https://zkillboard.com/kill/140786622/"
     },
     {
-      "hm": "22:48",
-      "ship_type_id": 648,
-      "ship": "Badger",
-      "system": "Akora",
-      "victim": "RetroMiner",
-      "corp": "EVE University",
-      "isk": 8770595.75,
-      "url": "https://zkillboard.com/kill/140771932/"
+      "hm": "15:28",
+      "ship_type_id": 29344,
+      "ship": "Exequror Navy Issue",
+      "system": "1-SMEB",
+      "victim": "Fur Boom",
+      "corp": "S.A. NERV",
+      "isk": 68746775.68,
+      "url": "https://zkillboard.com/kill/140786547/"
+    },
+    {
+      "hm": "15:02",
+      "ship_type_id": 28661,
+      "ship": "Kronos",
+      "system": "Sakht",
+      "victim": "Xcher",
+      "corp": "achtung partizanen",
+      "isk": 1087972278.26,
+      "url": "https://zkillboard.com/kill/140786082/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16692,
-      "iskD": 10772726658296.0
+      "kills": 16697,
+      "iskD": 10774062718701.0
     },
     {
       "name": "Citadel",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Marauder",
-      "kills": 2422,
-      "iskD": 5811352774174.0
+      "kills": 2423,
+      "iskD": 5812440746452.0
     },
     {
       "name": "Titan",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40912,
-      "iskD": 4174849824951.0
+      "kills": 40916,
+      "iskD": 4174985568089.0
     }
   ],
   "corporations": [

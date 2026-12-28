@@ -45,15 +45,35 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-27T20:19:58Z",
+  "data_updated_at": "2026-12-28T00:03:48Z",
   "stats": {
-    "iskDestroyed": 91845062812527.0,
-    "shipsDestroyed": 361736,
+    "iskDestroyed": 91847560442092.0,
+    "shipsDestroyed": 361740,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "23:05",
+      "ship_type_id": 47466,
+      "ship": "Praxis",
+      "system": "Rafeme",
+      "victim": "Wolfzator",
+      "corp": "Silent Sojourner",
+      "isk": 417478470.0,
+      "url": "https://zkillboard.com/kill/140795315/"
+    },
+    {
+      "hm": "22:00",
+      "ship_type_id": 29988,
+      "ship": "Proteus",
+      "system": "Hykanima",
+      "victim": "Haary",
+      "corp": "Know-Nothings",
+      "isk": 1386244917.29,
+      "url": "https://zkillboard.com/kill/140794237/"
+    },
     {
       "hm": "19:51",
       "ship_type_id": 12015,
@@ -135,6 +155,16 @@
       "url": "https://zkillboard.com/kill/140791127/"
     },
     {
+      "hm": "19:25",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "KR-V6G",
+      "victim": "Kisos Macleond",
+      "corp": "TOCAIA OUTPOST",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140791074/"
+    },
+    {
       "hm": "19:24",
       "ship_type_id": 11194,
       "ship": "Kitsune",
@@ -143,36 +173,6 @@
       "corp": "Overheat Unlimited",
       "isk": 37492889.43,
       "url": "https://zkillboard.com/kill/140791062/"
-    },
-    {
-      "hm": "19:21",
-      "ship_type_id": 22464,
-      "ship": "Flycatcher",
-      "system": "KPI-OW",
-      "victim": "21 Ambramotte",
-      "corp": "OBJECTS IN MIRROR",
-      "isk": 67583548.77,
-      "url": "https://zkillboard.com/kill/140790965/"
-    },
-    {
-      "hm": "19:21",
-      "ship_type_id": 11194,
-      "ship": "Kitsune",
-      "system": "KPI-OW",
-      "victim": "Kosler",
-      "corp": "Overheat Unlimited",
-      "isk": 37492889.43,
-      "url": "https://zkillboard.com/kill/140790948/"
-    },
-    {
-      "hm": "19:19",
-      "ship_type_id": 11971,
-      "ship": "Lachesis",
-      "system": "KPI-OW",
-      "victim": "GANDY Mahatma",
-      "corp": "Scan Stakan",
-      "isk": 309855883.5,
-      "url": "https://zkillboard.com/kill/140790900/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16698,
-      "iskD": 10774347919272.0
+      "kills": 16699,
+      "iskD": 10774765397742.0
     },
     {
       "name": "Citadel",

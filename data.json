@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-28T06:51:04Z",
+  "data_updated_at": "2026-12-28T17:28:42Z",
   "stats": {
-    "iskDestroyed": 91847816234869.0,
-    "shipsDestroyed": 361744,
+    "iskDestroyed": 91850914371407.0,
+    "shipsDestroyed": 361767,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "23:05",
-      "ship_type_id": 47466,
-      "ship": "Praxis",
-      "system": "Rafeme",
-      "victim": "Wolfzator",
-      "corp": "Silent Sojourner",
-      "isk": 417478470.0,
-      "url": "https://zkillboard.com/kill/140795315/"
+      "hm": "17:15",
+      "ship_type_id": 17843,
+      "ship": "Vexor Navy Issue",
+      "system": "Naga",
+      "victim": "zyb3096",
+      "corp": "ChuangShi",
+      "isk": 79650083.66,
+      "url": "https://zkillboard.com/kill/140808450/"
     },
     {
-      "hm": "22:00",
-      "ship_type_id": 29988,
-      "ship": "Proteus",
-      "system": "Hykanima",
-      "victim": "Haary",
-      "corp": "Know-Nothings",
-      "isk": 1386244917.29,
-      "url": "https://zkillboard.com/kill/140794237/"
+      "hm": "16:48",
+      "ship_type_id": 47270,
+      "ship": "Vedmak",
+      "system": "Villasen",
+      "victim": "butalimova dani prosti",
+      "corp": "the world baguette",
+      "isk": 167122407.0,
+      "url": "https://zkillboard.com/kill/140808043/"
     },
     {
-      "hm": "19:51",
-      "ship_type_id": 12015,
-      "ship": "Muninn",
-      "system": "KPI-OW",
-      "victim": "VasapeI",
-      "corp": "SpaceFire Holding",
-      "isk": 187223462.58,
-      "url": "https://zkillboard.com/kill/140791689/"
-    },
-    {
-      "hm": "19:49",
-      "ship_type_id": 11198,
-      "ship": "Stiletto",
-      "system": "KPI-OW",
-      "victim": "Bodean",
-      "corp": "Pocket Tiger",
-      "isk": 42664208.83,
-      "url": "https://zkillboard.com/kill/140791629/"
-    },
-    {
-      "hm": "19:38",
-      "ship_type_id": 12038,
-      "ship": "Purifier",
-      "system": "KPI-OW",
-      "victim": "SHok By",
-      "corp": "Scan Stakan",
-      "isk": 48994225.71,
-      "url": "https://zkillboard.com/kill/140791358/"
-    },
-    {
-      "hm": "19:35",
-      "ship_type_id": 40556,
-      "ship": "Templar II",
-      "system": "KPI-OW",
-      "victim": "Prorok Yaken",
-      "corp": "I.N.K.V.I.Z.I.C.I.A",
-      "isk": 12139971.08,
-      "url": "https://zkillboard.com/kill/140791319/"
-    },
-    {
-      "hm": "19:33",
-      "ship_type_id": 22456,
-      "ship": "Sabre",
-      "system": "KPI-OW",
-      "victim": "Zanda Moussou",
-      "corp": "Heronically Busted",
-      "isk": 59840529.75,
-      "url": "https://zkillboard.com/kill/140791258/"
-    },
-    {
-      "hm": "19:31",
-      "ship_type_id": 29340,
-      "ship": "Osprey Navy Issue",
-      "system": "KPI-OW",
-      "victim": "Mike Aloner",
-      "corp": "Scan Stakan",
-      "isk": 62179556.77,
-      "url": "https://zkillboard.com/kill/140791213/"
-    },
-    {
-      "hm": "19:31",
-      "ship_type_id": 22464,
-      "ship": "Flycatcher",
-      "system": "KPI-OW",
-      "victim": "Kin Robbak",
-      "corp": "Scan Stakan",
-      "isk": 61978396.15,
-      "url": "https://zkillboard.com/kill/140791202/"
-    },
-    {
-      "hm": "19:27",
-      "ship_type_id": 37480,
-      "ship": "Bifrost",
-      "system": "KPI-OW",
-      "victim": "Carolina Asques",
-      "corp": "SpaceFire Holding",
-      "isk": 87422097.98,
-      "url": "https://zkillboard.com/kill/140791127/"
-    },
-    {
-      "hm": "19:25",
+      "hm": "16:39",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "KR-V6G",
-      "victim": "Kisos Macleond",
-      "corp": "TOCAIA OUTPOST",
+      "system": "Villasen",
+      "victim": "Scharamoosh",
+      "corp": "the world baguette",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140791074/"
+      "url": "https://zkillboard.com/kill/140807935/"
     },
     {
-      "hm": "19:24",
-      "ship_type_id": 11194,
-      "ship": "Kitsune",
-      "system": "KPI-OW",
-      "victim": "Bloody Triglav",
-      "corp": "Overheat Unlimited",
-      "isk": 37492889.43,
-      "url": "https://zkillboard.com/kill/140791062/"
+      "hm": "16:38",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "Sakht",
+      "victim": "xiaoyaowan3",
+      "corp": "nxxyv",
+      "isk": 76279185.14,
+      "url": "https://zkillboard.com/kill/140807924/"
+    },
+    {
+      "hm": "16:38",
+      "ship_type_id": 16229,
+      "ship": "Brutix",
+      "system": "Sakht",
+      "victim": "Tuutinaitoh Gu Uta",
+      "corp": "ChuangShi",
+      "isk": 76263317.2,
+      "url": "https://zkillboard.com/kill/140807922/"
+    },
+    {
+      "hm": "16:36",
+      "ship_type_id": 627,
+      "ship": "Thorax",
+      "system": "Villasen",
+      "victim": "Scharamoosh",
+      "corp": "the world baguette",
+      "isk": 50864335.1,
+      "url": "https://zkillboard.com/kill/140807900/"
+    },
+    {
+      "hm": "15:41",
+      "ship_type_id": 11365,
+      "ship": "Vengeance",
+      "system": "Kehjari",
+      "victim": "Chuck Gagarinn",
+      "corp": "Fear...of...God",
+      "isk": 90402387.85,
+      "url": "https://zkillboard.com/kill/140807070/"
+    },
+    {
+      "hm": "15:15",
+      "ship_type_id": 17715,
+      "ship": "Gila",
+      "system": "Oijanen",
+      "victim": "Rythcan Willowtree",
+      "corp": "Naked Blade Corporation",
+      "isk": 321670610.77,
+      "url": "https://zkillboard.com/kill/140806592/"
+    },
+    {
+      "hm": "15:14",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "C-PEWN",
+      "victim": "aaa nana",
+      "corp": "D.C Logistics",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140806568/"
+    },
+    {
+      "hm": "15:13",
+      "ship_type_id": 626,
+      "ship": "Vexor",
+      "system": "C-PEWN",
+      "victim": "aaa nana",
+      "corp": "D.C Logistics",
+      "isk": 21064808.74,
+      "url": "https://zkillboard.com/kill/140806550/"
+    },
+    {
+      "hm": "14:54",
+      "ship_type_id": 33475,
+      "ship": "Mobile Tractor Unit",
+      "system": "QS-530",
+      "victim": "Losthippo",
+      "corp": "Watch Eagle",
+      "isk": 19270773.61,
+      "url": "https://zkillboard.com/kill/140806221/"
+    },
+    {
+      "hm": "14:16",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "AW1-2I",
+      "victim": "Earth Clone Pilot",
+      "corp": "Light of the moon",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140805459/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16699,
-      "iskD": 10774765397742.0
+      "kills": 16701,
+      "iskD": 10775393148588.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40920,
-      "iskD": 4175099660630.0
+      "kills": 40927,
+      "iskD": 4176696761283.0
     }
   ],
   "corporations": [

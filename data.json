@@ -45,15 +45,35 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-29T01:15:31Z",
+  "data_updated_at": "2026-12-29T08:25:04Z",
   "stats": {
-    "iskDestroyed": 91857319277048.0,
-    "shipsDestroyed": 361786,
+    "iskDestroyed": 91857505474002.0,
+    "shipsDestroyed": 361787,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "08:11",
+      "ship_type_id": 28665,
+      "ship": "Vargur",
+      "system": "Mod",
+      "victim": "Bloody Thought",
+      "corp": "Kiwis In Space",
+      "isk": 3539812785.92,
+      "url": "https://zkillboard.com/kill/140820845/"
+    },
+    {
+      "hm": "01:30",
+      "ship_type_id": 12023,
+      "ship": "Deimos",
+      "system": "Hykanima",
+      "victim": "gary40",
+      "corp": "Descendants of Shen Nong",
+      "isk": 186196954.19,
+      "url": "https://zkillboard.com/kill/140816532/"
+    },
     {
       "hm": "21:26",
       "ship_type_id": 33818,
@@ -153,26 +173,6 @@
       "corp": "WE ARE ZERGS",
       "isk": 10000.0,
       "url": "https://zkillboard.com/kill/140809903/"
-    },
-    {
-      "hm": "18:44",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "74-VZA",
-      "victim": "Arhont Sibirskii",
-      "corp": "Deadly Dozen Mans",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140809902/"
-    },
-    {
-      "hm": "18:43",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "74-VZA",
-      "victim": "Ylianyshka",
-      "corp": "SpaceFire Holding",
-      "isk": 68071305.81,
-      "url": "https://zkillboard.com/kill/140809895/"
     }
   ],
   "top_groups": [

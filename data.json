@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-29T16:45:29Z",
+  "data_updated_at": "2026-12-29T22:34:03Z",
   "stats": {
-    "iskDestroyed": 91866644687818.0,
-    "shipsDestroyed": 361828,
+    "iskDestroyed": 91874180753088.0,
+    "shipsDestroyed": 361877,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "16:13",
-      "ship_type_id": 24690,
-      "ship": "Hyperion",
-      "system": "Barleguet",
-      "victim": "6a6yH",
-      "corp": "6u4BeHb",
-      "isk": 284951554.56,
-      "url": "https://zkillboard.com/kill/140826908/"
+      "hm": "20:25",
+      "ship_type_id": 648,
+      "ship": "Badger",
+      "system": "Akora",
+      "victim": "Liv Kro",
+      "corp": "O u r o b o r o s E c h o",
+      "isk": 1446741.49,
+      "url": "https://zkillboard.com/kill/140830693/"
     },
     {
-      "hm": "16:13",
-      "ship_type_id": 28661,
-      "ship": "Kronos",
-      "system": "Barleguet",
-      "victim": "Arhont Sibirskii",
-      "corp": "Deadly Dozen Mans",
-      "isk": 1280105782.69,
-      "url": "https://zkillboard.com/kill/140826905/"
+      "hm": "20:21",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "JEIV-E",
+      "victim": "Zerg Xadi",
+      "corp": "SpaceFire Holding",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140830618/"
     },
     {
-      "hm": "16:13",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "Maila",
-      "victim": "lowsec control",
-      "corp": "Burn Production",
-      "isk": 4754748.33,
-      "url": "https://zkillboard.com/kill/140826901/"
+      "hm": "20:20",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "JEIV-E",
+      "victim": "Tarantul Onzo",
+      "corp": "SpaceFire Holding",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140830602/"
     },
     {
-      "hm": "16:10",
-      "ship_type_id": 605,
-      "ship": "Heron",
-      "system": "Barleguet",
-      "victim": "VoidSiren",
-      "corp": "XDevour the VoidX",
-      "isk": 6504398.27,
-      "url": "https://zkillboard.com/kill/140826858/"
+      "hm": "20:19",
+      "ship_type_id": 22456,
+      "ship": "Sabre",
+      "system": "JEIV-E",
+      "victim": "Zerg Xadi",
+      "corp": "SpaceFire Holding",
+      "isk": 77713615.53,
+      "url": "https://zkillboard.com/kill/140830594/"
     },
     {
-      "hm": "16:10",
-      "ship_type_id": 597,
-      "ship": "Punisher",
-      "system": "Barleguet",
-      "victim": "Deda Gopnik",
-      "corp": "Really Power Blob.",
-      "isk": 6395608.93,
-      "url": "https://zkillboard.com/kill/140826853/"
+      "hm": "20:18",
+      "ship_type_id": 631,
+      "ship": "Scythe",
+      "system": "JEIV-E",
+      "victim": "Tarantul Onzo",
+      "corp": "SpaceFire Holding",
+      "isk": 23076452.53,
+      "url": "https://zkillboard.com/kill/140830584/"
     },
     {
-      "hm": "16:09",
-      "ship_type_id": 11196,
-      "ship": "Claw",
-      "system": "Barleguet",
-      "victim": "dark load",
-      "corp": "sword of omega",
-      "isk": 22407731.36,
-      "url": "https://zkillboard.com/kill/140826830/"
+      "hm": "20:11",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "JEIV-E",
+      "victim": "Sillanda Kachira",
+      "corp": "Caldari Independent Navy Reserve",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140830475/"
     },
     {
-      "hm": "16:08",
-      "ship_type_id": 37455,
-      "ship": "Griffin Navy Issue",
-      "system": "Barleguet",
-      "victim": "Space Capitan",
-      "corp": "Scan Stakan",
-      "isk": 10070854.15,
-      "url": "https://zkillboard.com/kill/140826822/"
+      "hm": "20:10",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "JEIV-E",
+      "victim": "Egor RUS",
+      "corp": "SpaceFire Holding",
+      "isk": 17099440.28,
+      "url": "https://zkillboard.com/kill/140830458/"
     },
     {
-      "hm": "16:07",
-      "ship_type_id": 33151,
-      "ship": "Brutix Navy Issue",
-      "system": "Barleguet",
-      "victim": "kisad",
-      "corp": "Arknights.",
-      "isk": 161240901.18,
-      "url": "https://zkillboard.com/kill/140826801/"
+      "hm": "20:10",
+      "ship_type_id": 11198,
+      "ship": "Stiletto",
+      "system": "JEIV-E",
+      "victim": "Egor RUS",
+      "corp": "SpaceFire Holding",
+      "isk": 50563766.44,
+      "url": "https://zkillboard.com/kill/140830456/"
     },
     {
-      "hm": "16:07",
-      "ship_type_id": 33151,
-      "ship": "Brutix Navy Issue",
-      "system": "Barleguet",
-      "victim": "Eat Baobao",
-      "corp": "Arknights.",
-      "isk": 190180481.26,
-      "url": "https://zkillboard.com/kill/140826800/"
+      "hm": "20:09",
+      "ship_type_id": 626,
+      "ship": "Vexor",
+      "system": "JEIV-E",
+      "victim": "Sillanda Kachira",
+      "corp": "Caldari Independent Navy Reserve",
+      "isk": 29688277.88,
+      "url": "https://zkillboard.com/kill/140830446/"
     },
     {
-      "hm": "16:06",
-      "ship_type_id": 33153,
-      "ship": "Drake Navy Issue",
-      "system": "Barleguet",
-      "victim": "Tofu Hunter",
-      "corp": "Arknights.",
-      "isk": 165308740.55,
-      "url": "https://zkillboard.com/kill/140826793/"
+      "hm": "19:54",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Pynekastoh",
+      "victim": "TheDacafo",
+      "corp": "Cold Steel S.L.",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140830269/"
     },
     {
-      "hm": "16:06",
-      "ship_type_id": 29344,
-      "ship": "Exequror Navy Issue",
-      "system": "Barleguet",
-      "victim": "6a6yH",
-      "corp": "6u4BeHb",
-      "isk": 70951555.9,
-      "url": "https://zkillboard.com/kill/140826790/"
+      "hm": "19:53",
+      "ship_type_id": 17619,
+      "ship": "Caldari Navy Hookbill",
+      "system": "Pynekastoh",
+      "victim": "TheDacafo",
+      "corp": "Cold Steel S.L.",
+      "isk": 21032722.91,
+      "url": "https://zkillboard.com/kill/140830252/"
     },
     {
-      "hm": "15:53",
-      "ship_type_id": 17715,
-      "ship": "Gila",
-      "system": "VFK-IV",
-      "victim": "LaTu Zi",
-      "corp": "Knight of Zero Ultra",
-      "isk": 288097819.13,
-      "url": "https://zkillboard.com/kill/140826591/"
+      "hm": "19:50",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "JEIV-E",
+      "victim": "Telkar Mandor",
+      "corp": "Absolute Order XXXIV",
+      "isk": 890996.57,
+      "url": "https://zkillboard.com/kill/140830213/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16709,
-      "iskD": 10777598943907.0
+      "kills": 16713,
+      "iskD": 10779031490814.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40937,
-      "iskD": 4177710125890.0
+      "kills": 40939,
+      "iskD": 4177762890619.0
     }
   ],
   "corporations": [

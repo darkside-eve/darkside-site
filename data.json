@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-29T08:25:04Z",
+  "data_updated_at": "2026-12-29T16:45:29Z",
   "stats": {
-    "iskDestroyed": 91857505474002.0,
-    "shipsDestroyed": 361787,
+    "iskDestroyed": 91866644687818.0,
+    "shipsDestroyed": 361828,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "08:11",
-      "ship_type_id": 28665,
-      "ship": "Vargur",
-      "system": "Mod",
-      "victim": "Bloody Thought",
-      "corp": "Kiwis In Space",
-      "isk": 3539812785.92,
-      "url": "https://zkillboard.com/kill/140820845/"
+      "hm": "16:13",
+      "ship_type_id": 24690,
+      "ship": "Hyperion",
+      "system": "Barleguet",
+      "victim": "6a6yH",
+      "corp": "6u4BeHb",
+      "isk": 284951554.56,
+      "url": "https://zkillboard.com/kill/140826908/"
     },
     {
-      "hm": "01:30",
-      "ship_type_id": 12023,
-      "ship": "Deimos",
-      "system": "Hykanima",
-      "victim": "gary40",
-      "corp": "Descendants of Shen Nong",
-      "isk": 186196954.19,
-      "url": "https://zkillboard.com/kill/140816532/"
+      "hm": "16:13",
+      "ship_type_id": 28661,
+      "ship": "Kronos",
+      "system": "Barleguet",
+      "victim": "Arhont Sibirskii",
+      "corp": "Deadly Dozen Mans",
+      "isk": 1280105782.69,
+      "url": "https://zkillboard.com/kill/140826905/"
     },
     {
-      "hm": "21:26",
-      "ship_type_id": 33818,
-      "ship": "Orthrus",
-      "system": "Akora",
-      "victim": "UNGO Ukraine",
-      "corp": "Haidamaky",
-      "isk": 321363347.02,
-      "url": "https://zkillboard.com/kill/140813032/"
+      "hm": "16:13",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "Maila",
+      "victim": "lowsec control",
+      "corp": "Burn Production",
+      "isk": 4754748.33,
+      "url": "https://zkillboard.com/kill/140826901/"
     },
     {
-      "hm": "19:26",
-      "ship_type_id": 33328,
-      "ship": "Capsule - Genolution 'Auroral' 197-variant",
-      "system": "Oijanen",
-      "victim": "Drunken Angel",
-      "corp": "Lack Of A Better Name",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140810533/"
+      "hm": "16:10",
+      "ship_type_id": 605,
+      "ship": "Heron",
+      "system": "Barleguet",
+      "victim": "VoidSiren",
+      "corp": "XDevour the VoidX",
+      "isk": 6504398.27,
+      "url": "https://zkillboard.com/kill/140826858/"
     },
     {
-      "hm": "19:13",
-      "ship_type_id": 11192,
-      "ship": "Buzzard",
-      "system": "Schmaeel",
-      "victim": "Beyaz Sakal",
-      "corp": "HOT Freight",
-      "isk": 36465552.21,
-      "url": "https://zkillboard.com/kill/140810342/"
+      "hm": "16:10",
+      "ship_type_id": 597,
+      "ship": "Punisher",
+      "system": "Barleguet",
+      "victim": "Deda Gopnik",
+      "corp": "Really Power Blob.",
+      "isk": 6395608.93,
+      "url": "https://zkillboard.com/kill/140826853/"
     },
     {
-      "hm": "18:51",
-      "ship_type_id": 11985,
-      "ship": "Basilisk",
-      "system": "74-VZA",
-      "victim": "PAbOTHUK MOPrA",
-      "corp": "Imperial Ghosts",
-      "isk": 206403828.41,
-      "url": "https://zkillboard.com/kill/140810023/"
+      "hm": "16:09",
+      "ship_type_id": 11196,
+      "ship": "Claw",
+      "system": "Barleguet",
+      "victim": "dark load",
+      "corp": "sword of omega",
+      "isk": 22407731.36,
+      "url": "https://zkillboard.com/kill/140826830/"
     },
     {
-      "hm": "18:50",
-      "ship_type_id": 11971,
-      "ship": "Lachesis",
-      "system": "74-VZA",
-      "victim": "locster",
-      "corp": "Imperial Ghosts",
-      "isk": 303047864.35,
-      "url": "https://zkillboard.com/kill/140810007/"
+      "hm": "16:08",
+      "ship_type_id": 37455,
+      "ship": "Griffin Navy Issue",
+      "system": "Barleguet",
+      "victim": "Space Capitan",
+      "corp": "Scan Stakan",
+      "isk": 10070854.15,
+      "url": "https://zkillboard.com/kill/140826822/"
     },
     {
-      "hm": "18:46",
-      "ship_type_id": 11985,
-      "ship": "Basilisk",
-      "system": "74-VZA",
-      "victim": "Vileika",
-      "corp": "Imperial Ghosts",
-      "isk": 206662191.75,
-      "url": "https://zkillboard.com/kill/140809950/"
+      "hm": "16:07",
+      "ship_type_id": 33151,
+      "ship": "Brutix Navy Issue",
+      "system": "Barleguet",
+      "victim": "kisad",
+      "corp": "Arknights.",
+      "isk": 161240901.18,
+      "url": "https://zkillboard.com/kill/140826801/"
     },
     {
-      "hm": "18:45",
-      "ship_type_id": 17634,
-      "ship": "Caracal Navy Issue",
-      "system": "74-VZA",
-      "victim": "James Griver",
-      "corp": "Imperial Ghosts",
-      "isk": 63147918.35,
-      "url": "https://zkillboard.com/kill/140809928/"
+      "hm": "16:07",
+      "ship_type_id": 33151,
+      "ship": "Brutix Navy Issue",
+      "system": "Barleguet",
+      "victim": "Eat Baobao",
+      "corp": "Arknights.",
+      "isk": 190180481.26,
+      "url": "https://zkillboard.com/kill/140826800/"
     },
     {
-      "hm": "18:44",
-      "ship_type_id": 11993,
-      "ship": "Cerberus",
-      "system": "74-VZA",
-      "victim": "Aaron Smitt",
-      "corp": "Imperial Ghosts",
-      "isk": 189627063.56,
-      "url": "https://zkillboard.com/kill/140809917/"
+      "hm": "16:06",
+      "ship_type_id": 33153,
+      "ship": "Drake Navy Issue",
+      "system": "Barleguet",
+      "victim": "Tofu Hunter",
+      "corp": "Arknights.",
+      "isk": 165308740.55,
+      "url": "https://zkillboard.com/kill/140826793/"
     },
     {
-      "hm": "18:44",
-      "ship_type_id": 11961,
-      "ship": "Huginn",
-      "system": "74-VZA",
-      "victim": "GUSENICA IRA",
-      "corp": "Imperial Ghosts",
-      "isk": 247600155.76,
-      "url": "https://zkillboard.com/kill/140809912/"
+      "hm": "16:06",
+      "ship_type_id": 29344,
+      "ship": "Exequror Navy Issue",
+      "system": "Barleguet",
+      "victim": "6a6yH",
+      "corp": "6u4BeHb",
+      "isk": 70951555.9,
+      "url": "https://zkillboard.com/kill/140826790/"
     },
     {
-      "hm": "18:44",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "74-VZA",
-      "victim": "Vladislav Mernher",
-      "corp": "WE ARE ZERGS",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140809903/"
+      "hm": "15:53",
+      "ship_type_id": 17715,
+      "ship": "Gila",
+      "system": "VFK-IV",
+      "victim": "LaTu Zi",
+      "corp": "Knight of Zero Ultra",
+      "isk": 288097819.13,
+      "url": "https://zkillboard.com/kill/140826591/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16703,
-      "iskD": 10776174582094.0
+      "kills": 16709,
+      "iskD": 10777598943907.0
     },
     {
       "name": "Citadel",
@@ -193,8 +193,8 @@
     },
     {
       "name": "Marauder",
-      "kills": 2425,
-      "iskD": 5814659909642.0
+      "kills": 2427,
+      "iskD": 5819479828209.0
     },
     {
       "name": "Titan",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40929,
-      "iskD": 4177081272548.0
+      "kills": 40937,
+      "iskD": 4177710125890.0
     }
   ],
   "corporations": [

@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-30T17:59:15Z",
+  "data_updated_at": "2026-12-30T23:27:30Z",
   "stats": {
-    "iskDestroyed": 91884884235631.0,
-    "shipsDestroyed": 361918,
+    "iskDestroyed": 91885594240812.0,
+    "shipsDestroyed": 361929,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "17:53",
-      "ship_type_id": 33153,
-      "ship": "Drake Navy Issue",
-      "system": "Pout",
-      "victim": "Chester0512",
-      "corp": "Spectrum.",
-      "isk": 355641138.7,
-      "url": "https://zkillboard.com/kill/140846812/"
+      "hm": "22:00",
+      "ship_type_id": 11194,
+      "ship": "Kitsune",
+      "system": "J-CIJV",
+      "victim": "Ancient Wolf",
+      "corp": "Cranberrie knuckles",
+      "isk": 34207163.65,
+      "url": "https://zkillboard.com/kill/140850905/"
     },
     {
-      "hm": "17:52",
-      "ship_type_id": 29990,
-      "ship": "Loki",
+      "hm": "21:59",
+      "ship_type_id": 35683,
+      "ship": "Hecate",
+      "system": "J-CIJV",
+      "victim": "Kaiser Acosta",
+      "corp": "Cranberrie knuckles",
+      "isk": 89656355.14,
+      "url": "https://zkillboard.com/kill/140850890/"
+    },
+    {
+      "hm": "21:58",
+      "ship_type_id": 11387,
+      "ship": "Hyena",
+      "system": "J-CIJV",
+      "victim": "Kania",
+      "corp": "Lucky.Punch",
+      "isk": 28775043.19,
+      "url": "https://zkillboard.com/kill/140850884/"
+    },
+    {
+      "hm": "20:32",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Maila",
+      "victim": "FuuMa Monou",
+      "corp": "NO PANIC GROUP",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140849501/"
+    },
+    {
+      "hm": "20:31",
+      "ship_type_id": 33697,
+      "ship": "Prospect",
+      "system": "Maila",
+      "victim": "FuuMa Monou",
+      "corp": "NO PANIC GROUP",
+      "isk": 32995691.86,
+      "url": "https://zkillboard.com/kill/140849479/"
+    },
+    {
+      "hm": "20:09",
+      "ship_type_id": 17478,
+      "ship": "Retriever",
+      "system": "Akora",
+      "victim": "Ferdinand von Guderian",
+      "corp": "FORJA AUSTRAL INDUSTRIES",
+      "isk": 60906964.19,
+      "url": "https://zkillboard.com/kill/140849041/"
+    },
+    {
+      "hm": "19:59",
+      "ship_type_id": 22548,
+      "ship": "Mackinaw",
+      "system": "Akora",
+      "victim": "Kreep Ducere",
+      "corp": "the deep blue",
+      "isk": 222373505.87,
+      "url": "https://zkillboard.com/kill/140848818/"
+    },
+    {
+      "hm": "19:57",
+      "ship_type_id": 12005,
+      "ship": "Ishtar",
+      "system": "P7Z-R3",
+      "victim": "Don Carmello",
+      "corp": "Marauders Associated",
+      "isk": 158872676.76,
+      "url": "https://zkillboard.com/kill/140848780/"
+    },
+    {
+      "hm": "19:48",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Percetpivewolf",
+      "corp": "KarmaFleet",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140848598/"
+    },
+    {
+      "hm": "19:47",
+      "ship_type_id": 11129,
+      "ship": "Gallente Shuttle",
+      "system": "Oijanen",
+      "victim": "Percetpivewolf",
+      "corp": "KarmaFleet",
+      "isk": 14058.57,
+      "url": "https://zkillboard.com/kill/140848581/"
+    },
+    {
+      "hm": "18:02",
+      "ship_type_id": 29344,
+      "ship": "Exequror Navy Issue",
+      "system": "Anath",
+      "victim": "Apis Bio",
+      "corp": "Q-Zar",
+      "isk": 82183726.16,
+      "url": "https://zkillboard.com/kill/140846972/"
+    },
+    {
+      "hm": "17:54",
+      "ship_type_id": 670,
+      "ship": "Capsule",
       "system": "Pout",
       "victim": "GAR44",
       "corp": "Spectrum.",
-      "isk": 735385169.4,
-      "url": "https://zkillboard.com/kill/140846801/"
-    },
-    {
-      "hm": "16:45",
-      "ship_type_id": 638,
-      "ship": "Raven",
-      "system": "Rafeme",
-      "victim": "Thomas4 More",
-      "corp": "BLOBinA",
-      "isk": 273080381.99,
-      "url": "https://zkillboard.com/kill/140845802/"
-    },
-    {
-      "hm": "16:14",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Maila",
-      "victim": "Snastne Nahrnid 1",
-      "corp": "Chaos arbiter",
-      "isk": 514305567.38,
-      "url": "https://zkillboard.com/kill/140845268/"
-    },
-    {
-      "hm": "16:14",
-      "ship_type_id": 24483,
-      "ship": "Nidhoggur",
-      "system": "Maila",
-      "victim": "Snastne Nahrnid 1",
-      "corp": "Chaos arbiter",
-      "isk": 4877618057.26,
-      "url": "https://zkillboard.com/kill/140845266/"
-    },
-    {
-      "hm": "15:40",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Tabbetzur",
-      "victim": "VIKI KPblMCKAYA",
-      "corp": "Elku Palku",
-      "isk": 681268.65,
-      "url": "https://zkillboard.com/kill/140844744/"
-    },
-    {
-      "hm": "15:40",
-      "ship_type_id": 625,
-      "ship": "Augoror",
-      "system": "Tabbetzur",
-      "victim": "Rikitikipik",
-      "corp": "Elku Palku",
-      "isk": 94218826.14,
-      "url": "https://zkillboard.com/kill/140844741/"
-    },
-    {
-      "hm": "15:39",
-      "ship_type_id": 625,
-      "ship": "Augoror",
-      "system": "Tabbetzur",
-      "victim": "MASTERR CHIEF",
-      "corp": "Elku Palku",
-      "isk": 28563362.33,
-      "url": "https://zkillboard.com/kill/140844735/"
-    },
-    {
-      "hm": "15:39",
-      "ship_type_id": 625,
-      "ship": "Augoror",
-      "system": "Tabbetzur",
-      "victim": "SOFI KPblMCKAYA",
-      "corp": "Elku Palku",
-      "isk": 28537980.64,
-      "url": "https://zkillboard.com/kill/140844728/"
-    },
-    {
-      "hm": "15:39",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Tabbetzur",
-      "victim": "Lopatich S",
-      "corp": "Community of raiders",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140844727/"
-    },
-    {
-      "hm": "15:39",
-      "ship_type_id": 625,
-      "ship": "Augoror",
-      "system": "Tabbetzur",
-      "victim": "Lopatich R",
-      "corp": "Elku Palku",
-      "isk": 28560765.31,
-      "url": "https://zkillboard.com/kill/140844723/"
-    },
-    {
-      "hm": "15:39",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Tabbetzur",
-      "victim": "Lopatich F",
-      "corp": "Community of raiders",
-      "isk": 16839178.08,
-      "url": "https://zkillboard.com/kill/140844720/"
+      "url": "https://zkillboard.com/kill/140846831/"
     }
   ],
   "top_groups": [
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40950,
-      "iskD": 4178455322718.0
+      "kills": 40951,
+      "iskD": 4178537506444.0
     }
   ],
   "corporations": [

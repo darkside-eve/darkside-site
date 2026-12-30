@@ -45,15 +45,125 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-30T02:58:57Z",
+  "data_updated_at": "2026-12-30T10:29:41Z",
   "stats": {
-    "iskDestroyed": 91874180753088.0,
-    "shipsDestroyed": 361877,
+    "iskDestroyed": 91875580909156.0,
+    "shipsDestroyed": 361888,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "10:24",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Miistey",
+      "corp": "EVE University",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140841142/"
+    },
+    {
+      "hm": "10:23",
+      "ship_type_id": 605,
+      "ship": "Heron",
+      "system": "Oijanen",
+      "victim": "Miistey",
+      "corp": "EVE University",
+      "isk": 10626957.95,
+      "url": "https://zkillboard.com/kill/140841127/"
+    },
+    {
+      "hm": "09:43",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Galgame",
+      "corp": "Faceless.",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140840676/"
+    },
+    {
+      "hm": "09:41",
+      "ship_type_id": 11393,
+      "ship": "Retribution",
+      "system": "Oijanen",
+      "victim": "Galgame",
+      "corp": "Faceless.",
+      "isk": 121558556.74,
+      "url": "https://zkillboard.com/kill/140840668/"
+    },
+    {
+      "hm": "09:10",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Kaaasss",
+      "corp": "Salamandras Prime",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140840371/"
+    },
+    {
+      "hm": "09:09",
+      "ship_type_id": 72904,
+      "ship": "Heron Navy Issue",
+      "system": "Oijanen",
+      "victim": "Kaaasss",
+      "corp": "Salamandras Prime",
+      "isk": 9134786.84,
+      "url": "https://zkillboard.com/kill/140840362/"
+    },
+    {
+      "hm": "08:39",
+      "ship_type_id": 653,
+      "ship": "Wreathe",
+      "system": "Oijanen",
+      "victim": "Little Tok",
+      "corp": "Trash Panda Appreciation Society",
+      "isk": 15683213.56,
+      "url": "https://zkillboard.com/kill/140840076/"
+    },
+    {
+      "hm": "07:54",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "Danielxuxu",
+      "corp": "Faceless.",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140839596/"
+    },
+    {
+      "hm": "07:41",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Oijanen",
+      "victim": "NIR1",
+      "corp": "Sisters of EVE the fourth Corporation",
+      "isk": 92062053.62,
+      "url": "https://zkillboard.com/kill/140839466/"
+    },
+    {
+      "hm": "07:40",
+      "ship_type_id": 47466,
+      "ship": "Praxis",
+      "system": "Oijanen",
+      "victim": "NIR1",
+      "corp": "Sisters of EVE the fourth Corporation",
+      "isk": 1078849748.89,
+      "url": "https://zkillboard.com/kill/140839459/"
+    },
+    {
+      "hm": "07:24",
+      "ship_type_id": 77114,
+      "ship": "Metamorphosis",
+      "system": "Oijanen",
+      "victim": "shenzhichuanshuo",
+      "corp": "Extremely wealthy",
+      "isk": 72200754.99,
+      "url": "https://zkillboard.com/kill/140839335/"
+    },
     {
       "hm": "20:25",
       "ship_type_id": 648,
@@ -63,116 +173,6 @@
       "corp": "O u r o b o r o s E c h o",
       "isk": 1446741.49,
       "url": "https://zkillboard.com/kill/140830693/"
-    },
-    {
-      "hm": "20:21",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "JEIV-E",
-      "victim": "Zerg Xadi",
-      "corp": "SpaceFire Holding",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140830618/"
-    },
-    {
-      "hm": "20:20",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "JEIV-E",
-      "victim": "Tarantul Onzo",
-      "corp": "SpaceFire Holding",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140830602/"
-    },
-    {
-      "hm": "20:19",
-      "ship_type_id": 22456,
-      "ship": "Sabre",
-      "system": "JEIV-E",
-      "victim": "Zerg Xadi",
-      "corp": "SpaceFire Holding",
-      "isk": 77713615.53,
-      "url": "https://zkillboard.com/kill/140830594/"
-    },
-    {
-      "hm": "20:18",
-      "ship_type_id": 631,
-      "ship": "Scythe",
-      "system": "JEIV-E",
-      "victim": "Tarantul Onzo",
-      "corp": "SpaceFire Holding",
-      "isk": 23076452.53,
-      "url": "https://zkillboard.com/kill/140830584/"
-    },
-    {
-      "hm": "20:11",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "JEIV-E",
-      "victim": "Sillanda Kachira",
-      "corp": "Caldari Independent Navy Reserve",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140830475/"
-    },
-    {
-      "hm": "20:10",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "JEIV-E",
-      "victim": "Egor RUS",
-      "corp": "SpaceFire Holding",
-      "isk": 17099440.28,
-      "url": "https://zkillboard.com/kill/140830458/"
-    },
-    {
-      "hm": "20:10",
-      "ship_type_id": 11198,
-      "ship": "Stiletto",
-      "system": "JEIV-E",
-      "victim": "Egor RUS",
-      "corp": "SpaceFire Holding",
-      "isk": 50563766.44,
-      "url": "https://zkillboard.com/kill/140830456/"
-    },
-    {
-      "hm": "20:09",
-      "ship_type_id": 626,
-      "ship": "Vexor",
-      "system": "JEIV-E",
-      "victim": "Sillanda Kachira",
-      "corp": "Caldari Independent Navy Reserve",
-      "isk": 29688277.88,
-      "url": "https://zkillboard.com/kill/140830446/"
-    },
-    {
-      "hm": "19:54",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Pynekastoh",
-      "victim": "TheDacafo",
-      "corp": "Cold Steel S.L.",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140830269/"
-    },
-    {
-      "hm": "19:53",
-      "ship_type_id": 17619,
-      "ship": "Caldari Navy Hookbill",
-      "system": "Pynekastoh",
-      "victim": "TheDacafo",
-      "corp": "Cold Steel S.L.",
-      "isk": 21032722.91,
-      "url": "https://zkillboard.com/kill/140830252/"
-    },
-    {
-      "hm": "19:50",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "JEIV-E",
-      "victim": "Telkar Mandor",
-      "corp": "Absolute Order XXXIV",
-      "isk": 890996.57,
-      "url": "https://zkillboard.com/kill/140830213/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16713,
-      "iskD": 10779031490814.0
+      "kills": 16714,
+      "iskD": 10780110340562.0
     },
     {
       "name": "Citadel",

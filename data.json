@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-30T10:29:41Z",
+  "data_updated_at": "2026-12-30T17:59:15Z",
   "stats": {
-    "iskDestroyed": 91875580909156.0,
-    "shipsDestroyed": 361888,
+    "iskDestroyed": 91884884235631.0,
+    "shipsDestroyed": 361918,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "10:24",
+      "hm": "17:53",
+      "ship_type_id": 33153,
+      "ship": "Drake Navy Issue",
+      "system": "Pout",
+      "victim": "Chester0512",
+      "corp": "Spectrum.",
+      "isk": 355641138.7,
+      "url": "https://zkillboard.com/kill/140846812/"
+    },
+    {
+      "hm": "17:52",
+      "ship_type_id": 29990,
+      "ship": "Loki",
+      "system": "Pout",
+      "victim": "GAR44",
+      "corp": "Spectrum.",
+      "isk": 735385169.4,
+      "url": "https://zkillboard.com/kill/140846801/"
+    },
+    {
+      "hm": "16:45",
+      "ship_type_id": 638,
+      "ship": "Raven",
+      "system": "Rafeme",
+      "victim": "Thomas4 More",
+      "corp": "BLOBinA",
+      "isk": 273080381.99,
+      "url": "https://zkillboard.com/kill/140845802/"
+    },
+    {
+      "hm": "16:14",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Miistey",
-      "corp": "EVE University",
+      "system": "Maila",
+      "victim": "Snastne Nahrnid 1",
+      "corp": "Chaos arbiter",
+      "isk": 514305567.38,
+      "url": "https://zkillboard.com/kill/140845268/"
+    },
+    {
+      "hm": "16:14",
+      "ship_type_id": 24483,
+      "ship": "Nidhoggur",
+      "system": "Maila",
+      "victim": "Snastne Nahrnid 1",
+      "corp": "Chaos arbiter",
+      "isk": 4877618057.26,
+      "url": "https://zkillboard.com/kill/140845266/"
+    },
+    {
+      "hm": "15:40",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Tabbetzur",
+      "victim": "VIKI KPblMCKAYA",
+      "corp": "Elku Palku",
+      "isk": 681268.65,
+      "url": "https://zkillboard.com/kill/140844744/"
+    },
+    {
+      "hm": "15:40",
+      "ship_type_id": 625,
+      "ship": "Augoror",
+      "system": "Tabbetzur",
+      "victim": "Rikitikipik",
+      "corp": "Elku Palku",
+      "isk": 94218826.14,
+      "url": "https://zkillboard.com/kill/140844741/"
+    },
+    {
+      "hm": "15:39",
+      "ship_type_id": 625,
+      "ship": "Augoror",
+      "system": "Tabbetzur",
+      "victim": "MASTERR CHIEF",
+      "corp": "Elku Palku",
+      "isk": 28563362.33,
+      "url": "https://zkillboard.com/kill/140844735/"
+    },
+    {
+      "hm": "15:39",
+      "ship_type_id": 625,
+      "ship": "Augoror",
+      "system": "Tabbetzur",
+      "victim": "SOFI KPblMCKAYA",
+      "corp": "Elku Palku",
+      "isk": 28537980.64,
+      "url": "https://zkillboard.com/kill/140844728/"
+    },
+    {
+      "hm": "15:39",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Tabbetzur",
+      "victim": "Lopatich S",
+      "corp": "Community of raiders",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140841142/"
+      "url": "https://zkillboard.com/kill/140844727/"
     },
     {
-      "hm": "10:23",
-      "ship_type_id": 605,
-      "ship": "Heron",
-      "system": "Oijanen",
-      "victim": "Miistey",
-      "corp": "EVE University",
-      "isk": 10626957.95,
-      "url": "https://zkillboard.com/kill/140841127/"
+      "hm": "15:39",
+      "ship_type_id": 625,
+      "ship": "Augoror",
+      "system": "Tabbetzur",
+      "victim": "Lopatich R",
+      "corp": "Elku Palku",
+      "isk": 28560765.31,
+      "url": "https://zkillboard.com/kill/140844723/"
     },
     {
-      "hm": "09:43",
+      "hm": "15:39",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Galgame",
-      "corp": "Faceless.",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140840676/"
-    },
-    {
-      "hm": "09:41",
-      "ship_type_id": 11393,
-      "ship": "Retribution",
-      "system": "Oijanen",
-      "victim": "Galgame",
-      "corp": "Faceless.",
-      "isk": 121558556.74,
-      "url": "https://zkillboard.com/kill/140840668/"
-    },
-    {
-      "hm": "09:10",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Kaaasss",
-      "corp": "Salamandras Prime",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140840371/"
-    },
-    {
-      "hm": "09:09",
-      "ship_type_id": 72904,
-      "ship": "Heron Navy Issue",
-      "system": "Oijanen",
-      "victim": "Kaaasss",
-      "corp": "Salamandras Prime",
-      "isk": 9134786.84,
-      "url": "https://zkillboard.com/kill/140840362/"
-    },
-    {
-      "hm": "08:39",
-      "ship_type_id": 653,
-      "ship": "Wreathe",
-      "system": "Oijanen",
-      "victim": "Little Tok",
-      "corp": "Trash Panda Appreciation Society",
-      "isk": 15683213.56,
-      "url": "https://zkillboard.com/kill/140840076/"
-    },
-    {
-      "hm": "07:54",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Danielxuxu",
-      "corp": "Faceless.",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140839596/"
-    },
-    {
-      "hm": "07:41",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "NIR1",
-      "corp": "Sisters of EVE the fourth Corporation",
-      "isk": 92062053.62,
-      "url": "https://zkillboard.com/kill/140839466/"
-    },
-    {
-      "hm": "07:40",
-      "ship_type_id": 47466,
-      "ship": "Praxis",
-      "system": "Oijanen",
-      "victim": "NIR1",
-      "corp": "Sisters of EVE the fourth Corporation",
-      "isk": 1078849748.89,
-      "url": "https://zkillboard.com/kill/140839459/"
-    },
-    {
-      "hm": "07:24",
-      "ship_type_id": 77114,
-      "ship": "Metamorphosis",
-      "system": "Oijanen",
-      "victim": "shenzhichuanshuo",
-      "corp": "Extremely wealthy",
-      "isk": 72200754.99,
-      "url": "https://zkillboard.com/kill/140839335/"
-    },
-    {
-      "hm": "20:25",
-      "ship_type_id": 648,
-      "ship": "Badger",
-      "system": "Akora",
-      "victim": "Liv Kro",
-      "corp": "O u r o b o r o s E c h o",
-      "isk": 1446741.49,
-      "url": "https://zkillboard.com/kill/140830693/"
+      "system": "Tabbetzur",
+      "victim": "Lopatich F",
+      "corp": "Community of raiders",
+      "isk": 16839178.08,
+      "url": "https://zkillboard.com/kill/140844720/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16714,
-      "iskD": 10780110340562.0
+      "kills": 16715,
+      "iskD": 10780383420943.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40939,
-      "iskD": 4177762890619.0
+      "kills": 40950,
+      "iskD": 4178455322718.0
     }
   ],
   "corporations": [

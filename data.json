@@ -45,15 +45,45 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-30T23:27:30Z",
+  "data_updated_at": "2026-12-31T03:52:21Z",
   "stats": {
-    "iskDestroyed": 91885594240812.0,
-    "shipsDestroyed": 361929,
+    "iskDestroyed": 91886879366377.0,
+    "shipsDestroyed": 361932,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "01:02",
+      "ship_type_id": 77114,
+      "ship": "Metamorphosis",
+      "system": "Maila",
+      "victim": "DeathlessNo0b",
+      "corp": "Alliance Of Defence",
+      "isk": 110290628.16,
+      "url": "https://zkillboard.com/kill/140853197/"
+    },
+    {
+      "hm": "01:01",
+      "ship_type_id": 33475,
+      "ship": "Mobile Tractor Unit",
+      "system": "Maila",
+      "victim": "DeathlessNo0b",
+      "corp": "Alliance Of Defence",
+      "isk": 142875993.07,
+      "url": "https://zkillboard.com/kill/140853176/"
+    },
+    {
+      "hm": "00:50",
+      "ship_type_id": 17918,
+      "ship": "Rattlesnake",
+      "system": "Maila",
+      "victim": "DeathlessNo0b",
+      "corp": "Alliance Of Defence",
+      "isk": 1031958944.09,
+      "url": "https://zkillboard.com/kill/140853080/"
+    },
     {
       "hm": "22:00",
       "ship_type_id": 11194,
@@ -143,36 +173,6 @@
       "corp": "KarmaFleet",
       "isk": 10000.0,
       "url": "https://zkillboard.com/kill/140848598/"
-    },
-    {
-      "hm": "19:47",
-      "ship_type_id": 11129,
-      "ship": "Gallente Shuttle",
-      "system": "Oijanen",
-      "victim": "Percetpivewolf",
-      "corp": "KarmaFleet",
-      "isk": 14058.57,
-      "url": "https://zkillboard.com/kill/140848581/"
-    },
-    {
-      "hm": "18:02",
-      "ship_type_id": 29344,
-      "ship": "Exequror Navy Issue",
-      "system": "Anath",
-      "victim": "Apis Bio",
-      "corp": "Q-Zar",
-      "isk": 82183726.16,
-      "url": "https://zkillboard.com/kill/140846972/"
-    },
-    {
-      "hm": "17:54",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Pout",
-      "victim": "GAR44",
-      "corp": "Spectrum.",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140846831/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16715,
-      "iskD": 10780383420943.0
+      "kills": 16716,
+      "iskD": 10781415379887.0
     },
     {
       "name": "Citadel",

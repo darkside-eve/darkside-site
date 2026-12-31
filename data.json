@@ -45,15 +45,115 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-31T03:52:21Z",
+  "data_updated_at": "2026-12-31T11:54:03Z",
   "stats": {
-    "iskDestroyed": 91886879366377.0,
-    "shipsDestroyed": 361932,
+    "iskDestroyed": 91887698508850.0,
+    "shipsDestroyed": 361941,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "11:36",
+      "ship_type_id": 12005,
+      "ship": "Ishtar",
+      "system": "O-MCZR",
+      "victim": "may30",
+      "corp": "Dusk dreadnought.",
+      "isk": 183428992.2,
+      "url": "https://zkillboard.com/kill/140858846/"
+    },
+    {
+      "hm": "09:49",
+      "ship_type_id": 33475,
+      "ship": "Mobile Tractor Unit",
+      "system": "KZFV-4",
+      "victim": "Bournera",
+      "corp": "Ascendance",
+      "isk": 31349221.1,
+      "url": "https://zkillboard.com/kill/140858144/"
+    },
+    {
+      "hm": "09:47",
+      "ship_type_id": 12005,
+      "ship": "Ishtar",
+      "system": "KZFV-4",
+      "victim": "Bournera",
+      "corp": "Ascendance",
+      "isk": 187259818.49,
+      "url": "https://zkillboard.com/kill/140858124/"
+    },
+    {
+      "hm": "09:38",
+      "ship_type_id": 24694,
+      "ship": "Maelstrom",
+      "system": "Tabbetzur",
+      "victim": "Dema1",
+      "corp": "HongLou",
+      "isk": 217527920.01,
+      "url": "https://zkillboard.com/kill/140858062/"
+    },
+    {
+      "hm": "07:38",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "Maila",
+      "victim": "Anjelica Lee",
+      "corp": "Peoples Liberation Army",
+      "isk": 4771877.85,
+      "url": "https://zkillboard.com/kill/140856996/"
+    },
+    {
+      "hm": "07:36",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "Maila",
+      "victim": "Anjelica Lee",
+      "corp": "Peoples Liberation Army",
+      "isk": 4771877.85,
+      "url": "https://zkillboard.com/kill/140856971/"
+    },
+    {
+      "hm": "07:33",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "Maila",
+      "victim": "Anjelica Lee",
+      "corp": "Peoples Liberation Army",
+      "isk": 4771877.85,
+      "url": "https://zkillboard.com/kill/140856934/"
+    },
+    {
+      "hm": "04:46",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Nakis",
+      "victim": "Badundun1145141919810",
+      "corp": "Chuangshi College",
+      "isk": 72931333.34,
+      "url": "https://zkillboard.com/kill/140855452/"
+    },
+    {
+      "hm": "04:46",
+      "ship_type_id": 24696,
+      "ship": "Harbinger",
+      "system": "Nakis",
+      "victim": "Badundun1155141919810",
+      "corp": "Chuangshi College",
+      "isk": 85280720.04,
+      "url": "https://zkillboard.com/kill/140855449/"
+    },
+    {
+      "hm": "04:45",
+      "ship_type_id": 625,
+      "ship": "Augoror",
+      "system": "Nakis",
+      "victim": "Badundun1145141919810",
+      "corp": "Chuangshi College",
+      "isk": 31820714.85,
+      "url": "https://zkillboard.com/kill/140855445/"
+    },
     {
       "hm": "01:02",
       "ship_type_id": 77114,
@@ -73,106 +173,6 @@
       "corp": "Alliance Of Defence",
       "isk": 142875993.07,
       "url": "https://zkillboard.com/kill/140853176/"
-    },
-    {
-      "hm": "00:50",
-      "ship_type_id": 17918,
-      "ship": "Rattlesnake",
-      "system": "Maila",
-      "victim": "DeathlessNo0b",
-      "corp": "Alliance Of Defence",
-      "isk": 1031958944.09,
-      "url": "https://zkillboard.com/kill/140853080/"
-    },
-    {
-      "hm": "22:00",
-      "ship_type_id": 11194,
-      "ship": "Kitsune",
-      "system": "J-CIJV",
-      "victim": "Ancient Wolf",
-      "corp": "Cranberrie knuckles",
-      "isk": 34207163.65,
-      "url": "https://zkillboard.com/kill/140850905/"
-    },
-    {
-      "hm": "21:59",
-      "ship_type_id": 35683,
-      "ship": "Hecate",
-      "system": "J-CIJV",
-      "victim": "Kaiser Acosta",
-      "corp": "Cranberrie knuckles",
-      "isk": 89656355.14,
-      "url": "https://zkillboard.com/kill/140850890/"
-    },
-    {
-      "hm": "21:58",
-      "ship_type_id": 11387,
-      "ship": "Hyena",
-      "system": "J-CIJV",
-      "victim": "Kania",
-      "corp": "Lucky.Punch",
-      "isk": 28775043.19,
-      "url": "https://zkillboard.com/kill/140850884/"
-    },
-    {
-      "hm": "20:32",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Maila",
-      "victim": "FuuMa Monou",
-      "corp": "NO PANIC GROUP",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140849501/"
-    },
-    {
-      "hm": "20:31",
-      "ship_type_id": 33697,
-      "ship": "Prospect",
-      "system": "Maila",
-      "victim": "FuuMa Monou",
-      "corp": "NO PANIC GROUP",
-      "isk": 32995691.86,
-      "url": "https://zkillboard.com/kill/140849479/"
-    },
-    {
-      "hm": "20:09",
-      "ship_type_id": 17478,
-      "ship": "Retriever",
-      "system": "Akora",
-      "victim": "Ferdinand von Guderian",
-      "corp": "FORJA AUSTRAL INDUSTRIES",
-      "isk": 60906964.19,
-      "url": "https://zkillboard.com/kill/140849041/"
-    },
-    {
-      "hm": "19:59",
-      "ship_type_id": 22548,
-      "ship": "Mackinaw",
-      "system": "Akora",
-      "victim": "Kreep Ducere",
-      "corp": "the deep blue",
-      "isk": 222373505.87,
-      "url": "https://zkillboard.com/kill/140848818/"
-    },
-    {
-      "hm": "19:57",
-      "ship_type_id": 12005,
-      "ship": "Ishtar",
-      "system": "P7Z-R3",
-      "victim": "Don Carmello",
-      "corp": "Marauders Associated",
-      "isk": 158872676.76,
-      "url": "https://zkillboard.com/kill/140848780/"
-    },
-    {
-      "hm": "19:48",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Oijanen",
-      "victim": "Percetpivewolf",
-      "corp": "KarmaFleet",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140848598/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16716,
-      "iskD": 10781415379887.0
+      "kills": 16717,
+      "iskD": 10781632907807.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40951,
-      "iskD": 4178537506444.0
+      "kills": 40952,
+      "iskD": 4178569327158.0
     }
   ],
   "corporations": [

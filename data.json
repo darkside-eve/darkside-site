@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-31T11:54:03Z",
+  "data_updated_at": "2026-12-31T19:28:01Z",
   "stats": {
-    "iskDestroyed": 91887698508850.0,
-    "shipsDestroyed": 361941,
+    "iskDestroyed": 91895162318916.0,
+    "shipsDestroyed": 361965,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "11:36",
-      "ship_type_id": 12005,
-      "ship": "Ishtar",
-      "system": "O-MCZR",
-      "victim": "may30",
-      "corp": "Dusk dreadnought.",
-      "isk": 183428992.2,
-      "url": "https://zkillboard.com/kill/140858846/"
-    },
-    {
-      "hm": "09:49",
-      "ship_type_id": 33475,
-      "ship": "Mobile Tractor Unit",
-      "system": "KZFV-4",
-      "victim": "Bournera",
-      "corp": "Ascendance",
-      "isk": 31349221.1,
-      "url": "https://zkillboard.com/kill/140858144/"
-    },
-    {
-      "hm": "09:47",
-      "ship_type_id": 12005,
-      "ship": "Ishtar",
-      "system": "KZFV-4",
-      "victim": "Bournera",
-      "corp": "Ascendance",
-      "isk": 187259818.49,
-      "url": "https://zkillboard.com/kill/140858124/"
-    },
-    {
-      "hm": "09:38",
-      "ship_type_id": 24694,
-      "ship": "Maelstrom",
-      "system": "Tabbetzur",
-      "victim": "Dema1",
-      "corp": "HongLou",
-      "isk": 217527920.01,
-      "url": "https://zkillboard.com/kill/140858062/"
-    },
-    {
-      "hm": "07:38",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "Maila",
-      "victim": "Anjelica Lee",
-      "corp": "Peoples Liberation Army",
-      "isk": 4771877.85,
-      "url": "https://zkillboard.com/kill/140856996/"
-    },
-    {
-      "hm": "07:36",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "Maila",
-      "victim": "Anjelica Lee",
-      "corp": "Peoples Liberation Army",
-      "isk": 4771877.85,
-      "url": "https://zkillboard.com/kill/140856971/"
-    },
-    {
-      "hm": "07:33",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "Maila",
-      "victim": "Anjelica Lee",
-      "corp": "Peoples Liberation Army",
-      "isk": 4771877.85,
-      "url": "https://zkillboard.com/kill/140856934/"
-    },
-    {
-      "hm": "04:46",
+      "hm": "19:05",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "Nakis",
-      "victim": "Badundun1145141919810",
-      "corp": "Chuangshi College",
-      "isk": 72931333.34,
-      "url": "https://zkillboard.com/kill/140855452/"
+      "system": "Heydieles",
+      "victim": "Nazakgul Riraille",
+      "corp": "World Havoc Operations",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140865236/"
     },
     {
-      "hm": "04:46",
-      "ship_type_id": 24696,
-      "ship": "Harbinger",
+      "hm": "19:04",
+      "ship_type_id": 37453,
+      "ship": "Crucifier Navy Issue",
+      "system": "Heydieles",
+      "victim": "Ashnaggar Valar",
+      "corp": "World Havoc Operations",
+      "isk": 30326402.34,
+      "url": "https://zkillboard.com/kill/140865229/"
+    },
+    {
+      "hm": "19:03",
+      "ship_type_id": 17841,
+      "ship": "Federation Navy Comet",
+      "system": "Heydieles",
+      "victim": "Nazakgul Riraille",
+      "corp": "World Havoc Operations",
+      "isk": 51046981.33,
+      "url": "https://zkillboard.com/kill/140865220/"
+    },
+    {
+      "hm": "18:54",
+      "ship_type_id": 11194,
+      "ship": "Kitsune",
+      "system": "Anath",
+      "victim": "Mr Browny",
+      "corp": "State War Academy",
+      "isk": 44509552.75,
+      "url": "https://zkillboard.com/kill/140865105/"
+    },
+    {
+      "hm": "18:51",
+      "ship_type_id": 29344,
+      "ship": "Exequror Navy Issue",
+      "system": "Anath",
+      "victim": "AYP",
+      "corp": "Formica Corp.",
+      "isk": 63567520.84,
+      "url": "https://zkillboard.com/kill/140865057/"
+    },
+    {
+      "hm": "18:31",
+      "ship_type_id": 33155,
+      "ship": "Harbinger Navy Issue",
       "system": "Nakis",
       "victim": "Badundun1155141919810",
       "corp": "Chuangshi College",
-      "isk": 85280720.04,
-      "url": "https://zkillboard.com/kill/140855449/"
+      "isk": 266178577.0,
+      "url": "https://zkillboard.com/kill/140864722/"
     },
     {
-      "hm": "04:45",
+      "hm": "18:31",
+      "ship_type_id": 625,
+      "ship": "Augoror",
+      "system": "Nakis",
+      "victim": "Badundundun114514",
+      "corp": "Chuangshi College",
+      "isk": 30670743.82,
+      "url": "https://zkillboard.com/kill/140864721/"
+    },
+    {
+      "hm": "18:31",
       "ship_type_id": 625,
       "ship": "Augoror",
       "system": "Nakis",
       "victim": "Badundun1145141919810",
       "corp": "Chuangshi College",
-      "isk": 31820714.85,
-      "url": "https://zkillboard.com/kill/140855445/"
+      "isk": 30707877.75,
+      "url": "https://zkillboard.com/kill/140864715/"
     },
     {
-      "hm": "01:02",
-      "ship_type_id": 77114,
-      "ship": "Metamorphosis",
-      "system": "Maila",
-      "victim": "DeathlessNo0b",
-      "corp": "Alliance Of Defence",
-      "isk": 110290628.16,
-      "url": "https://zkillboard.com/kill/140853197/"
+      "hm": "15:19",
+      "ship_type_id": 32872,
+      "ship": "Algos",
+      "system": "Pynekastoh",
+      "victim": "Peladi Sharp",
+      "corp": "Dark Wormhole Industry",
+      "isk": 10736267.45,
+      "url": "https://zkillboard.com/kill/140861927/"
     },
     {
-      "hm": "01:01",
-      "ship_type_id": 33475,
-      "ship": "Mobile Tractor Unit",
-      "system": "Maila",
-      "victim": "DeathlessNo0b",
-      "corp": "Alliance Of Defence",
-      "isk": 142875993.07,
-      "url": "https://zkillboard.com/kill/140853176/"
+      "hm": "14:35",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Tama",
+      "victim": "slayerknightza",
+      "corp": "Diplomatic. Immunity.",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140861275/"
+    },
+    {
+      "hm": "14:34",
+      "ship_type_id": 593,
+      "ship": "Tristan",
+      "system": "Tama",
+      "victim": "slayerknightza",
+      "corp": "Diplomatic. Immunity.",
+      "isk": 12948581.62,
+      "url": "https://zkillboard.com/kill/140861263/"
+    },
+    {
+      "hm": "14:21",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Hasmijaala",
+      "victim": "technoTOT",
+      "corp": "ASNOW-LITNIGHT",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140861073/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16717,
-      "iskD": 10781632907807.0
+      "kills": 16718,
+      "iskD": 10781965530390.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40952,
-      "iskD": 4178569327158.0
+      "kills": 40956,
+      "iskD": 4178706840437.0
     }
   ],
   "corporations": [

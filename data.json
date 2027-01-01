@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2027-01-01T16:19:38Z",
+  "data_updated_at": "2027-01-01T22:21:22Z",
   "stats": {
-    "iskDestroyed": 91903157581410.0,
-    "shipsDestroyed": 362004,
+    "iskDestroyed": 91910528778923.0,
+    "shipsDestroyed": 362028,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "16:11",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "LJ-TZW",
-      "victim": "Leorm",
-      "corp": "Siromanci",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140880093/"
+      "hm": "21:20",
+      "ship_type_id": 649,
+      "ship": "Tayra",
+      "system": "Maila",
+      "victim": "Kaoin",
+      "corp": "Caldari Provisions",
+      "isk": 6772158.57,
+      "url": "https://zkillboard.com/kill/140886789/"
     },
     {
-      "hm": "16:10",
-      "ship_type_id": 22456,
-      "ship": "Sabre",
-      "system": "LJ-TZW",
-      "victim": "Leorm",
-      "corp": "Siromanci",
-      "isk": 109940619.61,
-      "url": "https://zkillboard.com/kill/140880069/"
+      "hm": "21:13",
+      "ship_type_id": 11999,
+      "ship": "Vagabond",
+      "system": "Martoh",
+      "victim": "OneCode",
+      "corp": "Raven Guard XIXth Legion",
+      "isk": 363723461.42,
+      "url": "https://zkillboard.com/kill/140886550/"
     },
     {
-      "hm": "15:48",
-      "ship_type_id": 17726,
-      "ship": "Apocalypse Navy Issue",
-      "system": "X1-IZ0",
-      "victim": "Siua",
-      "corp": "Mine 'N' Refine",
-      "isk": 568246399.28,
-      "url": "https://zkillboard.com/kill/140879706/"
+      "hm": "21:12",
+      "ship_type_id": 607,
+      "ship": "Imicus",
+      "system": "Maila",
+      "victim": "Zaro2008",
+      "corp": "Center for Advanced Studies",
+      "isk": 1252360.55,
+      "url": "https://zkillboard.com/kill/140886481/"
     },
     {
-      "hm": "15:47",
-      "ship_type_id": 17726,
-      "ship": "Apocalypse Navy Issue",
-      "system": "X1-IZ0",
-      "victim": "Lia Ambraelle",
-      "corp": "Mine 'N' Refine",
-      "isk": 588485648.86,
-      "url": "https://zkillboard.com/kill/140879691/"
+      "hm": "20:10",
+      "ship_type_id": 12753,
+      "ship": "Impel",
+      "system": "Maila",
+      "victim": "Verity Dawn",
+      "corp": "Haven 9 Industrial Corporation",
+      "isk": 160392296.69,
+      "url": "https://zkillboard.com/kill/140884589/"
     },
     {
-      "hm": "15:45",
-      "ship_type_id": 17726,
-      "ship": "Apocalypse Navy Issue",
-      "system": "X1-IZ0",
-      "victim": "Siue",
-      "corp": "Mine 'N' Refine",
-      "isk": 783252296.88,
-      "url": "https://zkillboard.com/kill/140879650/"
+      "hm": "19:15",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "Rafeme",
+      "victim": "Ivan YuIia01",
+      "corp": "Black.King.Bar",
+      "isk": 230935249.57,
+      "url": "https://zkillboard.com/kill/140883548/"
     },
     {
-      "hm": "15:43",
-      "ship_type_id": 47271,
-      "ship": "Leshak",
-      "system": "X1-IZ0",
-      "victim": "Ilta Endashi",
-      "corp": "Mine 'N' Refine",
-      "isk": 494373288.99,
-      "url": "https://zkillboard.com/kill/140879616/"
+      "hm": "19:15",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "Rafeme",
+      "victim": "Ivanov Rei",
+      "corp": "Black.King.Bar",
+      "isk": 232682424.79,
+      "url": "https://zkillboard.com/kill/140883547/"
     },
     {
-      "hm": "15:35",
+      "hm": "19:14",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "Rafeme",
+      "victim": "Ivanov miaomiao",
+      "corp": "Black.King.Bar",
+      "isk": 234501548.61,
+      "url": "https://zkillboard.com/kill/140883529/"
+    },
+    {
+      "hm": "19:14",
+      "ship_type_id": 11987,
+      "ship": "Guardian",
+      "system": "Rafeme",
+      "victim": "Ivan YuIia11",
+      "corp": "Black.King.Bar",
+      "isk": 233566634.7,
+      "url": "https://zkillboard.com/kill/140883520/"
+    },
+    {
+      "hm": "19:13",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "Rafeme",
+      "victim": "fenshou CA",
+      "corp": "ChuangShi",
+      "isk": 226588191.34,
+      "url": "https://zkillboard.com/kill/140883496/"
+    },
+    {
+      "hm": "19:12",
       "ship_type_id": 29990,
       "ship": "Loki",
-      "system": "VK6-EZ",
-      "victim": "Lirich",
-      "corp": "TIePerPeB",
-      "isk": 507501033.8,
-      "url": "https://zkillboard.com/kill/140879462/"
+      "system": "Rafeme",
+      "victim": "Ivanov Yulia",
+      "corp": "Black.King.Bar",
+      "isk": 622694958.7,
+      "url": "https://zkillboard.com/kill/140883488/"
     },
     {
-      "hm": "14:53",
-      "ship_type_id": 33155,
-      "ship": "Harbinger Navy Issue",
-      "system": "Isbrabata",
-      "victim": "Xiao Jia Zi",
-      "corp": "Chaos arbiter",
-      "isk": 215639684.98,
-      "url": "https://zkillboard.com/kill/140878795/"
+      "hm": "19:12",
+      "ship_type_id": 644,
+      "ship": "Typhoon",
+      "system": "Rafeme",
+      "victim": "Xie-Ling",
+      "corp": "ChuangShi",
+      "isk": 234043122.54,
+      "url": "https://zkillboard.com/kill/140883481/"
     },
     {
-      "hm": "14:52",
-      "ship_type_id": 33155,
-      "ship": "Harbinger Navy Issue",
-      "system": "Isbrabata",
-      "victim": "CHchild",
-      "corp": "Chaos arbiter",
-      "isk": 206464798.53,
-      "url": "https://zkillboard.com/kill/140878790/"
-    },
-    {
-      "hm": "14:48",
-      "ship_type_id": 72872,
-      "ship": "Prophecy Navy Issue",
-      "system": "Isbrabata",
-      "victim": "Tench TTTSAI",
-      "corp": "Chaos arbiter",
-      "isk": 192832042.24,
-      "url": "https://zkillboard.com/kill/140878727/"
-    },
-    {
-      "hm": "14:48",
-      "ship_type_id": 32305,
-      "ship": "Armageddon Navy Issue",
-      "system": "Isbrabata",
-      "victim": "Misguider Black",
-      "corp": "Chaos arbiter",
-      "isk": 556414552.39,
-      "url": "https://zkillboard.com/kill/140878715/"
-    },
-    {
-      "hm": "14:48",
-      "ship_type_id": 33151,
-      "ship": "Brutix Navy Issue",
-      "system": "Isbrabata",
-      "victim": "Misguider zheng",
-      "corp": "Chaos arbiter",
-      "isk": 161460195.66,
-      "url": "https://zkillboard.com/kill/140878709/"
+      "hm": "19:08",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Anath",
+      "victim": "Vadag Kor",
+      "corp": "Q-Zar",
+      "isk": 1202124378.77,
+      "url": "https://zkillboard.com/kill/140883428/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16730,
-      "iskD": 10787109826234.0
+      "kills": 16741,
+      "iskD": 10789592153606.0
     },
     {
       "name": "Citadel",

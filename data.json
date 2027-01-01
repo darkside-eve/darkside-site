@@ -45,134 +45,134 @@
       ]
     }
   },
-  "data_updated_at": "2027-01-01T07:52:09Z",
+  "data_updated_at": "2027-01-01T16:19:38Z",
   "stats": {
-    "iskDestroyed": 91895376723967.0,
-    "shipsDestroyed": 361969,
+    "iskDestroyed": 91903157581410.0,
+    "shipsDestroyed": 362004,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
     {
-      "hm": "23:50",
-      "ship_type_id": 605,
-      "ship": "Heron",
-      "system": "Akora",
-      "victim": "Soudanie Warin Nardieu",
-      "corp": "Gold Eagle Corporation",
-      "isk": 4808544.78,
-      "url": "https://zkillboard.com/kill/140869121/"
-    },
-    {
-      "hm": "22:14",
-      "ship_type_id": 655,
-      "ship": "Epithal",
-      "system": "Akora",
-      "victim": "Ari Andum",
-      "corp": "Wayward Monk LLC",
-      "isk": 6479422.81,
-      "url": "https://zkillboard.com/kill/140867961/"
-    },
-    {
-      "hm": "20:06",
-      "ship_type_id": 649,
-      "ship": "Tayra",
-      "system": "Akora",
-      "victim": "Rorick Siclen",
-      "corp": "State Protectorate",
-      "isk": 2763378.16,
-      "url": "https://zkillboard.com/kill/140866091/"
-    },
-    {
-      "hm": "19:05",
+      "hm": "16:11",
       "ship_type_id": 670,
       "ship": "Capsule",
-      "system": "Heydieles",
-      "victim": "Nazakgul Riraille",
-      "corp": "World Havoc Operations",
+      "system": "LJ-TZW",
+      "victim": "Leorm",
+      "corp": "Siromanci",
       "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140865236/"
+      "url": "https://zkillboard.com/kill/140880093/"
     },
     {
-      "hm": "19:04",
-      "ship_type_id": 37453,
-      "ship": "Crucifier Navy Issue",
-      "system": "Heydieles",
-      "victim": "Ashnaggar Valar",
-      "corp": "World Havoc Operations",
-      "isk": 30326402.34,
-      "url": "https://zkillboard.com/kill/140865229/"
+      "hm": "16:10",
+      "ship_type_id": 22456,
+      "ship": "Sabre",
+      "system": "LJ-TZW",
+      "victim": "Leorm",
+      "corp": "Siromanci",
+      "isk": 109940619.61,
+      "url": "https://zkillboard.com/kill/140880069/"
     },
     {
-      "hm": "19:03",
-      "ship_type_id": 17841,
-      "ship": "Federation Navy Comet",
-      "system": "Heydieles",
-      "victim": "Nazakgul Riraille",
-      "corp": "World Havoc Operations",
-      "isk": 51046981.33,
-      "url": "https://zkillboard.com/kill/140865220/"
+      "hm": "15:48",
+      "ship_type_id": 17726,
+      "ship": "Apocalypse Navy Issue",
+      "system": "X1-IZ0",
+      "victim": "Siua",
+      "corp": "Mine 'N' Refine",
+      "isk": 568246399.28,
+      "url": "https://zkillboard.com/kill/140879706/"
     },
     {
-      "hm": "18:54",
-      "ship_type_id": 11194,
-      "ship": "Kitsune",
-      "system": "Anath",
-      "victim": "Mr Browny",
-      "corp": "State War Academy",
-      "isk": 44509552.75,
-      "url": "https://zkillboard.com/kill/140865105/"
+      "hm": "15:47",
+      "ship_type_id": 17726,
+      "ship": "Apocalypse Navy Issue",
+      "system": "X1-IZ0",
+      "victim": "Lia Ambraelle",
+      "corp": "Mine 'N' Refine",
+      "isk": 588485648.86,
+      "url": "https://zkillboard.com/kill/140879691/"
     },
     {
-      "hm": "18:51",
-      "ship_type_id": 29344,
-      "ship": "Exequror Navy Issue",
-      "system": "Anath",
-      "victim": "AYP",
-      "corp": "Formica Corp.",
-      "isk": 63567520.84,
-      "url": "https://zkillboard.com/kill/140865057/"
+      "hm": "15:45",
+      "ship_type_id": 17726,
+      "ship": "Apocalypse Navy Issue",
+      "system": "X1-IZ0",
+      "victim": "Siue",
+      "corp": "Mine 'N' Refine",
+      "isk": 783252296.88,
+      "url": "https://zkillboard.com/kill/140879650/"
     },
     {
-      "hm": "18:35",
-      "ship_type_id": 32880,
-      "ship": "Venture",
-      "system": "Akora",
-      "victim": "SunMajer",
-      "corp": "Hedion University",
-      "isk": 305236.97,
-      "url": "https://zkillboard.com/kill/140864803/"
+      "hm": "15:43",
+      "ship_type_id": 47271,
+      "ship": "Leshak",
+      "system": "X1-IZ0",
+      "victim": "Ilta Endashi",
+      "corp": "Mine 'N' Refine",
+      "isk": 494373288.99,
+      "url": "https://zkillboard.com/kill/140879616/"
     },
     {
-      "hm": "18:31",
+      "hm": "15:35",
+      "ship_type_id": 29990,
+      "ship": "Loki",
+      "system": "VK6-EZ",
+      "victim": "Lirich",
+      "corp": "TIePerPeB",
+      "isk": 507501033.8,
+      "url": "https://zkillboard.com/kill/140879462/"
+    },
+    {
+      "hm": "14:53",
       "ship_type_id": 33155,
       "ship": "Harbinger Navy Issue",
-      "system": "Nakis",
-      "victim": "Badundun1155141919810",
-      "corp": "Chuangshi College",
-      "isk": 266178577.0,
-      "url": "https://zkillboard.com/kill/140864722/"
+      "system": "Isbrabata",
+      "victim": "Xiao Jia Zi",
+      "corp": "Chaos arbiter",
+      "isk": 215639684.98,
+      "url": "https://zkillboard.com/kill/140878795/"
     },
     {
-      "hm": "18:31",
-      "ship_type_id": 625,
-      "ship": "Augoror",
-      "system": "Nakis",
-      "victim": "Badundundun114514",
-      "corp": "Chuangshi College",
-      "isk": 30670743.82,
-      "url": "https://zkillboard.com/kill/140864721/"
+      "hm": "14:52",
+      "ship_type_id": 33155,
+      "ship": "Harbinger Navy Issue",
+      "system": "Isbrabata",
+      "victim": "CHchild",
+      "corp": "Chaos arbiter",
+      "isk": 206464798.53,
+      "url": "https://zkillboard.com/kill/140878790/"
     },
     {
-      "hm": "18:31",
-      "ship_type_id": 625,
-      "ship": "Augoror",
-      "system": "Nakis",
-      "victim": "Badundun1145141919810",
-      "corp": "Chuangshi College",
-      "isk": 30707877.75,
-      "url": "https://zkillboard.com/kill/140864715/"
+      "hm": "14:48",
+      "ship_type_id": 72872,
+      "ship": "Prophecy Navy Issue",
+      "system": "Isbrabata",
+      "victim": "Tench TTTSAI",
+      "corp": "Chaos arbiter",
+      "isk": 192832042.24,
+      "url": "https://zkillboard.com/kill/140878727/"
+    },
+    {
+      "hm": "14:48",
+      "ship_type_id": 32305,
+      "ship": "Armageddon Navy Issue",
+      "system": "Isbrabata",
+      "victim": "Misguider Black",
+      "corp": "Chaos arbiter",
+      "isk": 556414552.39,
+      "url": "https://zkillboard.com/kill/140878715/"
+    },
+    {
+      "hm": "14:48",
+      "ship_type_id": 33151,
+      "ship": "Brutix Navy Issue",
+      "system": "Isbrabata",
+      "victim": "Misguider zheng",
+      "corp": "Chaos arbiter",
+      "isk": 161460195.66,
+      "url": "https://zkillboard.com/kill/140878709/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16718,
-      "iskD": 10781965530503.0
+      "kills": 16730,
+      "iskD": 10787109826234.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40956,
-      "iskD": 4178706840513.0
+      "kills": 40962,
+      "iskD": 4179130518658.0
     }
   ],
   "corporations": [

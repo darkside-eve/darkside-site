@@ -45,9 +45,9 @@
       ]
     }
   },
-  "data_updated_at": "2027-01-01T00:55:30Z",
+  "data_updated_at": "2027-01-01T07:52:09Z",
   "stats": {
-    "iskDestroyed": 91895176675496.0,
+    "iskDestroyed": 91895376723967.0,
     "shipsDestroyed": 361969,
     "efficiency": 87.6,
     "members": 510,
@@ -179,12 +179,12 @@
     {
       "name": "Dreadnought",
       "kills": 1871,
-      "iskD": 11604702371859.0
+      "iskD": 11604702371875.0
     },
     {
       "name": "Battleship",
       "kills": 16718,
-      "iskD": 10781965530390.0
+      "iskD": 10781965530503.0
     },
     {
       "name": "Citadel",
@@ -194,17 +194,17 @@
     {
       "name": "Marauder",
       "kills": 2427,
-      "iskD": 5819479828209.0
+      "iskD": 5819479828225.0
     },
     {
       "name": "Titan",
       "kills": 40,
-      "iskD": 5352828411870.0
+      "iskD": 5352828411871.0
     },
     {
       "name": "Cruiser",
       "kills": 40956,
-      "iskD": 4178706840437.0
+      "iskD": 4178706840513.0
     }
   ],
   "corporations": [

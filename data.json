@@ -45,15 +45,45 @@
       ]
     }
   },
-  "data_updated_at": "2026-12-31T19:28:01Z",
+  "data_updated_at": "2027-01-01T00:55:30Z",
   "stats": {
-    "iskDestroyed": 91895162318916.0,
-    "shipsDestroyed": 361965,
+    "iskDestroyed": 91895176675496.0,
+    "shipsDestroyed": 361969,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "23:50",
+      "ship_type_id": 605,
+      "ship": "Heron",
+      "system": "Akora",
+      "victim": "Soudanie Warin Nardieu",
+      "corp": "Gold Eagle Corporation",
+      "isk": 4808544.78,
+      "url": "https://zkillboard.com/kill/140869121/"
+    },
+    {
+      "hm": "22:14",
+      "ship_type_id": 655,
+      "ship": "Epithal",
+      "system": "Akora",
+      "victim": "Ari Andum",
+      "corp": "Wayward Monk LLC",
+      "isk": 6479422.81,
+      "url": "https://zkillboard.com/kill/140867961/"
+    },
+    {
+      "hm": "20:06",
+      "ship_type_id": 649,
+      "ship": "Tayra",
+      "system": "Akora",
+      "victim": "Rorick Siclen",
+      "corp": "State Protectorate",
+      "isk": 2763378.16,
+      "url": "https://zkillboard.com/kill/140866091/"
+    },
     {
       "hm": "19:05",
       "ship_type_id": 670,
@@ -105,6 +135,16 @@
       "url": "https://zkillboard.com/kill/140865057/"
     },
     {
+      "hm": "18:35",
+      "ship_type_id": 32880,
+      "ship": "Venture",
+      "system": "Akora",
+      "victim": "SunMajer",
+      "corp": "Hedion University",
+      "isk": 305236.97,
+      "url": "https://zkillboard.com/kill/140864803/"
+    },
+    {
       "hm": "18:31",
       "ship_type_id": 33155,
       "ship": "Harbinger Navy Issue",
@@ -133,46 +173,6 @@
       "corp": "Chuangshi College",
       "isk": 30707877.75,
       "url": "https://zkillboard.com/kill/140864715/"
-    },
-    {
-      "hm": "15:19",
-      "ship_type_id": 32872,
-      "ship": "Algos",
-      "system": "Pynekastoh",
-      "victim": "Peladi Sharp",
-      "corp": "Dark Wormhole Industry",
-      "isk": 10736267.45,
-      "url": "https://zkillboard.com/kill/140861927/"
-    },
-    {
-      "hm": "14:35",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Tama",
-      "victim": "slayerknightza",
-      "corp": "Diplomatic. Immunity.",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140861275/"
-    },
-    {
-      "hm": "14:34",
-      "ship_type_id": 593,
-      "ship": "Tristan",
-      "system": "Tama",
-      "victim": "slayerknightza",
-      "corp": "Diplomatic. Immunity.",
-      "isk": 12948581.62,
-      "url": "https://zkillboard.com/kill/140861263/"
-    },
-    {
-      "hm": "14:21",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Hasmijaala",
-      "victim": "technoTOT",
-      "corp": "ASNOW-LITNIGHT",
-      "isk": 10000.0,
-      "url": "https://zkillboard.com/kill/140861073/"
     }
   ],
   "top_groups": [

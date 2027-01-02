@@ -45,15 +45,65 @@
       ]
     }
   },
-  "data_updated_at": "2027-01-02T02:54:24Z",
+  "data_updated_at": "2027-01-02T09:52:14Z",
   "stats": {
-    "iskDestroyed": 91910712527284.0,
-    "shipsDestroyed": 362031,
+    "iskDestroyed": 91913907852683.0,
+    "shipsDestroyed": 362036,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "08:45",
+      "ship_type_id": 17738,
+      "ship": "Machariel",
+      "system": "Chantrousse",
+      "victim": "Dralatt",
+      "corp": "Chuangshi College",
+      "isk": 1885909442.0,
+      "url": "https://zkillboard.com/kill/140896694/"
+    },
+    {
+      "hm": "07:09",
+      "ship_type_id": 29984,
+      "ship": "Tengu",
+      "system": "Tierijev",
+      "victim": "Globus gorit",
+      "corp": "Zero To High",
+      "isk": 975624696.54,
+      "url": "https://zkillboard.com/kill/140895642/"
+    },
+    {
+      "hm": "06:03",
+      "ship_type_id": 670,
+      "ship": "Capsule",
+      "system": "Korasen",
+      "victim": "4brand",
+      "corp": "Fourth District Sentinels",
+      "isk": 10000.0,
+      "url": "https://zkillboard.com/kill/140894899/"
+    },
+    {
+      "hm": "06:02",
+      "ship_type_id": 33818,
+      "ship": "Orthrus",
+      "system": "Korasen",
+      "victim": "A Nam'e",
+      "corp": "Fourth District Sentinels",
+      "isk": 267768303.27,
+      "url": "https://zkillboard.com/kill/140894895/"
+    },
+    {
+      "hm": "06:01",
+      "ship_type_id": 37483,
+      "ship": "Magus",
+      "system": "Korasen",
+      "victim": "4brand",
+      "corp": "Fourth District Sentinels",
+      "isk": 66012958.47,
+      "url": "https://zkillboard.com/kill/140894887/"
+    },
     {
       "hm": "00:41",
       "ship_type_id": 3756,
@@ -123,56 +173,6 @@
       "corp": "Haven 9 Industrial Corporation",
       "isk": 160392296.69,
       "url": "https://zkillboard.com/kill/140884589/"
-    },
-    {
-      "hm": "19:15",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "Rafeme",
-      "victim": "Ivan YuIia01",
-      "corp": "Black.King.Bar",
-      "isk": 230935249.57,
-      "url": "https://zkillboard.com/kill/140883548/"
-    },
-    {
-      "hm": "19:15",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "Rafeme",
-      "victim": "Ivanov Rei",
-      "corp": "Black.King.Bar",
-      "isk": 232682424.79,
-      "url": "https://zkillboard.com/kill/140883547/"
-    },
-    {
-      "hm": "19:14",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "Rafeme",
-      "victim": "Ivanov miaomiao",
-      "corp": "Black.King.Bar",
-      "isk": 234501548.61,
-      "url": "https://zkillboard.com/kill/140883529/"
-    },
-    {
-      "hm": "19:14",
-      "ship_type_id": 11987,
-      "ship": "Guardian",
-      "system": "Rafeme",
-      "victim": "Ivan YuIia11",
-      "corp": "Black.King.Bar",
-      "isk": 233566634.7,
-      "url": "https://zkillboard.com/kill/140883520/"
-    },
-    {
-      "hm": "19:13",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "Rafeme",
-      "victim": "fenshou CA",
-      "corp": "ChuangShi",
-      "isk": 226588191.34,
-      "url": "https://zkillboard.com/kill/140883496/"
     }
   ],
   "top_groups": [
@@ -183,8 +183,8 @@
     },
     {
       "name": "Battleship",
-      "kills": 16741,
-      "iskD": 10789592153606.0
+      "kills": 16742,
+      "iskD": 10791478063048.0
     },
     {
       "name": "Citadel",
@@ -203,8 +203,8 @@
     },
     {
       "name": "Cruiser",
-      "kills": 40962,
-      "iskD": 4179130518658.0
+      "kills": 40963,
+      "iskD": 4179398286961.0
     }
   ],
   "corporations": [

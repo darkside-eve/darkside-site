@@ -45,15 +45,45 @@
       ]
     }
   },
-  "data_updated_at": "2027-01-01T22:21:22Z",
+  "data_updated_at": "2027-01-02T02:54:24Z",
   "stats": {
-    "iskDestroyed": 91910528778923.0,
-    "shipsDestroyed": 362028,
+    "iskDestroyed": 91910712527284.0,
+    "shipsDestroyed": 362031,
     "efficiency": 87.6,
     "members": 510,
     "founded_year": 2014
   },
   "kill_feed": [
+    {
+      "hm": "00:41",
+      "ship_type_id": 3756,
+      "ship": "Gnosis",
+      "system": "Kehjari",
+      "victim": "Foska Sofiko",
+      "corp": "Old Carlson",
+      "isk": 104486020.44,
+      "url": "https://zkillboard.com/kill/140890775/"
+    },
+    {
+      "hm": "23:41",
+      "ship_type_id": 12038,
+      "ship": "Purifier",
+      "system": "Gare",
+      "victim": "Derick Altrue",
+      "corp": "Cutthroat Industries",
+      "isk": 45322455.01,
+      "url": "https://zkillboard.com/kill/140889827/"
+    },
+    {
+      "hm": "23:40",
+      "ship_type_id": 11393,
+      "ship": "Retribution",
+      "system": "Gare",
+      "victim": "Thundoro",
+      "corp": "Tactical Tea Baggers",
+      "isk": 33939886.86,
+      "url": "https://zkillboard.com/kill/140889814/"
+    },
     {
       "hm": "21:20",
       "ship_type_id": 649,
@@ -143,36 +173,6 @@
       "corp": "ChuangShi",
       "isk": 226588191.34,
       "url": "https://zkillboard.com/kill/140883496/"
-    },
-    {
-      "hm": "19:12",
-      "ship_type_id": 29990,
-      "ship": "Loki",
-      "system": "Rafeme",
-      "victim": "Ivanov Yulia",
-      "corp": "Black.King.Bar",
-      "isk": 622694958.7,
-      "url": "https://zkillboard.com/kill/140883488/"
-    },
-    {
-      "hm": "19:12",
-      "ship_type_id": 644,
-      "ship": "Typhoon",
-      "system": "Rafeme",
-      "victim": "Xie-Ling",
-      "corp": "ChuangShi",
-      "isk": 234043122.54,
-      "url": "https://zkillboard.com/kill/140883481/"
-    },
-    {
-      "hm": "19:08",
-      "ship_type_id": 670,
-      "ship": "Capsule",
-      "system": "Anath",
-      "victim": "Vadag Kor",
-      "corp": "Q-Zar",
-      "isk": 1202124378.77,
-      "url": "https://zkillboard.com/kill/140883428/"
     }
   ],
   "top_groups": [
